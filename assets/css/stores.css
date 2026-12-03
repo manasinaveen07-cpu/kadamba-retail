@@ -1,0 +1,59 @@
+/*
+ * Kadamba Group Retail Store Locator & Locations — Page-Specific Stylesheet
+ * Loaded strictly by stores.html so all other pages remain unaffected.
+ */
+
+:root {
+  --str-deep-green: #193C30;
+  --str-forest-green: #204C3B;
+  --str-ivory: #F7F5ED;
+  --str-beige: #EEEBDD;
+  --str-gold: #B89A5E;
+  --str-white: #FFFFFF;
+  --str-ink: #303D35;
+}
+
+.str-page-root {
+  color: var(--str-ink);
+  font-variant-numeric: tabular-nums;
+}
+
+.str-serif {
+  font-family: 'Lora', Georgia, serif;
+}
+
+.str-card-hover {
+  transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.str-card-hover:hover {
+  transform: translateY(-2px);
+  border-color: rgba(184, 154, 94, 0.78);
+  box-shadow: 0 8px 20px -6px rgba(25, 60, 48, 0.12);
+}
+
+.str-page-root .store-filter-btn.active {
+  background-color: var(--str-deep-green) !important;
+  color: var(--str-white) !important;
+  border-color: var(--str-gold) !important;
+  box-shadow: 0 2px 8px rgba(25, 60, 48, 0.2);
+}
+
+.str-page-root .store-filter-btn:not(.active) {
+  background-color: var(--str-white);
+  color: var(--str-deep-green);
+  border-color: rgba(32, 76, 59, 0.18);
+}
+
+.str-page-root .store-filter-btn:not(.active):hover {
+  background-color: var(--str-ivory);
+  border-color: rgba(184, 154, 94, 0.78);
+}
+
+.str-gallery-card img {
+  transition: transform 0.35s ease;
+}
+
+.str-gallery-card:hover img {
+  transform: scale(1.04);
+}

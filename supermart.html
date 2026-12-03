@@ -1,13 +1,117 @@
 <!DOCTYPE html>
 
-<html lang="en"><head><title>Kadamba Supermart | 11,000+ Groceries & Spices</title><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"primary-fixed":"#ffdbcf","surface-container-highest":"#f8ddcc","on-tertiary-fixed":"#241a00","tertiary-fixed-dim":"#eec13e","on-primary-fixed-variant":"#812900","on-surface":"#26190e","background":"#fff8f5","surface-container-high":"#fee3d2","tertiary-container":"#cfa621","outline":"#8c7168","secondary-container":"#adf28a","on-secondary-container":"#337018","on-error-container":"#93000a","surface-container":"#ffeadd","inverse-surface":"#3d2d22","on-tertiary-container":"#4f3d00","surface-container-low":"#fff1e9","on-background":"#26190e","primary":"#a93800","error-container":"#ffdad6","on-primary-fixed":"#380d00","on-tertiary":"#ffffff","primary-container":"#f36b35","surface-bright":"#fff8f5","on-primary":"#ffffff","surface-variant":"#f8ddcc","secondary-fixed-dim":"#95d874","secondary":"#2f6b13","tertiary-fixed":"#ffdf90","surface-container-lowest":"#ffffff","on-secondary-fixed-variant":"#1a5200","outline-variant":"#e0c0b5","surface-tint":"#a93800","inverse-primary":"#ffb59b","on-tertiary-fixed-variant":"#584400","secondary-fixed":"#b0f58d","inverse-on-surface":"#ffede3","on-primary-container":"#561800","primary-fixed-dim":"#ffb59b","error":"#ba1a1a","on-surface-variant":"#58413a","on-secondary-fixed":"#062100","tertiary":"#755b00","on-error":"#ffffff","surface":"#fff8f5","surface-dim":"#f0d5c4","on-secondary":"#ffffff"},borderRadius:{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},spacing:{"space-md":"1rem","space-lg":"1.5rem","space-sm":"0.5rem","margin":"1rem","space-xl":"2.5rem","gutter-desktop":"1.5rem","margin-desktop":"3rem","margin-tablet":"2rem","gutter":"1rem","space-xs":"0.25rem"},fontFamily:{"label-sm":["Plus Jakarta Sans"],"headline-md":["Outfit"],"headline-lg":["Outfit"],"price-hero":["Outfit"],"display-lg-mobile":["Outfit"],"body-md":["Plus Jakarta Sans"],"label-lg":["Plus Jakarta Sans"],"body-sm":["Plus Jakarta Sans"],"body-lg":["Plus Jakarta Sans"],"headline-sm":["Outfit"],"display-lg":["Outfit"],"label-md":["Plus Jakarta Sans"],"display-md-mobile":["Outfit"],"display-md":["Outfit"],"price-strikethrough":["Plus Jakarta Sans"]},fontSize:{"label-sm":["10px",{"lineHeight":"12px","letterSpacing":"0.04em","fontWeight":"800"}],"headline-md":["22px",{"lineHeight":"28px","fontWeight":"600"}],"headline-lg":["28px",{"lineHeight":"36px","fontWeight":"700"}],"price-hero":["24px",{"lineHeight":"28px","fontWeight":"800"}],"display-lg-mobile":["32px",{"lineHeight":"40px","letterSpacing":"-0.01em","fontWeight":"800"}],"body-md":["15px",{"lineHeight":"22px","fontWeight":"400"}],"label-lg":["14px",{"lineHeight":"20px","letterSpacing":"0.01em","fontWeight":"700"}],"body-sm":["13px",{"lineHeight":"18px","fontWeight":"400"}],"body-lg":["18px",{"lineHeight":"28px","fontWeight":"400"}],"headline-sm":["18px",{"lineHeight":"24px","fontWeight":"600"}],"display-lg":["48px",{"lineHeight":"56px","letterSpacing":"-0.02em","fontWeight":"800"}],"label-md":["12px",{"lineHeight":"16px","letterSpacing":"0.02em","fontWeight":"700"}],"display-md-mobile":["26px",{"lineHeight":"32px","letterSpacing":"0em","fontWeight":"700"}],"display-md":["36px",{"lineHeight":"44px","letterSpacing":"-0.01em","fontWeight":"700"}],"price-strikethrough":["14px",{"lineHeight":"18px","fontWeight":"500"}]}}}}</script>
-  <!-- Three.js & Kadamba 3D Interactive Engine -->
-  <link rel="stylesheet" href="assets/css/kadamba-3d.css">
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
-  <script src="assets/js/kadamba-3d.js" defer></script>
+<html lang="en"><head><title>Kadamba Supermart | 11,000+ Groceries & Spices</title><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,300..600,0..1,-50..200" rel="stylesheet"/>
+<style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style>
+<script src="https://cdn.tailwindcss.com"></script>
+<script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"primary-fixed":"#EAF0EC","surface-container-highest":"#E3DEC9","on-tertiary-fixed":"#3D3115","tertiary-fixed-dim":"#D7BE88","on-primary-fixed-variant":"#1B3A2C","on-surface":"#303B35","background":"#F7F5ED","surface-container-high":"#E7E3D4","tertiary-container":"#C5A66A","outline":"#7A857E","secondary-container":"#E6EDE9","on-secondary-container":"#244C3A","on-error-container":"#7A231D","surface-container":"#EAE6D7","inverse-surface":"#1C3B2D","on-tertiary-container":"#2D2410","surface-container-low":"#EFECE1","on-background":"#303B35","primary":"#244C3A","error-container":"#F9E4E2","on-primary-fixed":"#152E23","on-tertiary":"#FFFFFF","primary-container":"#244C3A","surface-bright":"#F7F5ED","on-primary":"#FFFFFF","surface-variant":"#E7E3D4","secondary-fixed-dim":"#B7CBBF","secondary":"#2E5A44","tertiary-fixed":"#F5EFE0","surface-container-lowest":"#FFFFFF","on-secondary-fixed-variant":"#1B3A2C","outline-variant":"#D7D3C4","surface-tint":"#244C3A","inverse-primary":"#C5A66A","on-tertiary-fixed-variant":"#5C4A24","secondary-fixed":"#DDE7E1","inverse-on-surface":"#F7F5ED","on-primary-container":"#FFFFFF","primary-fixed-dim":"#C7D6CE","error":"#9E332B","on-surface-variant":"#55625B","on-secondary-fixed":"#12261C","tertiary":"#8E7138","on-error":"#FFFFFF","surface":"#F7F5ED","surface-dim":"#DFDAC9","on-secondary":"#FFFFFF"},borderRadius:{"DEFAULT":"0.375rem","md":"0.375rem","lg":"0.5rem","xl":"0.5rem","2xl":"0.5rem","3xl":"0.5rem","full":"9999px"},spacing:{"space-md":"1rem","space-lg":"1.5rem","space-sm":"0.5rem","margin":"1rem","space-xl":"2.5rem","gutter-desktop":"1.5rem","margin-desktop":"3rem","margin-tablet":"2rem","gutter":"1rem","space-xs":"0.25rem"},fontFamily:{"label-sm":["Plus Jakarta Sans","sans-serif"],"headline-md":["Plus Jakarta Sans","sans-serif"],"headline-lg":["Lora","Georgia","serif"],"price-hero":["Plus Jakarta Sans","sans-serif"],"display-lg-mobile":["Lora","Georgia","serif"],"body-md":["Plus Jakarta Sans","sans-serif"],"label-lg":["Plus Jakarta Sans","sans-serif"],"body-sm":["Plus Jakarta Sans","sans-serif"],"body-lg":["Plus Jakarta Sans","sans-serif"],"headline-sm":["Plus Jakarta Sans","sans-serif"],"display-lg":["Lora","Georgia","serif"],"label-md":["Plus Jakarta Sans","sans-serif"],"display-md-mobile":["Lora","Georgia","serif"],"display-md":["Lora","Georgia","serif"],"price-strikethrough":["Plus Jakarta Sans","sans-serif"]},fontSize:{"label-sm":["11px",{"lineHeight":"14px","letterSpacing":"0.04em","fontWeight":"600"}],"headline-md":["22px",{"lineHeight":"28px","fontWeight":"600"}],"headline-lg":["28px",{"lineHeight":"36px","fontWeight":"600"}],"price-hero":["22px",{"lineHeight":"26px","fontWeight":"700"}],"display-lg-mobile":["30px",{"lineHeight":"38px","letterSpacing":"-0.01em","fontWeight":"600"}],"body-md":["15px",{"lineHeight":"24px","fontWeight":"400"}],"label-lg":["14px",{"lineHeight":"20px","letterSpacing":"0.01em","fontWeight":"600"}],"body-sm":["13px",{"lineHeight":"20px","fontWeight":"400"}],"body-lg":["17px",{"lineHeight":"27px","fontWeight":"400"}],"headline-sm":["17px",{"lineHeight":"24px","fontWeight":"600"}],"display-lg":["44px",{"lineHeight":"52px","letterSpacing":"-0.015em","fontWeight":"600"}],"label-md":["12px",{"lineHeight":"16px","letterSpacing":"0.02em","fontWeight":"600"}],"display-md-mobile":["24px",{"lineHeight":"32px","letterSpacing":"0em","fontWeight":"600"}],"display-md":["34px",{"lineHeight":"42px","letterSpacing":"-0.01em","fontWeight":"600"}],"price-strikethrough":["13px",{"lineHeight":"18px","fontWeight":"500"}]}}}}</script>
+  <!-- Kadamba Corporate Theme & App Engine -->
+  <link rel="stylesheet" href="assets/css/kadamba-theme.css">
+  <script src="assets/js/kadamba-app.js" defer></script>
 
-</head><body class="bg-surface font-body-md text-on-surface antialiased"><header class="fixed top-0 left-0 w-full z-50 bg-surface/95 backdrop-blur-xl shadow-[0_1px_8px_rgba(73,56,44,0.06)]"><div class="bg-surface-container-high"><div class="max-w-[1360px] mx-auto px-margin-desktop h-10 flex items-center justify-between font-label-md text-label-md text-on-surface-variant"><div class="flex items-center gap-space-lg"><span class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-secondary text-[16px]">location_on</span><span>Sirsi, Karnataka • Santhe Hub Delivery</span></span><span class="hidden lg:inline text-outline-variant">|</span><span class="hidden lg:flex items-center gap-space-xs"><span class="material-symbols-outlined text-[16px]">schedule</span><span>Daily 8:00 AM – 9:30 PM</span></span><span class="hidden xl:inline text-outline-variant">|</span><span class="hidden xl:flex items-center gap-space-xs"><span class="material-symbols-outlined text-[16px]">call</span><span>Helpline: 08384 - 222333</span></span></div><div class="flex items-center gap-space-md"><a class="flex items-center gap-space-xs text-primary hover:text-on-primary-container transition-colors" data-path="financial-services" href="financial-services.html"><span class="material-symbols-outlined text-[15px]">verified_user</span><span>Member Co-op Portal</span></a><span class="text-outline-variant">|</span><div class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-secondary text-[15px]">eco</span><span class="text-secondary font-label-sm text-label-sm uppercase tracking-wider">Malnad Certified</span></div></div></div></div><div class="max-w-[1360px] mx-auto px-margin-desktop h-20 flex items-center justify-between gap-space-lg"><a class="flex items-center gap-space-sm shrink-0" data-path="home" href="index.html"><div class="w-11 h-11 rounded-lg bg-primary-container flex items-center justify-center text-on-primary shadow-sm"><span class="material-symbols-outlined text-[26px]">storefront</span></div><div class="flex flex-col"><div class="flex items-center gap-space-xs"><span class="font-headline-lg text-headline-lg text-primary tracking-tight leading-none">KADAMBA</span><span class="px-space-xs py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm">Estd. Sirsi</span></div><span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-widest">Retail Enterprise</span></div></a><div class="hidden md:flex flex-1 max-w-xl items-center relative"><span class="material-symbols-outlined absolute left-space-md text-on-surface-variant text-[20px]">search</span><input class="w-full pl-11 pr-space-lg py-2.5 rounded-full bg-surface-container-lowest text-on-surface font-body-sm text-body-sm shadow-[0_2px_8px_-2px_rgba(73,56,44,0.08)] focus:outline-none focus:ring-2 focus:ring-primary-container placeholder:text-on-surface-variant/70" placeholder="Search 11,000+ groceries, Malenadu spices, daily essentials..." type="text"/></div><div class="flex items-center gap-space-md"><a class="hidden xl:flex items-center gap-space-xs px-space-md py-2 rounded-full bg-surface-container-low hover:bg-surface-container-high text-on-surface transition-colors font-label-md text-label-md" data-path="stores" href="stores.html"><span class="material-symbols-outlined text-primary text-[18px]">store</span><span>Store Locator</span></a><a class="hidden sm:flex items-center gap-space-xs px-space-md py-2 rounded-full bg-secondary text-on-secondary hover:bg-on-secondary-container transition-all shadow-[0_2px_8px_-2px_rgba(73,56,44,0.08)] font-label-md text-label-md" href="https://wa.me/918384222333" target="_blank"><span class="material-symbols-outlined text-[18px]">chat</span><span>Santhe Quick Order</span></a><a class="flex items-center gap-space-xs px-space-md py-2 rounded-full bg-surface-container-high hover:bg-surface-container-highest transition-colors relative text-on-surface" data-path="supermart" href="supermart.html"><span class="material-symbols-outlined text-[20px] text-primary">shopping_basket</span><span class="font-label-lg text-label-lg hidden sm:inline">Basket</span><span class="w-5 h-5 rounded-full bg-primary-container text-on-primary font-label-sm text-label-sm flex items-center justify-center">3</span></a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div><div class="bg-surface-container-lowest shadow-[0_1px_4px_rgba(73,56,44,0.04)]"><div class="max-w-[1360px] mx-auto px-margin-desktop h-12 flex items-center"><nav class="flex items-center gap-space-sm overflow-x-auto py-1" data-active-classes="bg-surface-container-high text-primary font-bold rounded-lg"><a class="px-space-md py-1.5 text-on-surface-variant hover:text-on-surface transition-colors font-label-md text-label-md shrink-0" data-path="home" href="index.html">Home</a><a aria-current="page" class="px-space-md py-1.5 transition-colors shrink-0 flex items-center gap-space-xs bg-surface-container-high text-primary font-bold rounded-lg" data-path="supermart" href="supermart.html"><span>Supermart</span><span class="px-1.5 py-0.5 rounded-full bg-primary-fixed text-on-primary-fixed-variant font-label-sm text-label-sm leading-none">11k+ Items</span></a><a class="px-space-md py-1.5 text-on-surface-variant hover:text-on-surface transition-colors font-label-md text-label-md shrink-0" data-path="financial-services" href="financial-services.html">Financial Services</a><a class="px-space-md py-1.5 text-on-surface-variant hover:text-on-surface transition-colors font-label-md text-label-md shrink-0" data-path="suppliers" href="suppliers.html">Suppliers</a><a class="px-space-md py-1.5 text-on-surface-variant hover:text-on-surface transition-colors font-label-md text-label-md shrink-0" data-path="stores" href="stores.html">Stores</a><a class="px-space-md py-1.5 text-on-surface-variant hover:text-on-surface transition-colors font-label-md text-label-md shrink-0" data-path="about-us" href="about-us.html">About Us</a><a class="px-space-md py-1.5 text-on-surface-variant hover:text-on-surface transition-colors font-label-md text-label-md shrink-0" data-path="privacy-policy" href="privacy-policy.html">Privacy Policy</a></nav></div></div></header><main class="w-full pt-44 bg-surface"><div class="max-w-[1360px] mx-auto px-margin-desktop py-space-xl"><div class="flex flex-col w-full">
+</head><body class="bg-surface font-body-md text-on-surface antialiased"><header class="fixed top-0 left-0 w-full z-50 bg-white shadow-sm border-b border-[#244C3A]/10">
+  <div class="bg-[#244C3A] text-[#F7F5ED] border-b border-[#C5A66A]/30">
+    <div class="max-w-[1360px] mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop h-9 flex items-center justify-between text-[12px] font-medium">
+      <div class="flex items-center gap-4">
+        <span class="flex items-center gap-1.5">
+          <span class="material-symbols-outlined text-[#C5A66A] text-[15px]">location_on</span>
+          <span>Sirsi, Karnataka • Santhe Hub Delivery</span>
+        </span>
+        <span class="hidden lg:inline text-[#C5A66A]/40">|</span>
+        <span class="hidden lg:flex items-center gap-1.5 text-[#E8E4D6]">
+          <span class="material-symbols-outlined text-[15px] text-[#C5A66A]">schedule</span>
+          <span>Daily 8:00 AM – 9:30 PM</span>
+        </span>
+        <span class="hidden xl:inline text-[#C5A66A]/40">|</span>
+        <span class="hidden xl:flex items-center gap-1.5 text-[#E8E4D6]">
+          <span class="material-symbols-outlined text-[15px] text-[#C5A66A]">call</span>
+          <span>Helpline: 08384 - 222333</span>
+        </span>
+      </div>
+      <div class="hidden sm:flex items-center gap-4">
+        <a class="flex items-center gap-1.5 text-[#F7F5ED] hover:text-[#C5A66A] transition-colors" data-path="financial-services" href="financial-services.html">
+          <span class="material-symbols-outlined text-[15px] text-[#C5A66A]">verified_user</span>
+          <span>Member Co-op Portal</span>
+        </a>
+        <span class="text-[#C5A66A]/40">|</span>
+        <span class="flex items-center gap-1 text-[#C5A66A] text-[11px] uppercase tracking-wider font-semibold">
+          <span class="material-symbols-outlined text-[14px]">eco</span>
+          <span>Malnad Certified</span>
+        </span>
+      </div>
+    </div>
+  </div>
+  <div class="bg-white">
+    <div class="max-w-[1360px] mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop py-2.5 sm:py-3 flex items-center justify-between gap-2 sm:gap-4">
+      <a class="flex items-center gap-2 sm:gap-3 shrink-0 min-w-0" data-path="home" href="index.html">
+        <div class="w-9 h-9 sm:w-10 sm:h-10 rounded-md bg-[#244C3A] border border-[#C5A66A]/40 flex items-center justify-center text-[#F7F5ED] shrink-0">
+          <span class="material-symbols-outlined text-[20px] sm:text-[22px] text-[#C5A66A]">storefront</span>
+        </div>
+        <div class="flex flex-col min-w-0">
+          <div class="flex items-center gap-1.5 sm:gap-2">
+            <span class="font-headline-lg text-[18px] sm:text-[22px] font-semibold text-[#244C3A] tracking-tight leading-none">KADAMBA</span>
+            <span class="hidden sm:inline-block px-2 py-0.5 rounded bg-[#F5EFE0] text-[#5C4A24] border border-[#C5A66A]/40 text-[10px] font-semibold tracking-wide">Estd. Sirsi</span>
+          </div>
+          <span class="text-[9px] sm:text-[10px] text-[#55625B] uppercase tracking-[0.14em] sm:tracking-[0.16em] font-semibold mt-0.5 truncate">Retail Enterprise</span>
+        </div>
+      </a>
+      <div class="hidden md:flex flex-1 max-w-lg items-center relative">
+        <span class="material-symbols-outlined absolute left-3.5 text-[#55625B] text-[19px]">search</span>
+        <input data-global-search class="w-full pl-10 pr-4 py-2 rounded-md bg-[#F7F5ED] border border-[#244C3A]/15 text-[#303B35] text-[13px] focus:outline-none focus:border-[#244C3A] placeholder:text-[#55625B]/75" placeholder="Search 11,000+ groceries, Malenadu spices, daily essentials..." type="text"/>
+      </div>
+      <div class="flex items-center gap-1.5 sm:gap-2.5 shrink-0">
+        <a class="hidden xl:flex items-center gap-1.5 px-3.5 py-2 rounded-md border border-[#244C3A]/20 text-[#244C3A] hover:bg-[#F7F5ED] transition-colors text-[12px] font-semibold" data-path="stores" href="stores.html">
+          <span class="material-symbols-outlined text-[17px]">store</span>
+          <span>Store Locator</span>
+        </a>
+        <a class="hidden sm:flex items-center gap-1.5 px-3.5 py-2 rounded-md bg-[#244C3A] text-white hover:bg-[#1B3A2C] transition-colors text-[12px] font-semibold" href="https://wa.me/918384222333" target="_blank" rel="noopener">
+          <span class="material-symbols-outlined text-[17px] text-[#C5A66A]">chat</span>
+          <span>Santhe Quick Order</span>
+        </a>
+        <button type="button" data-basket-trigger aria-label="Open Santhe Basket" class="flex items-center gap-1.5 px-2.5 py-1.5 sm:px-3 sm:py-2 rounded-md bg-[#F7F5ED] border border-[#244C3A]/18 hover:border-[#244C3A]/40 transition-colors text-[#303B35] shrink-0">
+          <span class="material-symbols-outlined text-[18px] sm:text-[19px] text-[#244C3A]">shopping_basket</span>
+          <span class="text-[13px] font-semibold hidden sm:inline">Basket</span>
+          <span data-basket-count class="min-w-[18px] sm:min-w-[20px] h-5 px-1 rounded bg-[#244C3A] text-white text-[11px] font-semibold flex items-center justify-center">0</span>
+        </button>
+        <a href="financial-services.html" data-path="financial-services" title="Member Co-op Portal" aria-label="Member Co-op Portal" class="hidden sm:flex w-9 h-9 rounded-md border border-[#244C3A]/20 text-[#244C3A] hover:bg-[#244C3A] hover:text-white transition-colors items-center justify-center shrink-0">
+          <span class="material-symbols-outlined text-[19px]">person</span>
+        </a>
+        <button id="kadamba-mobile-search-btn" type="button" aria-label="Toggle search" class="md:hidden w-8 h-8 sm:w-9 sm:h-9 rounded-md bg-[#F7F5ED] border border-[#244C3A]/15 text-[#303B35] flex items-center justify-center shrink-0">
+          <span class="material-symbols-outlined text-[19px]">search</span>
+        </button>
+        <button id="kadamba-mobile-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" class="md:hidden w-8 h-8 sm:w-9 sm:h-9 rounded-md bg-[#244C3A] text-white flex items-center justify-center shrink-0">
+          <span class="material-symbols-outlined text-[19px]">menu</span>
+        </button>
+      </div>
+    </div>
+  </div>
+  <div class="hidden md:block bg-[#F7F5ED] border-t border-[#244C3A]/10">
+    <div class="max-w-[1360px] mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop h-11 flex items-center">
+      <nav class="flex items-center gap-1.5 overflow-x-auto no-scrollbar py-1" aria-label="Main navigation">
+        <a class="px-3.5 py-1.5 rounded-md text-[#303B35] hover:bg-[#EAE6D7] hover:text-[#244C3A] font-medium text-label-md shrink-0 flex items-center gap-1.5 transition-colors" data-path="home" href="index.html"><span>Home</span></a><a aria-current="page" class="px-3.5 py-1.5 rounded-md bg-[#244C3A] text-white font-semibold text-label-md shrink-0 flex items-center gap-1.5 transition-colors" data-path="supermart" href="supermart.html"><span>Supermart</span><span class="px-1.5 py-0.5 rounded text-[10px] font-semibold leading-none bg-[#C5A66A] text-[#1C3B2D]">11k+ Items</span></a><a class="px-3.5 py-1.5 rounded-md text-[#303B35] hover:bg-[#EAE6D7] hover:text-[#244C3A] font-medium text-label-md shrink-0 flex items-center gap-1.5 transition-colors" data-path="financial-services" href="financial-services.html"><span>Financial Services</span></a><a class="px-3.5 py-1.5 rounded-md text-[#303B35] hover:bg-[#EAE6D7] hover:text-[#244C3A] font-medium text-label-md shrink-0 flex items-center gap-1.5 transition-colors" data-path="suppliers" href="suppliers.html"><span>Suppliers</span></a><a class="px-3.5 py-1.5 rounded-md text-[#303B35] hover:bg-[#EAE6D7] hover:text-[#244C3A] font-medium text-label-md shrink-0 flex items-center gap-1.5 transition-colors" data-path="stores" href="stores.html"><span>Stores</span></a><a class="px-3.5 py-1.5 rounded-md text-[#303B35] hover:bg-[#EAE6D7] hover:text-[#244C3A] font-medium text-label-md shrink-0 flex items-center gap-1.5 transition-colors" data-path="about-us" href="about-us.html"><span>About Us</span></a><a class="px-3.5 py-1.5 rounded-md text-[#303B35] hover:bg-[#EAE6D7] hover:text-[#244C3A] font-medium text-label-md shrink-0 flex items-center gap-1.5 transition-colors" data-path="privacy-policy" href="privacy-policy.html"><span>Privacy Policy</span></a>
+      </nav>
+    </div>
+  </div>
+  <div id="kadamba-mobile-search-wrap" class="hidden md:hidden bg-[#EFECE1] px-margin py-2.5 border-t border-[#244C3A]/10">
+    <div class="relative flex items-center">
+      <span class="material-symbols-outlined absolute left-3 text-[#55625B] text-[19px]">search</span>
+      <input data-global-search type="text" placeholder="Search 11,000+ groceries, spices..." class="w-full pl-10 pr-4 py-2 rounded-md bg-white border border-[#244C3A]/20 text-[#303B35] text-[13px] focus:outline-none focus:border-[#244C3A]" />
+    </div>
+  </div>
+  <div id="kadamba-mobile-drawer" class="hidden md:hidden bg-white border-t border-[#244C3A]/15 px-margin py-3 shadow-lg max-h-0 opacity-0 overflow-y-auto transition-all duration-300">
+    <div class="grid grid-cols-1 gap-1"><a href="index.html" data-path="home" class="flex items-center justify-between px-3 py-2.5 rounded-md text-[#303B35] hover:bg-[#F7F5ED] font-medium text-label-md"><span class="flex items-center gap-2"><span class="material-symbols-outlined text-[18px]">home</span><span>Home</span></span></a><a href="supermart.html" data-path="supermart" class="flex items-center justify-between px-3 py-2.5 rounded-md bg-[#244C3A] text-white font-semibold text-label-md"><span class="flex items-center gap-2"><span class="material-symbols-outlined text-[18px]">shopping_cart</span><span>Supermart</span></span><span class="text-[11px] px-2 py-0.5 rounded bg-[#C5A66A]/25 text-current">11k+ Items</span></a><a href="financial-services.html" data-path="financial-services" class="flex items-center justify-between px-3 py-2.5 rounded-md text-[#303B35] hover:bg-[#F7F5ED] font-medium text-label-md"><span class="flex items-center gap-2"><span class="material-symbols-outlined text-[18px]">account_balance</span><span>Financial Services</span></span></a><a href="suppliers.html" data-path="suppliers" class="flex items-center justify-between px-3 py-2.5 rounded-md text-[#303B35] hover:bg-[#F7F5ED] font-medium text-label-md"><span class="flex items-center gap-2"><span class="material-symbols-outlined text-[18px]">local_shipping</span><span>Suppliers</span></span></a><a href="stores.html" data-path="stores" class="flex items-center justify-between px-3 py-2.5 rounded-md text-[#303B35] hover:bg-[#F7F5ED] font-medium text-label-md"><span class="flex items-center gap-2"><span class="material-symbols-outlined text-[18px]">store</span><span>Stores</span></span></a><a href="about-us.html" data-path="about-us" class="flex items-center justify-between px-3 py-2.5 rounded-md text-[#303B35] hover:bg-[#F7F5ED] font-medium text-label-md"><span class="flex items-center gap-2"><span class="material-symbols-outlined text-[18px]">groups</span><span>About Us</span></span></a><a href="privacy-policy.html" data-path="privacy-policy" class="flex items-center justify-between px-3 py-2.5 rounded-md text-[#303B35] hover:bg-[#F7F5ED] font-medium text-label-md"><span class="flex items-center gap-2"><span class="material-symbols-outlined text-[18px]">verified_user</span><span>Privacy Policy</span></span></a></div>
+    <div class="mt-3 pt-3 border-t border-[#244C3A]/10 flex items-center justify-between gap-2">
+      <a href="https://wa.me/918384222333" target="_blank" rel="noopener" class="flex-1 py-2 px-3 rounded-md bg-[#244C3A] text-white text-[12px] font-semibold flex items-center justify-center gap-1.5">
+        <span class="material-symbols-outlined text-[16px] text-[#C5A66A]">chat</span>
+        <span>Santhe Quick Order</span>
+      </a>
+      <a href="stores.html" data-path="stores" class="py-2 px-3 rounded-md bg-[#F7F5ED] border border-[#244C3A]/20 text-[#244C3A] text-[12px] font-semibold flex items-center gap-1">
+        <span class="material-symbols-outlined text-[16px]">store</span>
+        <span>Stores</span>
+      </a>
+    </div>
+  </div>
+</header><main class="w-full kadamba-main bg-surface"><div class="max-w-[1360px] mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop py-space-xl"><div class="flex flex-col w-full">
 <!-- Top Santhe Savings Live Ticker -->
 <div class="w-full bg-primary text-on-primary py-2 px-space-md rounded-xl mb-space-lg flex items-center justify-between shadow-sm overflow-hidden relative">
 <div class="flex items-center gap-space-sm shrink-0">
@@ -17,7 +121,7 @@
 <span class="font-label-md text-label-md tracking-wide">Santhe Bachat Live:</span>
 </div>
 <div class="flex-1 mx-space-md overflow-hidden whitespace-nowrap">
-<div class="inline-block animate-pulse font-body-sm text-body-sm text-primary-fixed">
+<div class="inline-block font-body-sm text-body-sm text-primary-fixed">
         • 5% to 30% OFF on pantry staples, pure Malenadu cold-pressed oils &amp; packaged foods • Free same-day doorstep drops across Sirsi on orders over ₹500 • Daily farm arrivals straight from APMC Sirsi Yard • Member co-op dividend points apply on all 11,000+ items
       </div>
 </div>
@@ -27,68 +131,77 @@
 </div>
 </div>
 <!-- Section 1: Supermart Hero & Command Filter Console -->
-<section class="relative w-full rounded-2xl overflow-hidden bg-surface-container-high shadow-md mb-space-xl">
-<div class="absolute inset-0 z-0">
-<div class="w-full h-full bg-cover bg-center brightness-[0.4] saturate-[1.2]" data-alt="Expansive modern Indian supermarket interior filled with wooden fruit stalls, well-lit pristine wide aisles, neatly organized spice jars, and warm ambient hanging lamps in earthy terracotta tones." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDr46TnCKl9vWUH1vsonqulWpidtsaftI0QNDagc4cKdr7BRE2NUqdjJh52ZQOhxOe58Vsdl7kD1i8RcUzW8YrWsOd4b3FuEKKwO4rgqPMeP7GNKlInv1_sC_64xK2hzqmTZSjNt3ADrUIiPG_w7291C1wgTtY9SX05EYlCgV1KIH2QFAAMGdTuyZOqpfgNzjcvFWv9WpKP09ZQlWsZQtDaA03cHy8ioIEwVSvxb9Ld')"></div>
-<div class="absolute inset-0 bg-gradient-to-r from-inverse-surface/95 via-inverse-surface/80 to-transparent"></div>
-</div>
-<div class="relative z-10 px-space-xl py-space-xl lg:py-16 max-w-4xl flex flex-col gap-space-md text-on-tertiary">
-<div class="flex items-center gap-space-sm flex-wrap">
-<span class="px-space-md py-1 rounded-full bg-secondary text-on-secondary font-label-sm text-label-sm uppercase tracking-widest flex items-center gap-1">
-<span class="material-symbols-outlined text-[14px]">eco</span>
-          Sirsi's Largest Co-Op Supermart
-        </span>
-<span class="px-space-md py-1 rounded-full bg-surface-container-highest/20 backdrop-blur-md text-surface-container-lowest font-label-sm text-label-sm tracking-wide">
-          8,000 Sq. Ft. Air-Conditioned Floor
-        </span>
-</div>
-<h1 class="font-display-lg text-display-lg text-surface-container-lowest tracking-tight leading-tight">
-        Kadamba Supermart — <span class="text-tertiary-fixed">11,000+ Products</span> Under One Roof
+<section class="relative w-full rounded-xl bg-[#1C3B2D] border border-[#C5A66A]/25 shadow-md mb-space-xl" id="supermart-hero">
+  <div class="absolute inset-0 z-0 rounded-xl overflow-hidden">
+    <img class="w-full h-full object-cover object-center brightness-[0.55]" src="https://images.unsplash.com/photo-1578916171728-46686eac8d58?auto=format&fit=crop&w=1400&q=85" alt="Kadamba Supermart wide well-lit cooperative supermarket aisles in Sirsi"/>
+    <div class="absolute inset-0 bg-gradient-to-r from-[#1C3B2D]/94 via-[#1C3B2D]/82 to-[#1C3B2D]/58"></div>
+  </div>
+  <div class="relative z-10 px-6 py-9 sm:px-10 sm:py-12 lg:px-14 lg:py-14 max-w-4xl flex flex-col gap-5 text-white">
+    <div class="flex items-center gap-2.5 flex-wrap">
+      <span class="px-3 py-1 rounded bg-[#244C3A] border border-[#C5A66A]/60 text-[#F7F5ED] text-[11px] font-semibold uppercase tracking-[0.1em] inline-flex items-center gap-1.5">
+        <span class="material-symbols-outlined text-[14px] text-[#C5A66A]">eco</span>
+        <span>Sirsi's Largest Co-Op Supermart</span>
+      </span>
+      <span class="px-3 py-1 rounded bg-white/10 backdrop-blur-sm border border-[#F7F5ED]/25 text-[#F7F5ED] text-[11px] font-medium tracking-wide">
+        8,000 Sq. Ft. Air-Conditioned Floor
+      </span>
+    </div>
+    <div class="flex flex-col gap-3">
+      <h1 class="font-display-lg text-[30px] sm:text-[38px] lg:text-[44px] text-white tracking-tight leading-[1.14]">
+        Kadamba Supermart — <span class="text-[#E4C98B]">11,000+ Products</span> Under One Roof
       </h1>
-<p class="font-body-lg text-body-lg text-surface-container max-w-2xl">
+      <p class="text-[15px] sm:text-[17px] leading-relaxed text-[#EAE6D8] max-w-2xl">
         Experience seamless retail blending modern aisle convenience with ancestral Malenadu authenticity. Daily fresh harvest from local agriculturists, heritage farm provisions, and branded household daily goods.
       </p>
-<!-- Integrated Search & Filter Controls -->
-<div class="mt-space-sm w-full max-w-3xl flex flex-col gap-space-sm">
-<div class="flex flex-col sm:flex-row gap-space-xs bg-surface-container-lowest p-1.5 rounded-2xl shadow-lg">
-<div class="flex-1 flex items-center px-space-md gap-space-sm">
-<span class="material-symbols-outlined text-primary text-[24px]">search</span>
-<input class="w-full bg-transparent py-2.5 text-on-surface font-body-md text-body-md focus:outline-none placeholder:text-on-surface-variant/70" id="product-search-input" placeholder="Search by crop, brand, ghee, or grocery SKU..." type="text"/>
-</div>
-<button class="px-space-lg py-3 rounded-xl bg-primary text-on-primary font-label-lg text-label-lg hover:bg-primary-container transition-all shadow-sm flex items-center justify-center gap-2" type="button">
-<span>Explore Aisle</span>
-<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
-</button>
-</div>
-<!-- Filter Categories Tabs -->
-<div class="flex items-center gap-2 overflow-x-auto py-1 no-scrollbar">
-<button class="cat-pill active shrink-0 px-space-md py-1.5 rounded-full bg-primary-container text-on-primary font-label-md text-label-md transition-all shadow-sm" data-category="all">
-            All Departments
+    </div>
+    <!-- Integrated Search & Filter Controls -->
+    <div class="pt-1 w-full max-w-3xl flex flex-col gap-3.5">
+      <div class="relative w-full">
+        <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-1.5 bg-white p-1.5 rounded-lg border border-[#244C3A]/15 shadow-lg focus-within:border-[#C5A66A] transition-colors">
+          <div class="flex-1 flex items-center pl-3 pr-1 gap-2.5 min-w-0">
+            <span class="material-symbols-outlined text-[#244C3A] text-[22px] shrink-0">search</span>
+            <input id="product-search-input" type="text" autocomplete="off" aria-label="Search by crop, brand, ghee, or grocery SKU" aria-controls="supermart-search-suggestions" aria-expanded="false" placeholder="Search by crop, brand, ghee, or grocery SKU..." class="w-full bg-transparent py-2 text-[#303B35] text-[14px] focus:outline-none placeholder:text-[#55625B]/75"/>
+            <button id="supermart-search-clear" type="button" aria-label="Clear product search" class="hidden w-7 h-7 rounded-md text-[#55625B] hover:text-[#244C3A] hover:bg-[#F7F5ED] flex items-center justify-center shrink-0 transition-colors">
+              <span class="material-symbols-outlined text-[18px]">close</span>
+            </button>
+          </div>
+          <button id="explore-aisle-btn" type="button" class="px-5 py-2.5 rounded-md bg-[#244C3A] hover:bg-[#1B3A2C] text-white font-semibold text-[13px] transition-colors shadow-sm flex items-center justify-center gap-2 shrink-0">
+            <span>Explore Aisle</span>
+            <span class="material-symbols-outlined text-[17px] text-[#C5A66A]">arrow_forward</span>
           </button>
-<button class="cat-pill shrink-0 px-space-md py-1.5 rounded-full bg-surface-container-lowest/90 hover:bg-surface-container-lowest text-on-surface font-label-md text-label-md transition-all shadow-sm" data-category="fresh">
-            Fresh Groceries &amp; Veggies
-          </button>
-<button class="cat-pill shrink-0 px-space-md py-1.5 rounded-full bg-surface-container-lowest/90 hover:bg-surface-container-lowest text-on-surface font-label-md text-label-md transition-all shadow-sm" data-category="spices">
-            Malenadu Spices &amp; Areca
-          </button>
-<button class="cat-pill shrink-0 px-space-md py-1.5 rounded-full bg-surface-container-lowest/90 hover:bg-surface-container-lowest text-on-surface font-label-md text-label-md transition-all shadow-sm" data-category="dairy">
-            Dairy &amp; Ghee
-          </button>
-<button class="cat-pill shrink-0 px-space-md py-1.5 rounded-full bg-surface-container-lowest/90 hover:bg-surface-container-lowest text-on-surface font-label-md text-label-md transition-all shadow-sm" data-category="wellness">
-            Ayurvedic &amp; Wellness
-          </button>
-<button class="cat-pill shrink-0 px-space-md py-1.5 rounded-full bg-surface-container-lowest/90 hover:bg-surface-container-lowest text-on-surface font-label-md text-label-md transition-all shadow-sm" data-category="essentials">
-            Household Essentials
-          </button>
-<button class="cat-pill shrink-0 px-space-md py-1.5 rounded-full bg-surface-container-lowest/90 hover:bg-surface-container-lowest text-on-surface font-label-md text-label-md transition-all shadow-sm" data-category="snacks">
-            Snacks &amp; Beverages
-          </button>
-</div>
-</div>
-</div>
+        </div>
+        <!-- Live Product Suggestions Dropdown -->
+        <div id="supermart-search-suggestions" role="listbox" aria-label="Suggested products and departments" class="hidden absolute left-0 right-0 top-full mt-1.5 z-30 bg-white rounded-lg border border-[#244C3A]/20 shadow-xl overflow-hidden max-h-72 overflow-y-auto"></div>
+      </div>
+      <!-- Filter Categories Tabs -->
+      <div class="flex flex-wrap items-center gap-2 py-1" role="tablist" aria-label="Department Filters">
+        <button type="button" class="cat-pill active shrink-0 px-3.5 py-1.5 rounded-full bg-[#C5A66A] text-[#1C3B2D] border border-[#C5A66A] font-semibold text-[12px] hover:bg-[#D5B982] transition-all duration-150 shadow-sm" data-category="all">
+          All Departments
+        </button>
+        <button type="button" class="cat-pill shrink-0 px-3.5 py-1.5 rounded-full bg-white/95 text-[#244C3A] border border-white/40 hover:bg-[#F7F5ED] hover:border-[#C5A66A] hover:-translate-y-0.5 font-medium text-[12px] transition-all duration-150 shadow-sm" data-category="fresh">
+          Fresh Groceries &amp; Veggies
+        </button>
+        <button type="button" class="cat-pill shrink-0 px-3.5 py-1.5 rounded-full bg-white/95 text-[#244C3A] border border-white/40 hover:bg-[#F7F5ED] hover:border-[#C5A66A] hover:-translate-y-0.5 font-medium text-[12px] transition-all duration-150 shadow-sm" data-category="spices">
+          Malenadu Spices &amp; Areca
+        </button>
+        <button type="button" class="cat-pill shrink-0 px-3.5 py-1.5 rounded-full bg-white/95 text-[#244C3A] border border-white/40 hover:bg-[#F7F5ED] hover:border-[#C5A66A] hover:-translate-y-0.5 font-medium text-[12px] transition-all duration-150 shadow-sm" data-category="dairy">
+          Dairy &amp; Ghee
+        </button>
+        <button type="button" class="cat-pill shrink-0 px-3.5 py-1.5 rounded-full bg-white/95 text-[#244C3A] border border-white/40 hover:bg-[#F7F5ED] hover:border-[#C5A66A] hover:-translate-y-0.5 font-medium text-[12px] transition-all duration-150 shadow-sm" data-category="wellness">
+          Ayurvedic &amp; Wellness
+        </button>
+        <button type="button" class="cat-pill shrink-0 px-3.5 py-1.5 rounded-full bg-white/95 text-[#244C3A] border border-white/40 hover:bg-[#F7F5ED] hover:border-[#C5A66A] hover:-translate-y-0.5 font-medium text-[12px] transition-all duration-150 shadow-sm" data-category="essentials">
+          Household Essentials
+        </button>
+        <button type="button" class="cat-pill shrink-0 px-3.5 py-1.5 rounded-full bg-white/95 text-[#244C3A] border border-white/40 hover:bg-[#F7F5ED] hover:border-[#C5A66A] hover:-translate-y-0.5 font-medium text-[12px] transition-all duration-150 shadow-sm" data-category="snacks">
+          Snacks &amp; Beverages
+        </button>
+      </div>
+    </div>
+  </div>
 </section>
 <!-- Section 2: Featured Malenadu Shelf (Local Heritage Groceries) -->
-<section class="flex flex-col gap-space-lg mb-space-xl">
+<section id="featured-shelf" class="scroll-mt-36 flex flex-col gap-space-lg mb-space-xl">
 <div class="flex flex-col md:flex-row md:items-end justify-between gap-space-sm">
 <div class="flex flex-col">
 <div class="flex items-center gap-space-xs text-secondary font-label-sm text-label-sm uppercase tracking-widest">
@@ -99,7 +212,7 @@
 <p class="font-body-md text-body-md text-on-surface-variant">Procured directly from Uttara Kannada agrarian families and certified organic cultivators.</p>
 </div>
 <div class="flex items-center gap-space-sm">
-<span class="font-label-md text-label-md text-on-surface-variant">Showing 8 priority member staples</span>
+<span id="supermart-count-label" class="font-label-md text-label-md text-on-surface-variant">Showing 8 of 8 priority member staples</span>
 <button class="px-space-md py-2 rounded-lg bg-surface-container-high hover:bg-surface-container-highest text-primary font-label-md text-label-md transition-colors flex items-center gap-1" id="view-all-btn">
 <span>Full 11k Inventory</span>
 <span class="material-symbols-outlined text-[16px]">tune</span>
@@ -109,7 +222,7 @@
 <!-- 8 Elevated Product Cards Grid -->
 <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-space-lg" id="product-grid">
 <!-- Product 1 -->
-<div class="group flex flex-col rounded-2xl bg-surface-container-lowest shadow-sm hover:shadow-2xl transition-all duration-300 relative overflow-hidden card-3d" data-tilt-3d>
+<div data-category="spices" class="group flex flex-col rounded-lg bg-white border border-[#244C3A]/12 shadow-sm hover:border-[#244C3A]/35 hover:shadow-md transition-all duration-200 relative overflow-hidden">
 <div class="absolute top-3 left-3 z-10">
 <span class="px-2.5 py-1 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm uppercase shadow-sm">
             19% OFF
@@ -121,7 +234,7 @@
 </button>
 </div>
 <div class="h-48 w-full bg-surface-container-low overflow-hidden relative">
-<div class="w-full h-full bg-cover bg-center group-hover:scale-105 transition-transform duration-500" data-alt="Traditional solid blocks of golden organic Sirsi jaggery wrapped in natural banana fibre string resting over rustic clay platform." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBOeka6YC8BGUfy1pHOVMiPr2FmUIUSwyciqIDZecmkQUaNx96cmLbobfUwErZqbhLbgQkWdEzwMLcT4VLroHT_d0k7oDm5V0u38U3JBZ5o6u0wZR0ISpp6EpEUTCrK_DjClHass4N0jtYt3KbJYgpAflwR3jGJVztLhW5Yk3jX0EvT5rFXGRNg70jzXlPxkaX7egS3oQl6x9A9ARvYSvGI4oemLt8Lm5NPzeZVgFSL')"></div>
+<div class="w-full h-full bg-cover bg-center group-hover:scale-105 transition-transform duration-500" data-alt="Traditional solid blocks of golden organic Sirsi jaggery wrapped in natural banana fibre string resting over rustic clay platform." style="background-image: url('https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?auto=format&fit=crop&w=1000&q=85')"></div>
 <span class="absolute bottom-2 left-2 px-2 py-0.5 rounded bg-secondary-container text-on-secondary-container font-label-sm text-label-sm flex items-center gap-1">
 <span class="material-symbols-outlined text-[12px]">verified</span> Sirsi Origin
           </span>
@@ -129,12 +242,7 @@
 <div class="p-space-md flex flex-col flex-1 justify-between gap-space-sm">
 <div class="flex flex-col gap-1">
 <span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wide">Pantry • 1 kg Block</span>
-<div class="flex items-center justify-between gap-1">
-      <h3 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors">Farm Fresh Organic Jaggery</h3>
-      <button data-open-3d="jaggery" class="btn-3d-view text-xs px-2 py-0.5 rounded-full font-bold flex items-center gap-0.5 shrink-0" title="Inspect 360° 3D Model">
-        <span class="material-symbols-outlined text-[13px]">3d_rotation</span> 3D
-      </button>
-    </div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors">Farm Fresh Organic Jaggery</h3>
 <p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">Authentic chemical-free Sirsi bella, mineral-dense, slow-boiled in open copper pans.</p>
 </div>
 <div class="pt-space-sm flex items-center justify-between">
@@ -153,7 +261,7 @@
 </div>
 </div>
 <!-- Product 2 -->
-<div class="group flex flex-col rounded-2xl bg-surface-container-lowest shadow-sm hover:shadow-2xl transition-all duration-300 relative overflow-hidden card-3d" data-tilt-3d>
+<div data-category="spices" class="group flex flex-col rounded-lg bg-white border border-[#244C3A]/12 shadow-sm hover:border-[#244C3A]/35 hover:shadow-md transition-all duration-200 relative overflow-hidden">
 <div class="absolute top-3 left-3 z-10">
 <span class="px-2.5 py-1 rounded-full bg-primary-fixed text-on-primary-fixed-variant font-label-sm text-label-sm uppercase shadow-sm">
             14% OFF
@@ -165,7 +273,7 @@
 </button>
 </div>
 <div class="h-48 w-full bg-surface-container-low overflow-hidden relative">
-<div class="w-full h-full bg-cover bg-center group-hover:scale-105 transition-transform duration-500" data-alt="Vibrant dried wrinkled deep red Byadgi chillies piled high inside traditional woven cane basket with scattered Malnad whole spices." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAKhiGUcPBsQy8IExiD3llVnyXnvIoGY8bwCCPSEhd5TQxG_IvSSh4iPyrqwrYbQoycfFdOBxZVTo-uEl-r5J8bg95kxc2PEKmSoza_2KHa7lW2HIxis5QIyhA5Igsqk7SVxkv8R0xGa605x6qi3T5kPo0q-qsNP-FZreJJO9U-VKurMNliuzxh_tUZyveGnqyeMbmGfVM96iY_t6obpNdk8VqeltqPIlUOJx_oMHPD')"></div>
+<div class="w-full h-full bg-cover bg-center group-hover:scale-105 transition-transform duration-500" data-alt="Vibrant dried wrinkled deep red Byadgi chillies piled high inside traditional woven cane basket with scattered Malnad whole spices." style="background-image: url('https://images.unsplash.com/photo-1532336414038-cf19250c5757?auto=format&fit=crop&w=1000&q=85')"></div>
 <span class="absolute bottom-2 left-2 px-2 py-0.5 rounded bg-secondary-container text-on-secondary-container font-label-sm text-label-sm flex items-center gap-1">
 <span class="material-symbols-outlined text-[12px]">verified</span> GI Tagged
           </span>
@@ -173,12 +281,7 @@
 <div class="p-space-md flex flex-col flex-1 justify-between gap-space-sm">
 <div class="flex flex-col gap-1">
 <span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wide">Spices • 500g Pack</span>
-<div class="flex items-center justify-between gap-1">
-      <h3 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors">Malenadu Byadgi Chillies</h3>
-      <button data-open-3d="byadagi" class="btn-3d-view text-xs px-2 py-0.5 rounded-full font-bold flex items-center gap-0.5 shrink-0" title="Inspect 360° 3D Model">
-        <span class="material-symbols-outlined text-[13px]">3d_rotation</span> 3D
-      </button>
-    </div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors">Malenadu Byadgi Chillies</h3>
 <p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">Lustrous natural deep red color with mild, aromatic warmth. Sun-dried in coastal Malnad.</p>
 </div>
 <div class="pt-space-sm flex items-center justify-between">
@@ -197,7 +300,7 @@
 </div>
 </div>
 <!-- Product 3 -->
-<div class="group flex flex-col rounded-2xl bg-surface-container-lowest shadow-sm hover:shadow-2xl transition-all duration-300 relative overflow-hidden card-3d" data-tilt-3d>
+<div data-category="dairy" class="group flex flex-col rounded-lg bg-white border border-[#244C3A]/12 shadow-sm hover:border-[#244C3A]/35 hover:shadow-md transition-all duration-200 relative overflow-hidden">
 <div class="absolute top-3 left-3 z-10">
 <span class="px-2.5 py-1 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm uppercase shadow-sm">
             Bestseller
@@ -209,7 +312,7 @@
 </button>
 </div>
 <div class="h-48 w-full bg-surface-container-low overflow-hidden relative">
-<div class="w-full h-full bg-cover bg-center group-hover:scale-105 transition-transform duration-500" data-alt="Traditional glass jar of golden grainy clarified cow ghee beside green betel leaves and copper ladle in morning sunlight." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCvdZJfeNdlshUo6y8IbCfQxVjZ-cf1g89DxePNqYOoaDYnN677lS0HsssssIuYg-eox33cY808Q_bqFj9N4Vk71jB8le-nU1A4dUsb5IxJ7A6CjW8aqDA08ZBuSckZX71PQ-J-i5C6GWijD96kgjm19HrxlhHU9HEb-0STdCnsvXHZ9jd3r7vnjjiaVASgKzdFL1nYOIv3A_e1JX4AAgrN5xS-Ca7zdYshkcfJyOI7')"></div>
+<div class="w-full h-full bg-cover bg-center group-hover:scale-105 transition-transform duration-500" data-alt="Traditional glass jar of golden grainy clarified cow ghee beside green betel leaves and copper ladle in morning sunlight." style="background-image: url('https://images.unsplash.com/photo-1550583724-b2692b85b150?auto=format&fit=crop&w=1000&q=85')"></div>
 <span class="absolute bottom-2 left-2 px-2 py-0.5 rounded bg-surface-container-highest text-on-surface font-label-sm text-label-sm flex items-center gap-1">
 <span class="material-symbols-outlined text-[12px]">local_shipping</span> Bilona Style
           </span>
@@ -217,12 +320,7 @@
 <div class="p-space-md flex flex-col flex-1 justify-between gap-space-sm">
 <div class="flex flex-col gap-1">
 <span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wide">Dairy • 500ml Glass Jar</span>
-<div class="flex items-center justify-between gap-1">
-      <h3 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors">Saras Pure Cow Ghee</h3>
-      <button data-open-3d="coconutoil" class="btn-3d-view text-xs px-2 py-0.5 rounded-full font-bold flex items-center gap-0.5 shrink-0" title="Inspect 360° 3D Model">
-        <span class="material-symbols-outlined text-[13px]">3d_rotation</span> 3D
-      </button>
-    </div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface group-hover:text-primary transition-colors">Saras Pure Cow Ghee</h3>
 <p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">Slow-churned, rich granulated texture with unmatched sweet nutty aroma.</p>
 </div>
 <div class="pt-space-sm flex items-center justify-between">
@@ -241,7 +339,7 @@
 </div>
 </div>
 <!-- Product 4 -->
-<div class="group flex flex-col rounded-2xl bg-surface-container-lowest shadow-sm hover:shadow-2xl transition-all duration-300 relative overflow-hidden card-3d" data-tilt-3d>
+<div data-category="snacks" class="group flex flex-col rounded-lg bg-white border border-[#244C3A]/12 shadow-sm hover:border-[#244C3A]/35 hover:shadow-md transition-all duration-200 relative overflow-hidden">
 <div class="absolute top-3 left-3 z-10">
 <span class="px-2.5 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm uppercase shadow-sm">
             15% OFF
@@ -253,7 +351,7 @@
 </button>
 </div>
 <div class="h-48 w-full bg-surface-container-low overflow-hidden relative">
-<div class="w-full h-full bg-cover bg-center group-hover:scale-105 transition-transform duration-500" data-alt="Classic South Indian brass davara tumbler containing frothy steaming filter coffee placed alongside premium coffee powder box on teak surface." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDF2h92OcJRX7Q7Sw80aXqEyT6-EZjZmiCsi1awWjR4_rFOP2sP5CNkqouk0Mog5Liho4koQ0Okph-FeAMr5lpLXTh62njjuZdADj0rSUMV2GkhgUjSZA9MzTi1DbfH-ELkK5Yz6DDEXbvvVNpnNeZ-rrF0GBzyHLgYg9gkUcLDh9bKm99QpHfYU6M-kqwFwfAp2OCIWX1ztOkRTTbHpmoQrYpP0Q7nhg3ykaVaiih2')"></div>
+<div class="w-full h-full bg-cover bg-center group-hover:scale-105 transition-transform duration-500" data-alt="Classic South Indian brass davara tumbler containing frothy steaming filter coffee placed alongside premium coffee powder box on teak surface." style="background-image: url('https://images.unsplash.com/photo-1559056199-641a0ac8b55e?auto=format&fit=crop&w=1000&q=85')"></div>
 <span class="absolute bottom-2 left-2 px-2 py-0.5 rounded bg-surface-container-highest text-on-surface font-label-sm text-label-sm">
             Chicory Blend 80:20
           </span>
@@ -280,7 +378,7 @@
 </div>
 </div>
 <!-- Product 5 -->
-<div class="group flex flex-col rounded-2xl bg-surface-container-lowest shadow-sm hover:shadow-2xl transition-all duration-300 relative overflow-hidden card-3d" data-tilt-3d>
+<div data-category="wellness" class="group flex flex-col rounded-lg bg-white border border-[#244C3A]/12 shadow-sm hover:border-[#244C3A]/35 hover:shadow-md transition-all duration-200 relative overflow-hidden">
 <div class="absolute top-3 left-3 z-10">
 <span class="px-2.5 py-1 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm uppercase shadow-sm">
             Curcumin 5.2%
@@ -292,7 +390,7 @@
 </button>
 </div>
 <div class="h-48 w-full bg-surface-container-low overflow-hidden relative">
-<div class="w-full h-full bg-cover bg-center group-hover:scale-105 transition-transform duration-500" data-alt="Bright golden raw turmeric rhizomes next to a glass bowl of pulverized pure turmeric powder on handwoven hessian cloth." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDIL5TJLA29EQDoMzQ-E51IuJpQzR8c0LLrZ_eo7ZGgtneb6tgQOGmGtamvp_IowAiAovgKmK9PNDk6lthBGvpfdKDnDRp8TDJ5iiuTPyV5GU_5PtquEw84UfCOajEVSyegY5FcMlXbaaJ4U8ERGgQfLTzljJ7xBU124tl7XJB0o6ckyUyo-BpeHJ_yBxrd1EANf96xQJQiqRvdYGPceKlZXtk3Fwzmg6n1fdTB5BOD')"></div>
+<div class="w-full h-full bg-cover bg-center group-hover:scale-105 transition-transform duration-500" data-alt="Bright golden raw turmeric rhizomes next to a glass bowl of pulverized pure turmeric powder on handwoven hessian cloth." style="background-image: url('https://images.unsplash.com/photo-1666818398897-381dd5eb9139?auto=format&fit=crop&w=1000&q=85')"></div>
 <span class="absolute bottom-2 left-2 px-2 py-0.5 rounded bg-secondary-container text-on-secondary-container font-label-sm text-label-sm flex items-center gap-1">
 <span class="material-symbols-outlined text-[12px]">eco</span> Pesticide-Free
           </span>
@@ -319,7 +417,7 @@
 </div>
 </div>
 <!-- Product 6 -->
-<div class="group flex flex-col rounded-2xl bg-surface-container-lowest shadow-sm hover:shadow-2xl transition-all duration-300 relative overflow-hidden card-3d" data-tilt-3d>
+<div data-category="snacks" class="group flex flex-col rounded-lg bg-white border border-[#244C3A]/12 shadow-sm hover:border-[#244C3A]/35 hover:shadow-md transition-all duration-200 relative overflow-hidden">
 <div class="absolute top-3 left-3 z-10">
 <span class="px-2.5 py-1 rounded-full bg-primary-fixed text-on-primary-fixed-variant font-label-sm text-label-sm uppercase shadow-sm">
             18% OFF
@@ -331,7 +429,7 @@
 </button>
 </div>
 <div class="h-48 w-full bg-surface-container-low overflow-hidden relative">
-<div class="w-full h-full bg-cover bg-center group-hover:scale-105 transition-transform duration-500" data-alt="Appetizing chocolate chip cookies stacked on ceramic plate with a glass of fresh milk on modern timber tabletop." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBjqze9gAHxxxiWd5ByxG3LTYR41uN9oF4dWpfe6rsZ6V-4MRYSvZeJm0bBsOd8tguncFKw6bmYzUNorC3sHBRLUpwVu9jKWMo65x-EKRllivvdHyf4pxXjNUxtU8GBkiUQQE7YEWjP1VuisyXB0n_PfoM35lV7QJM_ZMSiPt5Q3rLkr5MSwDdbkaG4n-eTrVeb8zZWOJLnJ4QFpG_mJHCtwQCfxYI_bgzA6zaBvAbr')"></div>
+<div class="w-full h-full bg-cover bg-center group-hover:scale-105 transition-transform duration-500" data-alt="Appetizing chocolate chip cookies stacked on ceramic plate with a glass of fresh milk on modern timber tabletop." style="background-image: url('https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=1000&q=85')"></div>
 <span class="absolute bottom-2 left-2 px-2 py-0.5 rounded bg-surface-container-highest text-on-surface font-label-sm text-label-sm">
             Tea-Time Favorite
           </span>
@@ -358,7 +456,7 @@
 </div>
 </div>
 <!-- Product 7 -->
-<div class="group flex flex-col rounded-2xl bg-surface-container-lowest shadow-sm hover:shadow-2xl transition-all duration-300 relative overflow-hidden card-3d" data-tilt-3d>
+<div data-category="fresh" class="group flex flex-col rounded-lg bg-white border border-[#244C3A]/12 shadow-sm hover:border-[#244C3A]/35 hover:shadow-md transition-all duration-200 relative overflow-hidden">
 <div class="absolute top-3 left-3 z-10">
 <span class="px-2.5 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm uppercase shadow-sm">
             Today's Santhe Pick
@@ -370,7 +468,7 @@
 </button>
 </div>
 <div class="h-48 w-full bg-surface-container-low overflow-hidden relative">
-<div class="w-full h-full bg-cover bg-center group-hover:scale-105 transition-transform duration-500" data-alt="Rustic wicker hamper filled with freshly harvested green leafy vegetables, bottle gourd, drumsticks, and farm-fresh ginger from Sirsi countryside." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDks4YP_ATnPvfnzkLnWcuDwrvXcsnDac9wRrhU3Hja6whwAPzylN1Rm4fJKJwNz-zKWgCjyPj_wkkJN9wfnNwwOiOgHFDUPellldvG6xuKERFD8dnbwKjOjwqrhW9lIYyBVkYeKMArXC0yin_wMN-GifWXSKCB4QURtzmmGwLMXW9mxQO8YbMYE_D4bKj4tuPWj2oxmYNaQPQqHZiUFa5N-dLEqaytrw9koJx1NLi1')"></div>
+<div class="w-full h-full bg-cover bg-center group-hover:scale-105 transition-transform duration-500" data-alt="Rustic wicker hamper filled with freshly harvested green leafy vegetables, bottle gourd, drumsticks, and farm-fresh ginger from Sirsi countryside." style="background-image: url('https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1200&q=85')"></div>
 <span class="absolute bottom-2 left-2 px-2 py-0.5 rounded bg-secondary text-on-secondary font-label-sm text-label-sm flex items-center gap-1">
 <span class="material-symbols-outlined text-[12px]">water_drop</span> Harvested 5 AM
           </span>
@@ -397,7 +495,7 @@
 </div>
 </div>
 <!-- Product 8 -->
-<div class="group flex flex-col rounded-2xl bg-surface-container-lowest shadow-sm hover:shadow-2xl transition-all duration-300 relative overflow-hidden card-3d" data-tilt-3d>
+<div data-category="essentials" class="group flex flex-col rounded-lg bg-white border border-[#244C3A]/12 shadow-sm hover:border-[#244C3A]/35 hover:shadow-md transition-all duration-200 relative overflow-hidden">
 <div class="absolute top-3 left-3 z-10">
 <span class="px-2.5 py-1 rounded-full bg-surface-container-high text-on-surface font-label-sm text-label-sm uppercase shadow-sm">
             Multipack Value
@@ -409,7 +507,7 @@
 </button>
 </div>
 <div class="h-48 w-full bg-surface-container-low overflow-hidden relative">
-<div class="w-full h-full bg-cover bg-center group-hover:scale-105 transition-transform duration-500" data-alt="Four bars of herbal neem and tulsi bath soap wrapped in clean packaging arranged beside green Ayurvedic leaves on light soapstone." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuB_W1dJsy_Or5kWtQxpUX1u8pRq4WcNNJG5uZW43KKLBR9DMus5dux7bkhxLDqGtUHZH3YI3fMAVs2ZIJLe1U1ZuzcnjLj7DvFH_Dwb5srk1FcRHcNwdC1VxzLs4Iiip5yBb3yTTTSF_VnwOo6b7KWZsjt-P5zZZ9X_7V3Cgp6P9jmBDbRDk183lERakC1C4vbPg29oOaYn5XNWub3lYEjoh75jOKBJpiXGUO4EWgz-')"></div>
+<div class="w-full h-full bg-cover bg-center group-hover:scale-105 transition-transform duration-500" data-alt="Four bars of herbal neem and tulsi bath soap wrapped in clean packaging arranged beside green Ayurvedic leaves on light soapstone." style="background-image: url('https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fit=crop&w=1000&q=85')"></div>
 <span class="absolute bottom-2 left-2 px-2 py-0.5 rounded bg-surface-container-highest text-on-surface font-label-sm text-label-sm">
             Pack of 4
           </span>
@@ -446,7 +544,7 @@
 </div>
 <div class="grid grid-cols-1 md:grid-cols-3 gap-space-lg">
 <!-- Differentiator 1 -->
-<div class="flex flex-col rounded-xl bg-surface-container-lowest p-space-lg shadow-sm hover:shadow-md transition-shadow relative overflow-hidden">
+<div class="flex flex-col rounded-lg bg-surface-container-lowest border border-[#244C3A]/12 p-space-lg shadow-sm hover:border-[#244C3A]/30 hover:shadow-md transition-all duration-200 relative overflow-hidden">
 <div class="w-14 h-14 rounded-xl bg-primary-fixed flex items-center justify-center text-primary mb-space-md shadow-sm">
 <span class="material-symbols-outlined text-[32px]">mode_fan</span>
 </div>
@@ -463,7 +561,7 @@
 </div>
 </div>
 <!-- Differentiator 2 -->
-<div class="flex flex-col rounded-xl bg-surface-container-lowest p-space-lg shadow-sm hover:shadow-md transition-shadow relative overflow-hidden">
+<div class="flex flex-col rounded-lg bg-surface-container-lowest border border-[#244C3A]/12 p-space-lg shadow-sm hover:border-[#244C3A]/30 hover:shadow-md transition-all duration-200 relative overflow-hidden">
 <div class="w-14 h-14 rounded-xl bg-secondary-container flex items-center justify-center text-secondary mb-space-md shadow-sm">
 <span class="material-symbols-outlined text-[32px]">speed</span>
 </div>
@@ -480,7 +578,7 @@
 </div>
 </div>
 <!-- Differentiator 3 -->
-<div class="flex flex-col rounded-xl bg-surface-container-lowest p-space-lg shadow-sm hover:shadow-md transition-shadow relative overflow-hidden">
+<div class="flex flex-col rounded-lg bg-surface-container-lowest border border-[#244C3A]/12 p-space-lg shadow-sm hover:border-[#244C3A]/30 hover:shadow-md transition-all duration-200 relative overflow-hidden">
 <div class="w-14 h-14 rounded-xl bg-tertiary-fixed flex items-center justify-center text-tertiary mb-space-md shadow-sm">
 <span class="material-symbols-outlined text-[32px]">local_shipping</span>
 </div>
@@ -513,7 +611,7 @@
 <div class="grid grid-cols-1 md:grid-cols-12 gap-space-md">
 <!-- Photo 1: Main Aisles (Spans 7 cols) -->
 <div class="gallery-card group md:col-span-7 h-80 rounded-2xl relative overflow-hidden shadow-md cursor-pointer">
-<div class="w-full h-full bg-cover bg-center transition-transform duration-700 group-hover:scale-105" data-alt="Wide perspective shot of bright, impeccably organized supermarket grocery aisles with shelves full of food provisions and overhead illuminated directional signage." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDh8BiGmV3lIEwcQkWEJ1nShDr8n3wEXcksv-8pAgSn-ocrBZB43LIo8qD6RpEVv8j7gbemzmDFg1osXPXEPgPF0X2kmuV65_Jkcz3G0y3ZGgUxlOFZJ5ivolbMY94e3IfnuYyqAigoTW1L3aSDQzAe7rS_7RXEJZ8r9bMnJsvE0c3Q-iitw_8gQEP9gohX-2nEsBrqk9b0YRRFgnuQ0noFBOrBFFebDyTQlm_oNrCh')"></div>
+<div class="w-full h-full bg-cover bg-center transition-transform duration-700 group-hover:scale-105" data-alt="Wide perspective shot of bright, impeccably organized supermarket grocery aisles with shelves full of food provisions and overhead illuminated directional signage." style="background-image: url('https://images.unsplash.com/photo-1578916171728-46686eac8d58?auto=format&fit=crop&w=1400&q=85')"></div>
 <div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/90 via-inverse-surface/30 to-transparent"></div>
 <div class="absolute bottom-0 left-0 right-0 p-space-lg flex justify-between items-end">
 <div class="flex flex-col">
@@ -528,7 +626,7 @@
 </div>
 <!-- Photo 2: Produce Santhe (Spans 5 cols) -->
 <div class="gallery-card group md:col-span-5 h-80 rounded-2xl relative overflow-hidden shadow-md cursor-pointer">
-<div class="w-full h-full bg-cover bg-center transition-transform duration-700 group-hover:scale-105" data-alt="Traditional market style fresh vegetable stall inside retail store with colorful baskets of fresh native cucumbers, tomatoes, greens, and root herbs." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDEUJGvFyfsnvsJyTzMUyTWB2ENLzljxx1LGBfds6bai2L7DoKfBOJ7JLrrL3ZmoDzHdQKJkDwbt_tNkyHSQ8wwHOYXAsqdU-XT3-zLBDKGrroUDuPVMQUC9WBwa_O19lhyzf68Tz45tmzFcGbkmyLn4ZI-LbKJmcGpGOSX04xhGT-5Hhh7v8urEIci443tmYMxluZ-4WKePGsNQRyhE54h2jL2GOuklOsCkOK8VKpz')"></div>
+<div class="w-full h-full bg-cover bg-center transition-transform duration-700 group-hover:scale-105" data-alt="Traditional market style fresh vegetable stall inside retail store with colorful baskets of fresh native cucumbers, tomatoes, greens, and root herbs." style="background-image: url('https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1200&q=85')"></div>
 <div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/90 via-inverse-surface/30 to-transparent"></div>
 <div class="absolute bottom-0 left-0 right-0 p-space-lg flex justify-between items-end">
 <div class="flex flex-col">
@@ -543,7 +641,7 @@
 </div>
 <!-- Photo 3: Malenadu Spices (Spans 5 cols) -->
 <div class="gallery-card group md:col-span-5 h-80 rounded-2xl relative overflow-hidden shadow-md cursor-pointer">
-<div class="w-full h-full bg-cover bg-center transition-transform duration-700 group-hover:scale-105" data-alt="Specialized wooden display counter showcasing artisanal jars of whole black pepper, cardamom pods, cinnamon bark, and areca nut derivative items." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBssuAo56nDWVCaDrm1e7EFuiLm6QclMyCIaJkh4un2mQcEI9S_M4g00Be3NuZ5g0ejUTLevxoygBpiVlpfaQVexXgXkbN0ICK7wadHdRw_zTSlIyK7Q8O03CmVPDzNoJk2oCPnOAo-h7nVcKaIaaLuzW48HHv9q9F6Ntf4oxCX7Iv6fw0flVHdptBMkA5QRzHd-yI6tgjsYvYjDSPp2emPPI0t93ADNg3c_ZTwQzVt')"></div>
+<div class="w-full h-full bg-cover bg-center transition-transform duration-700 group-hover:scale-105" data-alt="Specialized wooden display counter showcasing artisanal jars of whole black pepper, cardamom pods, cinnamon bark, and areca nut derivative items." style="background-image: url('https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&w=1000&q=85')"></div>
 <div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/90 via-inverse-surface/30 to-transparent"></div>
 <div class="absolute bottom-0 left-0 right-0 p-space-lg flex justify-between items-end">
 <div class="flex flex-col">
@@ -558,7 +656,7 @@
 </div>
 <!-- Photo 4: Fast Checkouts (Spans 7 cols) -->
 <div class="gallery-card group md:col-span-7 h-80 rounded-2xl relative overflow-hidden shadow-md cursor-pointer">
-<div class="w-full h-full bg-cover bg-center transition-transform duration-700 group-hover:scale-105" data-alt="Modern supermarket checkout counters with cashier screens, digital payment machines, and swift moving organized customer exit lanes." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBkWhZ_cwublVQLoM3LG9G2F2bRIiFcF7sczyTDyeTXEqGQgdGw2nBvSM66Ct0lOzb01pZKtjB2TJ3Es-77hZcuCG0Aa62eQYTci5i-Trp22w1Bzh-ydKc5qt-o1a3FUrqyFcDYpdFrIfsXgjlmaxD-fqdO6bwH5cA0BZrqSQvaqArwxbyWgWM-HZQI9D7hYVu1PzaAW16ncevPlFDOxN_6P-Lp_Ak4lstYNZhpDFxo')"></div>
+<div class="w-full h-full bg-cover bg-center transition-transform duration-700 group-hover:scale-105" data-alt="Modern supermarket checkout counters with cashier screens, digital payment machines, and swift moving organized customer exit lanes." style="background-image: url('https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=1200&q=85')"></div>
 <div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/90 via-inverse-surface/30 to-transparent"></div>
 <div class="absolute bottom-0 left-0 right-0 p-space-lg flex justify-between items-end">
 <div class="flex flex-col">
@@ -572,6 +670,469 @@
 </div>
 </div>
 </div>
+</section>
+
+<!-- Section 4B: Supermart Product Catalogue (Shop by Department + Featured Products) -->
+<section id="supermart-catalogue" class="scroll-mt-36 mb-space-xl flex flex-col gap-space-xl">
+  <!-- Part 1: Shop by Department -->
+  <div id="catalogue-departments" class="flex flex-col gap-space-md">
+    <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3">
+      <div>
+        <div class="flex items-center gap-2 text-[#2E5A44] text-[11px] font-semibold uppercase tracking-[0.14em]">
+          <span class="w-5 h-[2px] bg-[#C5A66A]"></span>
+          <span>Departmental Directory</span>
+        </div>
+        <h2 class="font-headline-lg text-headline-lg text-[#244C3A] mt-1">Shop by Department</h2>
+        <p class="font-body-sm text-body-sm text-[#55625B] mt-1">Select a grocery department to filter the catalogue below.</p>
+      </div>
+      <button type="button" id="catalogue-view-all-top" class="inline-flex items-center gap-1.5 text-[13px] font-semibold text-[#244C3A] hover:text-[#1B3A2C] border-b border-[#C5A66A] pb-0.5 self-start sm:self-auto transition-colors">
+        <span>View All Products</span>
+        <span class="material-symbols-outlined text-[17px]">chevron_right</span>
+      </button>
+    </div>
+    <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-space-md items-stretch">
+      
+    <button type="button" data-catalogue-dept="fresh" class="catalogue-dept-card group h-full min-h-[154px] text-center p-4 rounded-lg bg-white border border-[#244C3A]/12 shadow-sm hover:-translate-y-0.5 hover:border-[#244C3A]/40 hover:shadow-md transition-all duration-200 flex flex-col items-center justify-between gap-2.5">
+      <div class="w-16 h-16 rounded-full overflow-hidden bg-[#F7F5ED] border border-[#C5A66A]/45 shrink-0">
+        <img class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-300" src="https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1200&q=85" alt="Fresh Produce"/>
+      </div>
+      <div class="flex flex-col items-center">
+        <span class="text-[13px] font-semibold text-[#244C3A] leading-snug">Fresh Produce</span>
+        <span class="text-[11px] text-[#55625B] mt-0.5">2 Items • Daily Harvest</span>
+      </div>
+    </button>
+    <button type="button" data-catalogue-dept="spices" class="catalogue-dept-card group h-full min-h-[154px] text-center p-4 rounded-lg bg-white border border-[#244C3A]/12 shadow-sm hover:-translate-y-0.5 hover:border-[#244C3A]/40 hover:shadow-md transition-all duration-200 flex flex-col items-center justify-between gap-2.5">
+      <div class="w-16 h-16 rounded-full overflow-hidden bg-[#F7F5ED] border border-[#C5A66A]/45 shrink-0">
+        <img class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-300" src="https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&w=1000&q=85" alt="Spices & Staples"/>
+      </div>
+      <div class="flex flex-col items-center">
+        <span class="text-[13px] font-semibold text-[#244C3A] leading-snug">Spices & Staples</span>
+        <span class="text-[11px] text-[#55625B] mt-0.5">3 Items • Rice & Jaggery</span>
+      </div>
+    </button>
+    <button type="button" data-catalogue-dept="dairy" class="catalogue-dept-card group h-full min-h-[154px] text-center p-4 rounded-lg bg-white border border-[#244C3A]/12 shadow-sm hover:-translate-y-0.5 hover:border-[#244C3A]/40 hover:shadow-md transition-all duration-200 flex flex-col items-center justify-between gap-2.5">
+      <div class="w-16 h-16 rounded-full overflow-hidden bg-[#F7F5ED] border border-[#C5A66A]/45 shrink-0">
+        <img class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-300" src="https://images.unsplash.com/photo-1550583724-b2692b85b150?auto=format&fit=crop&w=1000&q=85" alt="Dairy & Ghee"/>
+      </div>
+      <div class="flex flex-col items-center">
+        <span class="text-[13px] font-semibold text-[#244C3A] leading-snug">Dairy & Ghee</span>
+        <span class="text-[11px] text-[#55625B] mt-0.5">2 Items • Pure Cow Ghee</span>
+      </div>
+    </button>
+    <button type="button" data-catalogue-dept="snacks" class="catalogue-dept-card group h-full min-h-[154px] text-center p-4 rounded-lg bg-white border border-[#244C3A]/12 shadow-sm hover:-translate-y-0.5 hover:border-[#244C3A]/40 hover:shadow-md transition-all duration-200 flex flex-col items-center justify-between gap-2.5">
+      <div class="w-16 h-16 rounded-full overflow-hidden bg-[#F7F5ED] border border-[#C5A66A]/45 shrink-0">
+        <img class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-300" src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=1000&q=85" alt="Snacks & Coffee"/>
+      </div>
+      <div class="flex flex-col items-center">
+        <span class="text-[13px] font-semibold text-[#244C3A] leading-snug">Snacks & Coffee</span>
+        <span class="text-[11px] text-[#55625B] mt-0.5">3 Items • Tea-Time Picks</span>
+      </div>
+    </button>
+    <button type="button" data-catalogue-dept="wellness" class="catalogue-dept-card group h-full min-h-[154px] text-center p-4 rounded-lg bg-white border border-[#244C3A]/12 shadow-sm hover:-translate-y-0.5 hover:border-[#244C3A]/40 hover:shadow-md transition-all duration-200 flex flex-col items-center justify-between gap-2.5">
+      <div class="w-16 h-16 rounded-full overflow-hidden bg-[#F7F5ED] border border-[#C5A66A]/45 shrink-0">
+        <img class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-300" src="https://images.unsplash.com/photo-1666818398897-381dd5eb9139?auto=format&fit=crop&w=1000&q=85" alt="Ayurvedic Care"/>
+      </div>
+      <div class="flex flex-col items-center">
+        <span class="text-[13px] font-semibold text-[#244C3A] leading-snug">Ayurvedic Care</span>
+        <span class="text-[11px] text-[#55625B] mt-0.5">1 Item • Heirloom Turmeric</span>
+      </div>
+    </button>
+    <button type="button" data-catalogue-dept="essentials" class="catalogue-dept-card group h-full min-h-[154px] text-center p-4 rounded-lg bg-white border border-[#244C3A]/12 shadow-sm hover:-translate-y-0.5 hover:border-[#244C3A]/40 hover:shadow-md transition-all duration-200 flex flex-col items-center justify-between gap-2.5">
+      <div class="w-16 h-16 rounded-full overflow-hidden bg-[#F7F5ED] border border-[#C5A66A]/45 shrink-0">
+        <img class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-300" src="https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fit=crop&w=1000&q=85" alt="Home & Care"/>
+      </div>
+      <div class="flex flex-col items-center">
+        <span class="text-[13px] font-semibold text-[#244C3A] leading-snug">Home & Care</span>
+        <span class="text-[11px] text-[#55625B] mt-0.5">1 Item • Personal Hygiene</span>
+      </div>
+    </button>
+    </div>
+  </div>
+
+  <!-- Part 2: Featured Products Catalogue -->
+  <div id="catalogue-products" class="scroll-mt-36 flex flex-col gap-space-md">
+    <div class="flex flex-col md:flex-row md:items-end justify-between gap-3">
+      <div>
+        <div class="flex items-center gap-2 text-[#2E5A44] text-[11px] font-semibold uppercase tracking-[0.14em]">
+          <span class="w-5 h-[2px] bg-[#C5A66A]"></span>
+          <span>Verified Store Inventory</span>
+        </div>
+        <h2 class="font-headline-lg text-headline-lg text-[#244C3A] mt-1">Featured Products</h2>
+      </div>
+      <span id="catalogue-count-label" class="text-[13px] font-medium text-[#55625B]">Showing 8 of 12 products</span>
+    </div>
+
+    <!-- Filter, Search & Sort Controls Bar -->
+    <div class="bg-white border border-[#244C3A]/15 rounded-lg p-3.5 sm:p-4 shadow-sm flex flex-col lg:flex-row lg:items-center justify-between gap-3">
+      <div class="relative flex-1 min-w-0 flex items-center bg-[#F7F5ED] border border-[#244C3A]/15 rounded-md px-3 focus-within:border-[#244C3A] transition-colors">
+        <span class="material-symbols-outlined text-[#244C3A] text-[19px] mr-2 shrink-0">search</span>
+        <input id="catalogue-search-input" type="text" autocomplete="off" aria-label="Search Supermart catalogue products" placeholder="Search products by name, grain, spice, or pack size..." class="w-full py-2 bg-transparent text-[13px] text-[#303B35] focus:outline-none placeholder:text-[#55625B]/75"/>
+        <button id="catalogue-search-clear" type="button" aria-label="Clear catalogue search" class="hidden w-6 h-6 rounded text-[#55625B] hover:text-[#244C3A] flex items-center justify-center shrink-0">
+          <span class="material-symbols-outlined text-[16px]">close</span>
+        </button>
+      </div>
+      <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-2.5 shrink-0">
+        <div class="flex items-center gap-2">
+          <label for="catalogue-dept-select" class="sr-only">Filter by Department</label>
+          <select id="catalogue-dept-select" class="w-full sm:w-auto px-3 py-2 rounded-md bg-[#F7F5ED] border border-[#244C3A]/15 text-[13px] font-medium text-[#303B35] focus:outline-none focus:border-[#244C3A]">
+            <option value="all">All Departments (12)</option>
+            <option value="fresh">Fresh Produce (2)</option>
+            <option value="spices">Spices &amp; Staples (3)</option>
+            <option value="dairy">Dairy &amp; Ghee (2)</option>
+            <option value="snacks">Snacks &amp; Coffee (3)</option>
+            <option value="wellness">Ayurvedic Care (1)</option>
+            <option value="essentials">Home &amp; Care (1)</option>
+          </select>
+        </div>
+        <div class="flex items-center gap-2">
+          <label for="catalogue-sort-select" class="sr-only">Sort products</label>
+          <select id="catalogue-sort-select" class="w-full sm:w-auto px-3 py-2 rounded-md bg-[#F7F5ED] border border-[#244C3A]/15 text-[13px] font-medium text-[#303B35] focus:outline-none focus:border-[#244C3A]">
+            <option value="featured">Sort: Featured Order</option>
+            <option value="price-asc">Price: Low to High</option>
+            <option value="price-desc">Price: High to Low</option>
+            <option value="discount-desc">Savings: High to Low</option>
+            <option value="name-asc">Name: A to Z</option>
+          </select>
+        </div>
+        <button id="catalogue-view-all-btn" type="button" class="px-4 py-2 rounded-md border border-[#244C3A]/30 bg-white text-[#244C3A] hover:bg-[#244C3A] hover:text-white text-[13px] font-semibold transition-colors whitespace-nowrap">
+          View All Products (12)
+        </button>
+      </div>
+    </div>
+
+    <!-- Catalogue Grid -->
+    <div id="catalogue-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 items-stretch">
+      
+    <article class="catalogue-card group h-full bg-white rounded-lg border border-[#244C3A]/12 overflow-hidden flex flex-col justify-between shadow-sm hover:-translate-y-0.5 hover:border-[#244C3A]/35 hover:shadow-md transition-all duration-200" data-order="0" data-category="spices" data-price="85" data-mrp="105" data-discount="20" data-name="Farm Fresh Organic Jaggery" data-meta="Pantry • 1 kg Block" data-image="https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?auto=format&fit=crop&w=1000&q=85">
+      <div class="relative w-full aspect-[4/3] bg-[#F7F5ED] overflow-hidden border-b border-[#244C3A]/10 shrink-0">
+        <img class="w-full h-full object-cover object-center transition-transform duration-300 group-hover:scale-[1.03]" src="https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?auto=format&fit=crop&w=1000&q=85" alt="Farm Fresh Organic Jaggery 1 kg block from Sirsi"/>
+        <span class="absolute top-3 left-3 px-2.5 py-0.5 rounded bg-[#F5EFE0] text-[#5C4A24] border border-[#C5A66A]/65 text-[11px] font-semibold shadow-sm">19% OFF</span>
+      </div>
+      <div class="p-4 flex-1 flex flex-col justify-between gap-4">
+        <div class="flex flex-col gap-1">
+          <span class="text-[11px] font-semibold text-[#2E5A44] uppercase tracking-[0.08em]">Pantry • 1 kg Block</span>
+          <h3 class="font-sans text-[15px] font-semibold text-[#303B35] group-hover:text-[#244C3A] transition-colors leading-snug line-clamp-1">Farm Fresh Organic Jaggery</h3>
+          <p class="text-[13px] text-[#55625B] leading-snug line-clamp-2 min-h-[2.4rem]">Authentic chemical-free Sirsi bella, mineral-dense, slow-boiled in open copper pans.</p>
+        </div>
+        <div class="pt-3 border-t border-[#244C3A]/10 flex items-end justify-between gap-2 mt-auto">
+          <div class="flex flex-col">
+            <span class="font-price-hero text-[21px] font-bold text-[#244C3A] leading-none tabular-nums">₹85</span>
+            <div class="flex items-baseline gap-1.5 mt-1">
+              <span class="text-[11px] text-[#7A857E] line-through tabular-nums">₹105</span>
+              <span class="text-[11px] font-semibold text-[#2E5A44]">Save ₹20</span>
+            </div>
+          </div>
+          <button type="button" class="catalogue-add-btn shrink-0 px-3 py-2 rounded-md bg-[#244C3A] text-white text-[12px] font-semibold hover:bg-[#1B3A2C] transition-colors inline-flex items-center gap-1.5 shadow-sm">
+            <span class="material-symbols-outlined text-[16px] text-[#C5A66A]">shopping_basket</span>
+            <span>Add to Basket</span>
+          </button>
+        </div>
+      </div>
+    </article>
+    <article class="catalogue-card group h-full bg-white rounded-lg border border-[#244C3A]/12 overflow-hidden flex flex-col justify-between shadow-sm hover:-translate-y-0.5 hover:border-[#244C3A]/35 hover:shadow-md transition-all duration-200" data-order="1" data-category="spices" data-price="210" data-mrp="245" data-discount="35" data-name="Malenadu Byadgi Chillies" data-meta="Spices • 500g Pack" data-image="https://images.unsplash.com/photo-1532336414038-cf19250c5757?auto=format&fit=crop&w=1000&q=85">
+      <div class="relative w-full aspect-[4/3] bg-[#F7F5ED] overflow-hidden border-b border-[#244C3A]/10 shrink-0">
+        <img class="w-full h-full object-cover object-center transition-transform duration-300 group-hover:scale-[1.03]" src="https://images.unsplash.com/photo-1532336414038-cf19250c5757?auto=format&fit=crop&w=1000&q=85" alt="Malenadu Byadgi Chillies 500g pack"/>
+        <span class="absolute top-3 left-3 px-2.5 py-0.5 rounded bg-[#F5EFE0] text-[#5C4A24] border border-[#C5A66A]/65 text-[11px] font-semibold shadow-sm">14% OFF</span>
+      </div>
+      <div class="p-4 flex-1 flex flex-col justify-between gap-4">
+        <div class="flex flex-col gap-1">
+          <span class="text-[11px] font-semibold text-[#2E5A44] uppercase tracking-[0.08em]">Spices • 500g Pack</span>
+          <h3 class="font-sans text-[15px] font-semibold text-[#303B35] group-hover:text-[#244C3A] transition-colors leading-snug line-clamp-1">Malenadu Byadgi Chillies</h3>
+          <p class="text-[13px] text-[#55625B] leading-snug line-clamp-2 min-h-[2.4rem]">Lustrous natural deep red color with mild, aromatic warmth. Sun-dried in coastal Malnad.</p>
+        </div>
+        <div class="pt-3 border-t border-[#244C3A]/10 flex items-end justify-between gap-2 mt-auto">
+          <div class="flex flex-col">
+            <span class="font-price-hero text-[21px] font-bold text-[#244C3A] leading-none tabular-nums">₹210</span>
+            <div class="flex items-baseline gap-1.5 mt-1">
+              <span class="text-[11px] text-[#7A857E] line-through tabular-nums">₹245</span>
+              <span class="text-[11px] font-semibold text-[#2E5A44]">Save ₹35</span>
+            </div>
+          </div>
+          <button type="button" class="catalogue-add-btn shrink-0 px-3 py-2 rounded-md bg-[#244C3A] text-white text-[12px] font-semibold hover:bg-[#1B3A2C] transition-colors inline-flex items-center gap-1.5 shadow-sm">
+            <span class="material-symbols-outlined text-[16px] text-[#C5A66A]">shopping_basket</span>
+            <span>Add to Basket</span>
+          </button>
+        </div>
+      </div>
+    </article>
+    <article class="catalogue-card group h-full bg-white rounded-lg border border-[#244C3A]/12 overflow-hidden flex flex-col justify-between shadow-sm hover:-translate-y-0.5 hover:border-[#244C3A]/35 hover:shadow-md transition-all duration-200" data-order="2" data-category="dairy" data-price="320" data-mrp="350" data-discount="30" data-name="Saras Pure Cow Ghee" data-meta="Dairy • 500ml Glass Jar" data-image="https://images.unsplash.com/photo-1550583724-b2692b85b150?auto=format&fit=crop&w=1000&q=85">
+      <div class="relative w-full aspect-[4/3] bg-[#F7F5ED] overflow-hidden border-b border-[#244C3A]/10 shrink-0">
+        <img class="w-full h-full object-cover object-center transition-transform duration-300 group-hover:scale-[1.03]" src="https://images.unsplash.com/photo-1550583724-b2692b85b150?auto=format&fit=crop&w=1000&q=85" alt="Saras Pure Cow Ghee 500ml glass jar"/>
+        <span class="absolute top-3 left-3 px-2.5 py-0.5 rounded bg-[#F5EFE0] text-[#5C4A24] border border-[#C5A66A]/65 text-[11px] font-semibold shadow-sm">Bestseller</span>
+      </div>
+      <div class="p-4 flex-1 flex flex-col justify-between gap-4">
+        <div class="flex flex-col gap-1">
+          <span class="text-[11px] font-semibold text-[#2E5A44] uppercase tracking-[0.08em]">Dairy • 500ml Glass Jar</span>
+          <h3 class="font-sans text-[15px] font-semibold text-[#303B35] group-hover:text-[#244C3A] transition-colors leading-snug line-clamp-1">Saras Pure Cow Ghee</h3>
+          <p class="text-[13px] text-[#55625B] leading-snug line-clamp-2 min-h-[2.4rem]">Slow-churned, rich granulated texture with unmatched sweet nutty aroma.</p>
+        </div>
+        <div class="pt-3 border-t border-[#244C3A]/10 flex items-end justify-between gap-2 mt-auto">
+          <div class="flex flex-col">
+            <span class="font-price-hero text-[21px] font-bold text-[#244C3A] leading-none tabular-nums">₹320</span>
+            <div class="flex items-baseline gap-1.5 mt-1">
+              <span class="text-[11px] text-[#7A857E] line-through tabular-nums">₹350</span>
+              <span class="text-[11px] font-semibold text-[#2E5A44]">Save ₹30</span>
+            </div>
+          </div>
+          <button type="button" class="catalogue-add-btn shrink-0 px-3 py-2 rounded-md bg-[#244C3A] text-white text-[12px] font-semibold hover:bg-[#1B3A2C] transition-colors inline-flex items-center gap-1.5 shadow-sm">
+            <span class="material-symbols-outlined text-[16px] text-[#C5A66A]">shopping_basket</span>
+            <span>Add to Basket</span>
+          </button>
+        </div>
+      </div>
+    </article>
+    <article class="catalogue-card group h-full bg-white rounded-lg border border-[#244C3A]/12 overflow-hidden flex flex-col justify-between shadow-sm hover:-translate-y-0.5 hover:border-[#244C3A]/35 hover:shadow-md transition-all duration-200" data-order="3" data-category="snacks" data-price="145" data-mrp="170" data-discount="25" data-name="Levista Premium Coffee" data-meta="Beverages • 200g Tin" data-image="https://images.unsplash.com/photo-1559056199-641a0ac8b55e?auto=format&fit=crop&w=1000&q=85">
+      <div class="relative w-full aspect-[4/3] bg-[#F7F5ED] overflow-hidden border-b border-[#244C3A]/10 shrink-0">
+        <img class="w-full h-full object-cover object-center transition-transform duration-300 group-hover:scale-[1.03]" src="https://images.unsplash.com/photo-1559056199-641a0ac8b55e?auto=format&fit=crop&w=1000&q=85" alt="Levista Premium Coffee 200g tin"/>
+        <span class="absolute top-3 left-3 px-2.5 py-0.5 rounded bg-[#F5EFE0] text-[#5C4A24] border border-[#C5A66A]/65 text-[11px] font-semibold shadow-sm">15% OFF</span>
+      </div>
+      <div class="p-4 flex-1 flex flex-col justify-between gap-4">
+        <div class="flex flex-col gap-1">
+          <span class="text-[11px] font-semibold text-[#2E5A44] uppercase tracking-[0.08em]">Beverages • 200g Tin</span>
+          <h3 class="font-sans text-[15px] font-semibold text-[#303B35] group-hover:text-[#244C3A] transition-colors leading-snug line-clamp-1">Levista Premium Coffee</h3>
+          <p class="text-[13px] text-[#55625B] leading-snug line-clamp-2 min-h-[2.4rem]">Roasted plantation Arabica and Robusta beans from the foothills of the Western Ghats.</p>
+        </div>
+        <div class="pt-3 border-t border-[#244C3A]/10 flex items-end justify-between gap-2 mt-auto">
+          <div class="flex flex-col">
+            <span class="font-price-hero text-[21px] font-bold text-[#244C3A] leading-none tabular-nums">₹145</span>
+            <div class="flex items-baseline gap-1.5 mt-1">
+              <span class="text-[11px] text-[#7A857E] line-through tabular-nums">₹170</span>
+              <span class="text-[11px] font-semibold text-[#2E5A44]">Save ₹25</span>
+            </div>
+          </div>
+          <button type="button" class="catalogue-add-btn shrink-0 px-3 py-2 rounded-md bg-[#244C3A] text-white text-[12px] font-semibold hover:bg-[#1B3A2C] transition-colors inline-flex items-center gap-1.5 shadow-sm">
+            <span class="material-symbols-outlined text-[16px] text-[#C5A66A]">shopping_basket</span>
+            <span>Add to Basket</span>
+          </button>
+        </div>
+      </div>
+    </article>
+    <article class="catalogue-card group h-full bg-white rounded-lg border border-[#244C3A]/12 overflow-hidden flex flex-col justify-between shadow-sm hover:-translate-y-0.5 hover:border-[#244C3A]/35 hover:shadow-md transition-all duration-200" data-order="4" data-category="wellness" data-price="120" data-mrp="140" data-discount="20" data-name="Organic Turmeric Pack" data-meta="Wellness • 250g Jar" data-image="https://images.unsplash.com/photo-1666818398897-381dd5eb9139?auto=format&fit=crop&w=1000&q=85">
+      <div class="relative w-full aspect-[4/3] bg-[#F7F5ED] overflow-hidden border-b border-[#244C3A]/10 shrink-0">
+        <img class="w-full h-full object-cover object-center transition-transform duration-300 group-hover:scale-[1.03]" src="https://images.unsplash.com/photo-1666818398897-381dd5eb9139?auto=format&fit=crop&w=1000&q=85" alt="Organic Turmeric Pack 250g jar"/>
+        <span class="absolute top-3 left-3 px-2.5 py-0.5 rounded bg-[#F5EFE0] text-[#5C4A24] border border-[#C5A66A]/65 text-[11px] font-semibold shadow-sm">Curcumin 5.2%</span>
+      </div>
+      <div class="p-4 flex-1 flex flex-col justify-between gap-4">
+        <div class="flex flex-col gap-1">
+          <span class="text-[11px] font-semibold text-[#2E5A44] uppercase tracking-[0.08em]">Wellness • 250g Jar</span>
+          <h3 class="font-sans text-[15px] font-semibold text-[#303B35] group-hover:text-[#244C3A] transition-colors leading-snug line-clamp-1">Organic Turmeric Pack</h3>
+          <p class="text-[13px] text-[#55625B] leading-snug line-clamp-2 min-h-[2.4rem]">High-curcumin heirloom rhizomes grown under shade in Sirsi betel nut orchards.</p>
+        </div>
+        <div class="pt-3 border-t border-[#244C3A]/10 flex items-end justify-between gap-2 mt-auto">
+          <div class="flex flex-col">
+            <span class="font-price-hero text-[21px] font-bold text-[#244C3A] leading-none tabular-nums">₹120</span>
+            <div class="flex items-baseline gap-1.5 mt-1">
+              <span class="text-[11px] text-[#7A857E] line-through tabular-nums">₹140</span>
+              <span class="text-[11px] font-semibold text-[#2E5A44]">Save ₹20</span>
+            </div>
+          </div>
+          <button type="button" class="catalogue-add-btn shrink-0 px-3 py-2 rounded-md bg-[#244C3A] text-white text-[12px] font-semibold hover:bg-[#1B3A2C] transition-colors inline-flex items-center gap-1.5 shadow-sm">
+            <span class="material-symbols-outlined text-[16px] text-[#C5A66A]">shopping_basket</span>
+            <span>Add to Basket</span>
+          </button>
+        </div>
+      </div>
+    </article>
+    <article class="catalogue-card group h-full bg-white rounded-lg border border-[#244C3A]/12 overflow-hidden flex flex-col justify-between shadow-sm hover:-translate-y-0.5 hover:border-[#244C3A]/35 hover:shadow-md transition-all duration-200" data-order="5" data-category="snacks" data-price="90" data-mrp="110" data-discount="20" data-name="Unibic Choco Chip Cookies" data-meta="Biscuits • 300g Box" data-image="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=1000&q=85">
+      <div class="relative w-full aspect-[4/3] bg-[#F7F5ED] overflow-hidden border-b border-[#244C3A]/10 shrink-0">
+        <img class="w-full h-full object-cover object-center transition-transform duration-300 group-hover:scale-[1.03]" src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=1000&q=85" alt="Unibic Choco Chip Cookies 300g box"/>
+        <span class="absolute top-3 left-3 px-2.5 py-0.5 rounded bg-[#F5EFE0] text-[#5C4A24] border border-[#C5A66A]/65 text-[11px] font-semibold shadow-sm">18% OFF</span>
+      </div>
+      <div class="p-4 flex-1 flex flex-col justify-between gap-4">
+        <div class="flex flex-col gap-1">
+          <span class="text-[11px] font-semibold text-[#2E5A44] uppercase tracking-[0.08em]">Biscuits • 300g Box</span>
+          <h3 class="font-sans text-[15px] font-semibold text-[#303B35] group-hover:text-[#244C3A] transition-colors leading-snug line-clamp-1">Unibic Choco Chip Cookies</h3>
+          <p class="text-[13px] text-[#55625B] leading-snug line-clamp-2 min-h-[2.4rem]">Crispy oven-baked cookies loaded with rich chocolate drops. Crisp family carton.</p>
+        </div>
+        <div class="pt-3 border-t border-[#244C3A]/10 flex items-end justify-between gap-2 mt-auto">
+          <div class="flex flex-col">
+            <span class="font-price-hero text-[21px] font-bold text-[#244C3A] leading-none tabular-nums">₹90</span>
+            <div class="flex items-baseline gap-1.5 mt-1">
+              <span class="text-[11px] text-[#7A857E] line-through tabular-nums">₹110</span>
+              <span class="text-[11px] font-semibold text-[#2E5A44]">Save ₹20</span>
+            </div>
+          </div>
+          <button type="button" class="catalogue-add-btn shrink-0 px-3 py-2 rounded-md bg-[#244C3A] text-white text-[12px] font-semibold hover:bg-[#1B3A2C] transition-colors inline-flex items-center gap-1.5 shadow-sm">
+            <span class="material-symbols-outlined text-[16px] text-[#C5A66A]">shopping_basket</span>
+            <span>Add to Basket</span>
+          </button>
+        </div>
+      </div>
+    </article>
+    <article class="catalogue-card group h-full bg-white rounded-lg border border-[#244C3A]/12 overflow-hidden flex flex-col justify-between shadow-sm hover:-translate-y-0.5 hover:border-[#244C3A]/35 hover:shadow-md transition-all duration-200" data-order="6" data-category="fresh" data-price="180" data-mrp="220" data-discount="40" data-name="Local Farm Greens & Veggies" data-meta="Produce • 4.5 kg Hamper" data-image="https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1200&q=85">
+      <div class="relative w-full aspect-[4/3] bg-[#F7F5ED] overflow-hidden border-b border-[#244C3A]/10 shrink-0">
+        <img class="w-full h-full object-cover object-center transition-transform duration-300 group-hover:scale-[1.03]" src="https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1200&q=85" alt="Local Farm Greens and Veggies 4.5 kg hamper"/>
+        <span class="absolute top-3 left-3 px-2.5 py-0.5 rounded bg-[#F5EFE0] text-[#5C4A24] border border-[#C5A66A]/65 text-[11px] font-semibold shadow-sm">Santhe Pick</span>
+      </div>
+      <div class="p-4 flex-1 flex flex-col justify-between gap-4">
+        <div class="flex flex-col gap-1">
+          <span class="text-[11px] font-semibold text-[#2E5A44] uppercase tracking-[0.08em]">Produce • 4.5 kg Hamper</span>
+          <h3 class="font-sans text-[15px] font-semibold text-[#303B35] group-hover:text-[#244C3A] transition-colors leading-snug line-clamp-1">Local Farm Greens & Veggies</h3>
+          <p class="text-[13px] text-[#55625B] leading-snug line-clamp-2 min-h-[2.4rem]">Crisp native palak, coriander, ginger root, drumsticks & seasonal country gourds.</p>
+        </div>
+        <div class="pt-3 border-t border-[#244C3A]/10 flex items-end justify-between gap-2 mt-auto">
+          <div class="flex flex-col">
+            <span class="font-price-hero text-[21px] font-bold text-[#244C3A] leading-none tabular-nums">₹180</span>
+            <div class="flex items-baseline gap-1.5 mt-1">
+              <span class="text-[11px] text-[#7A857E] line-through tabular-nums">₹220</span>
+              <span class="text-[11px] font-semibold text-[#2E5A44]">Save ₹40</span>
+            </div>
+          </div>
+          <button type="button" class="catalogue-add-btn shrink-0 px-3 py-2 rounded-md bg-[#244C3A] text-white text-[12px] font-semibold hover:bg-[#1B3A2C] transition-colors inline-flex items-center gap-1.5 shadow-sm">
+            <span class="material-symbols-outlined text-[16px] text-[#C5A66A]">shopping_basket</span>
+            <span>Add to Basket</span>
+          </button>
+        </div>
+      </div>
+    </article>
+    <article class="catalogue-card group h-full bg-white rounded-lg border border-[#244C3A]/12 overflow-hidden flex flex-col justify-between shadow-sm hover:-translate-y-0.5 hover:border-[#244C3A]/35 hover:shadow-md transition-all duration-200" data-order="7" data-category="essentials" data-price="115" data-mrp="130" data-discount="15" data-name="Godrej No.1 Herbal Soap" data-meta="Personal Care • 4 x 100g" data-image="https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fit=crop&w=1000&q=85">
+      <div class="relative w-full aspect-[4/3] bg-[#F7F5ED] overflow-hidden border-b border-[#244C3A]/10 shrink-0">
+        <img class="w-full h-full object-cover object-center transition-transform duration-300 group-hover:scale-[1.03]" src="https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fit=crop&w=1000&q=85" alt="Godrej No.1 Herbal Soap 4 x 100g pack"/>
+        <span class="absolute top-3 left-3 px-2.5 py-0.5 rounded bg-[#F5EFE0] text-[#5C4A24] border border-[#C5A66A]/65 text-[11px] font-semibold shadow-sm">Multipack Value</span>
+      </div>
+      <div class="p-4 flex-1 flex flex-col justify-between gap-4">
+        <div class="flex flex-col gap-1">
+          <span class="text-[11px] font-semibold text-[#2E5A44] uppercase tracking-[0.08em]">Personal Care • 4 x 100g</span>
+          <h3 class="font-sans text-[15px] font-semibold text-[#303B35] group-hover:text-[#244C3A] transition-colors leading-snug line-clamp-1">Godrej No.1 Herbal Soap</h3>
+          <p class="text-[13px] text-[#55625B] leading-snug line-clamp-2 min-h-[2.4rem]">Formulated with natural oils, neem, and sacred sandalwood for gentle skin cleanliness.</p>
+        </div>
+        <div class="pt-3 border-t border-[#244C3A]/10 flex items-end justify-between gap-2 mt-auto">
+          <div class="flex flex-col">
+            <span class="font-price-hero text-[21px] font-bold text-[#244C3A] leading-none tabular-nums">₹115</span>
+            <div class="flex items-baseline gap-1.5 mt-1">
+              <span class="text-[11px] text-[#7A857E] line-through tabular-nums">₹130</span>
+              <span class="text-[11px] font-semibold text-[#2E5A44]">Save ₹15</span>
+            </div>
+          </div>
+          <button type="button" class="catalogue-add-btn shrink-0 px-3 py-2 rounded-md bg-[#244C3A] text-white text-[12px] font-semibold hover:bg-[#1B3A2C] transition-colors inline-flex items-center gap-1.5 shadow-sm">
+            <span class="material-symbols-outlined text-[16px] text-[#C5A66A]">shopping_basket</span>
+            <span>Add to Basket</span>
+          </button>
+        </div>
+      </div>
+    </article>
+    <article class="catalogue-card group h-full bg-white rounded-lg border border-[#244C3A]/12 overflow-hidden flex flex-col justify-between shadow-sm hover:-translate-y-0.5 hover:border-[#244C3A]/35 hover:shadow-md transition-all duration-200 hidden" data-order="8" data-category="fresh" data-price="149" data-mrp="199" data-discount="50" data-name="Alphonso Mango Box (1 Dozen)" data-meta="Seasonal Farm Harvest" data-image="https://images.unsplash.com/photo-1553546895-531931aa1aa8?auto=format&fit=crop&w=1000&q=85">
+      <div class="relative w-full aspect-[4/3] bg-[#F7F5ED] overflow-hidden border-b border-[#244C3A]/10 shrink-0">
+        <img class="w-full h-full object-cover object-center transition-transform duration-300 group-hover:scale-[1.03]" src="https://images.unsplash.com/photo-1553546895-531931aa1aa8?auto=format&fit=crop&w=1000&q=85" alt="Alphonso Mango Box 1 dozen from Dharwad orchards"/>
+        <span class="absolute top-3 left-3 px-2.5 py-0.5 rounded bg-[#F5EFE0] text-[#5C4A24] border border-[#C5A66A]/65 text-[11px] font-semibold shadow-sm">Save ₹50</span>
+      </div>
+      <div class="p-4 flex-1 flex flex-col justify-between gap-4">
+        <div class="flex flex-col gap-1">
+          <span class="text-[11px] font-semibold text-[#2E5A44] uppercase tracking-[0.08em]">Seasonal Farm Harvest</span>
+          <h3 class="font-sans text-[15px] font-semibold text-[#303B35] group-hover:text-[#244C3A] transition-colors leading-snug line-clamp-1">Alphonso Mango Box (1 Dozen)</h3>
+          <p class="text-[13px] text-[#55625B] leading-snug line-clamp-2 min-h-[2.4rem]">Naturally ripened, Dharwad orchards.</p>
+        </div>
+        <div class="pt-3 border-t border-[#244C3A]/10 flex items-end justify-between gap-2 mt-auto">
+          <div class="flex flex-col">
+            <span class="font-price-hero text-[21px] font-bold text-[#244C3A] leading-none tabular-nums">₹149</span>
+            <div class="flex items-baseline gap-1.5 mt-1">
+              <span class="text-[11px] text-[#7A857E] line-through tabular-nums">₹199</span>
+              <span class="text-[11px] font-semibold text-[#2E5A44]">Save ₹50</span>
+            </div>
+          </div>
+          <button type="button" class="catalogue-add-btn shrink-0 px-3 py-2 rounded-md bg-[#244C3A] text-white text-[12px] font-semibold hover:bg-[#1B3A2C] transition-colors inline-flex items-center gap-1.5 shadow-sm">
+            <span class="material-symbols-outlined text-[16px] text-[#C5A66A]">shopping_basket</span>
+            <span>Add to Basket</span>
+          </button>
+        </div>
+      </div>
+    </article>
+    <article class="catalogue-card group h-full bg-white rounded-lg border border-[#244C3A]/12 overflow-hidden flex flex-col justify-between shadow-sm hover:-translate-y-0.5 hover:border-[#244C3A]/35 hover:shadow-md transition-all duration-200 hidden" data-order="9" data-category="dairy" data-price="580" data-mrp="745" data-discount="165" data-name="Saras Pure Cow Ghee • 1 Litre" data-meta="Dairy Essential • 1 Litre" data-image="https://images.unsplash.com/photo-1550583724-b2692b85b150?auto=format&fit=crop&w=1000&q=85">
+      <div class="relative w-full aspect-[4/3] bg-[#F7F5ED] overflow-hidden border-b border-[#244C3A]/10 shrink-0">
+        <img class="w-full h-full object-cover object-center transition-transform duration-300 group-hover:scale-[1.03]" src="https://images.unsplash.com/photo-1550583724-b2692b85b150?auto=format&fit=crop&w=1000&q=85" alt="Saras Pure Cow Ghee 1 Litre"/>
+        <span class="absolute top-3 left-3 px-2.5 py-0.5 rounded bg-[#F5EFE0] text-[#5C4A24] border border-[#C5A66A]/65 text-[11px] font-semibold shadow-sm">22% OFF</span>
+      </div>
+      <div class="p-4 flex-1 flex flex-col justify-between gap-4">
+        <div class="flex flex-col gap-1">
+          <span class="text-[11px] font-semibold text-[#2E5A44] uppercase tracking-[0.08em]">Dairy Essential • 1 Litre</span>
+          <h3 class="font-sans text-[15px] font-semibold text-[#303B35] group-hover:text-[#244C3A] transition-colors leading-snug line-clamp-1">Saras Pure Cow Ghee • 1 Litre</h3>
+          <p class="text-[13px] text-[#55625B] leading-snug line-clamp-2 min-h-[2.4rem]">Aromatic, traditional bilona style.</p>
+        </div>
+        <div class="pt-3 border-t border-[#244C3A]/10 flex items-end justify-between gap-2 mt-auto">
+          <div class="flex flex-col">
+            <span class="font-price-hero text-[21px] font-bold text-[#244C3A] leading-none tabular-nums">₹580</span>
+            <div class="flex items-baseline gap-1.5 mt-1">
+              <span class="text-[11px] text-[#7A857E] line-through tabular-nums">₹745</span>
+              <span class="text-[11px] font-semibold text-[#2E5A44]">Save ₹165</span>
+            </div>
+          </div>
+          <button type="button" class="catalogue-add-btn shrink-0 px-3 py-2 rounded-md bg-[#244C3A] text-white text-[12px] font-semibold hover:bg-[#1B3A2C] transition-colors inline-flex items-center gap-1.5 shadow-sm">
+            <span class="material-symbols-outlined text-[16px] text-[#C5A66A]">shopping_basket</span>
+            <span>Add to Basket</span>
+          </button>
+        </div>
+      </div>
+    </article>
+    <article class="catalogue-card group h-full bg-white rounded-lg border border-[#244C3A]/12 overflow-hidden flex flex-col justify-between shadow-sm hover:-translate-y-0.5 hover:border-[#244C3A]/35 hover:shadow-md transition-all duration-200 hidden" data-order="10" data-category="spices" data-price="599" data-mrp="720" data-discount="121" data-name="Sona Masoori Rice (10 kg)" data-meta="Staple Rice • 10 kg" data-image="https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=1000&q=85">
+      <div class="relative w-full aspect-[4/3] bg-[#F7F5ED] overflow-hidden border-b border-[#244C3A]/10 shrink-0">
+        <img class="w-full h-full object-cover object-center transition-transform duration-300 group-hover:scale-[1.03]" src="https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=1000&q=85" alt="Sona Masoori Rice 10 kg bag"/>
+        <span class="absolute top-3 left-3 px-2.5 py-0.5 rounded bg-[#F5EFE0] text-[#5C4A24] border border-[#C5A66A]/65 text-[11px] font-semibold shadow-sm">Best Value</span>
+      </div>
+      <div class="p-4 flex-1 flex flex-col justify-between gap-4">
+        <div class="flex flex-col gap-1">
+          <span class="text-[11px] font-semibold text-[#2E5A44] uppercase tracking-[0.08em]">Staple Rice • 10 kg</span>
+          <h3 class="font-sans text-[15px] font-semibold text-[#303B35] group-hover:text-[#244C3A] transition-colors leading-snug line-clamp-1">Sona Masoori Rice (10 kg)</h3>
+          <p class="text-[13px] text-[#55625B] leading-snug line-clamp-2 min-h-[2.4rem]">12-month aged, non-sticky grains.</p>
+        </div>
+        <div class="pt-3 border-t border-[#244C3A]/10 flex items-end justify-between gap-2 mt-auto">
+          <div class="flex flex-col">
+            <span class="font-price-hero text-[21px] font-bold text-[#244C3A] leading-none tabular-nums">₹599</span>
+            <div class="flex items-baseline gap-1.5 mt-1">
+              <span class="text-[11px] text-[#7A857E] line-through tabular-nums">₹720</span>
+              <span class="text-[11px] font-semibold text-[#2E5A44]">Save ₹121</span>
+            </div>
+          </div>
+          <button type="button" class="catalogue-add-btn shrink-0 px-3 py-2 rounded-md bg-[#244C3A] text-white text-[12px] font-semibold hover:bg-[#1B3A2C] transition-colors inline-flex items-center gap-1.5 shadow-sm">
+            <span class="material-symbols-outlined text-[16px] text-[#C5A66A]">shopping_basket</span>
+            <span>Add to Basket</span>
+          </button>
+        </div>
+      </div>
+    </article>
+    <article class="catalogue-card group h-full bg-white rounded-lg border border-[#244C3A]/12 overflow-hidden flex flex-col justify-between shadow-sm hover:-translate-y-0.5 hover:border-[#244C3A]/35 hover:shadow-md transition-all duration-200 hidden" data-order="11" data-category="snacks" data-price="99" data-mrp="130" data-discount="31" data-name="Wai Wai Masala 12-Pack" data-meta="Packaged Bites • 12-Pack" data-image="https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?auto=format&fit=crop&w=1000&q=85">
+      <div class="relative w-full aspect-[4/3] bg-[#F7F5ED] overflow-hidden border-b border-[#244C3A]/10 shrink-0">
+        <img class="w-full h-full object-cover object-center transition-transform duration-300 group-hover:scale-[1.03]" src="https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?auto=format&fit=crop&w=1000&q=85" alt="Wai Wai Masala 12-pack"/>
+        <span class="absolute top-3 left-3 px-2.5 py-0.5 rounded bg-[#F5EFE0] text-[#5C4A24] border border-[#C5A66A]/65 text-[11px] font-semibold shadow-sm">Snack Special</span>
+      </div>
+      <div class="p-4 flex-1 flex flex-col justify-between gap-4">
+        <div class="flex flex-col gap-1">
+          <span class="text-[11px] font-semibold text-[#2E5A44] uppercase tracking-[0.08em]">Packaged Bites • 12-Pack</span>
+          <h3 class="font-sans text-[15px] font-semibold text-[#303B35] group-hover:text-[#244C3A] transition-colors leading-snug line-clamp-1">Wai Wai Masala 12-Pack</h3>
+          <p class="text-[13px] text-[#55625B] leading-snug line-clamp-2 min-h-[2.4rem]">Ready to eat, signature Malnad favorite.</p>
+        </div>
+        <div class="pt-3 border-t border-[#244C3A]/10 flex items-end justify-between gap-2 mt-auto">
+          <div class="flex flex-col">
+            <span class="font-price-hero text-[21px] font-bold text-[#244C3A] leading-none tabular-nums">₹99</span>
+            <div class="flex items-baseline gap-1.5 mt-1">
+              <span class="text-[11px] text-[#7A857E] line-through tabular-nums">₹130</span>
+              <span class="text-[11px] font-semibold text-[#2E5A44]">Save ₹31</span>
+            </div>
+          </div>
+          <button type="button" class="catalogue-add-btn shrink-0 px-3 py-2 rounded-md bg-[#244C3A] text-white text-[12px] font-semibold hover:bg-[#1B3A2C] transition-colors inline-flex items-center gap-1.5 shadow-sm">
+            <span class="material-symbols-outlined text-[16px] text-[#C5A66A]">shopping_basket</span>
+            <span>Add to Basket</span>
+          </button>
+        </div>
+      </div>
+    </article>
+      <div id="catalogue-empty-state" class="hidden col-span-full p-8 rounded-lg bg-[#F7F5ED] border border-[#244C3A]/15 text-center flex flex-col items-center gap-3">
+        <span class="material-symbols-outlined text-[34px] text-[#244C3A]">inventory_2</span>
+        <h3 class="font-headline-sm text-headline-sm text-[#244C3A]">No matching catalogue items</h3>
+        <p class="text-[13px] text-[#55625B]">Try a different search term or reset filters to browse all 12 products.</p>
+        <button type="button" id="catalogue-reset-btn" class="px-4 py-2 rounded-md bg-[#244C3A] text-white text-[13px] font-semibold hover:bg-[#1B3A2C] transition-colors">
+          View All Products
+        </button>
+      </div>
+    </div>
+
+    <!-- Bottom Expand CTA -->
+    <div id="catalogue-expand-wrap" class="flex justify-center pt-1">
+      <button id="catalogue-expand-btn" type="button" class="px-6 py-2.5 rounded-md bg-[#244C3A] text-white hover:bg-[#1B3A2C] border border-[#C5A66A]/40 text-[13px] font-semibold transition-colors inline-flex items-center gap-2 shadow-sm">
+        <span>View All 12 Products</span>
+        <span class="material-symbols-outlined text-[18px] text-[#C5A66A]">expand_more</span>
+      </button>
+    </div>
+  </div>
 </section>
 <!-- Section 5: Party, Wedding & Bulk Grocery Order Enquiry Form -->
 <section class="rounded-3xl bg-surface-container p-space-lg lg:p-space-xl relative overflow-hidden shadow-sm">
@@ -588,7 +1149,7 @@
         </p>
 <!-- Bullet Highlights -->
 <div class="flex flex-col gap-space-sm pt-2">
-<div class="flex items-start gap-space-sm p-space-sm rounded-xl bg-surface-container-lowest shadow-sm">
+<div class="flex items-start gap-space-sm p-space-sm rounded-lg bg-surface-container-lowest border border-[#244C3A]/12 shadow-sm">
 <div class="w-8 h-8 rounded-lg bg-secondary-container flex items-center justify-center text-secondary shrink-0 mt-0.5">
 <span class="material-symbols-outlined text-[18px]">percent</span>
 </div>
@@ -597,7 +1158,7 @@
 <span class="font-body-sm text-body-sm text-on-surface-variant">Up to 18% additional rebate on volume orders above ₹25,000.</span>
 </div>
 </div>
-<div class="flex items-start gap-space-sm p-space-sm rounded-xl bg-surface-container-lowest shadow-sm">
+<div class="flex items-start gap-space-sm p-space-sm rounded-lg bg-surface-container-lowest border border-[#244C3A]/12 shadow-sm">
 <div class="w-8 h-8 rounded-lg bg-primary-fixed flex items-center justify-center text-primary shrink-0 mt-0.5">
 <span class="material-symbols-outlined text-[18px]">local_shipping</span>
 </div>
@@ -606,7 +1167,7 @@
 <span class="font-body-sm text-body-sm text-on-surface-variant">Direct transport to Kalyan Mantapas anywhere in Uttara Kannada district.</span>
 </div>
 </div>
-<div class="flex items-start gap-space-sm p-space-sm rounded-xl bg-surface-container-lowest shadow-sm">
+<div class="flex items-start gap-space-sm p-space-sm rounded-lg bg-surface-container-lowest border border-[#244C3A]/12 shadow-sm">
 <div class="w-8 h-8 rounded-lg bg-tertiary-fixed flex items-center justify-center text-tertiary shrink-0 mt-0.5">
 <span class="material-symbols-outlined text-[18px]">assignment_turned_in</span>
 </div>
@@ -625,7 +1186,7 @@
 </div>
 </div>
 <!-- Right Column: Enquiry Form -->
-<div class="lg:col-span-7 bg-surface-container-lowest rounded-2xl p-space-lg lg:p-space-xl shadow-md">
+<div class="lg:col-span-7 bg-surface-container-lowest rounded-lg border border-[#244C3A]/12 p-space-lg lg:p-space-xl shadow-md">
 <h3 class="font-headline-md text-headline-md text-on-surface mb-1">Send Bulk Procurement Request</h3>
 <p class="font-body-sm text-body-sm text-on-surface-variant mb-space-lg">Our retail managers will examine your requirement and respond with an official wholesale rate card within 3 hours.</p>
 <form class="flex flex-col gap-space-md" id="bulk-enquiry-form" onsubmit="handleBulkSubmit(event)">
@@ -633,7 +1194,7 @@
 <!-- Full Name -->
 <div class="flex flex-col gap-1">
 <label class="font-label-md text-label-md text-on-surface" for="bulk-name">Full Name / Organizer Name *</label>
-<div class="flex items-center px-space-md py-2.5 rounded-lg bg-surface-container-low focus-within:bg-surface-container-lowest focus-within:shadow-[0_0_0_2px_#f36b35] transition-all">
+<div class="flex items-center px-space-md py-2.5 rounded-lg bg-surface-container-low focus-within:bg-surface-container-lowest focus-within:shadow-[0_0_0_2px_#244C3A] transition-all">
 <span class="material-symbols-outlined text-outline text-[18px] mr-2">person</span>
 <input class="w-full bg-transparent text-on-surface font-body-sm text-body-sm focus:outline-none placeholder:text-outline" id="bulk-name" placeholder="e.g. Mahabaleshwar Hegde" required="" type="text"/>
 </div>
@@ -641,7 +1202,7 @@
 <!-- Mobile Number -->
 <div class="flex flex-col gap-1">
 <label class="font-label-md text-label-md text-on-surface" for="bulk-phone">Mobile Number *</label>
-<div class="flex items-center px-space-md py-2.5 rounded-lg bg-surface-container-low focus-within:bg-surface-container-lowest focus-within:shadow-[0_0_0_2px_#f36b35] transition-all">
+<div class="flex items-center px-space-md py-2.5 rounded-lg bg-surface-container-low focus-within:bg-surface-container-lowest focus-within:shadow-[0_0_0_2px_#244C3A] transition-all">
 <span class="material-symbols-outlined text-outline text-[18px] mr-2">call</span>
 <input class="w-full bg-transparent text-on-surface font-body-sm text-body-sm focus:outline-none placeholder:text-outline" id="bulk-phone" pattern="[0-9]{10}" placeholder="10-digit phone number" required="" type="tel"/>
 </div>
@@ -651,7 +1212,7 @@
 <!-- Delivery Date -->
 <div class="flex flex-col gap-1">
 <label class="font-label-md text-label-md text-on-surface" for="bulk-date">Required Delivery / Event Date *</label>
-<div class="flex items-center px-space-md py-2.5 rounded-lg bg-surface-container-low focus-within:bg-surface-container-lowest focus-within:shadow-[0_0_0_2px_#f36b35] transition-all">
+<div class="flex items-center px-space-md py-2.5 rounded-lg bg-surface-container-low focus-within:bg-surface-container-lowest focus-within:shadow-[0_0_0_2px_#244C3A] transition-all">
 <span class="material-symbols-outlined text-outline text-[18px] mr-2">event</span>
 <input class="w-full bg-transparent text-on-surface font-body-sm text-body-sm focus:outline-none" id="bulk-date" required="" type="date"/>
 </div>
@@ -659,7 +1220,7 @@
 <!-- Occasion / Type -->
 <div class="flex flex-col gap-1">
 <label class="font-label-md text-label-md text-on-surface" for="bulk-occasion">Event Occasion Type</label>
-<div class="flex items-center px-space-md py-2.5 rounded-lg bg-surface-container-low focus-within:bg-surface-container-lowest focus-within:shadow-[0_0_0_2px_#f36b35] transition-all">
+<div class="flex items-center px-space-md py-2.5 rounded-lg bg-surface-container-low focus-within:bg-surface-container-lowest focus-within:shadow-[0_0_0_2px_#244C3A] transition-all">
 <span class="material-symbols-outlined text-outline text-[18px] mr-2">festival</span>
 <select class="w-full bg-transparent text-on-surface font-body-sm text-body-sm focus:outline-none" id="bulk-occasion">
 <option value="wedding">Wedding (Maduve Bhojana)</option>
@@ -677,12 +1238,12 @@
 <label class="font-label-md text-label-md text-on-surface" for="bulk-items">Grocery Items &amp; Bulk Quantities *</label>
 <span class="font-label-sm text-label-sm text-outline">e.g. Sona Masoori 5 quintals, Ghee 30L</span>
 </div>
-<textarea class="w-full p-space-md rounded-lg bg-surface-container-low text-on-surface font-body-sm text-body-sm focus:bg-surface-container-lowest focus:outline-none focus:shadow-[0_0_0_2px_#f36b35] placeholder:text-outline transition-all" id="bulk-items" placeholder="List items such as: Rice bags (kg), Sunpure Oil tins, Toor Dal sacks, Malnad jaggery blocks, dry spices, tea/coffee packs, etc." required="" rows="4"></textarea>
+<textarea class="w-full p-space-md rounded-lg bg-surface-container-low text-on-surface font-body-sm text-body-sm focus:bg-surface-container-lowest focus:outline-none focus:shadow-[0_0_0_2px_#244C3A] placeholder:text-outline transition-all" id="bulk-items" placeholder="List items such as: Rice bags (kg), Sunpure Oil tins, Toor Dal sacks, Malnad jaggery blocks, dry spices, tea/coffee packs, etc." required="" rows="4"></textarea>
 </div>
 <!-- Delivery Location / Hall -->
 <div class="flex flex-col gap-1">
 <label class="font-label-md text-label-md text-on-surface" for="bulk-destination">Delivery Hall / Destination Address in Sirsi &amp; Vicinity</label>
-<div class="flex items-center px-space-md py-2.5 rounded-lg bg-surface-container-low focus-within:bg-surface-container-lowest focus-within:shadow-[0_0_0_2px_#f36b35] transition-all">
+<div class="flex items-center px-space-md py-2.5 rounded-lg bg-surface-container-low focus-within:bg-surface-container-lowest focus-within:shadow-[0_0_0_2px_#244C3A] transition-all">
 <span class="material-symbols-outlined text-outline text-[18px] mr-2">pin_drop</span>
 <input class="w-full bg-transparent text-on-surface font-body-sm text-body-sm focus:outline-none placeholder:text-outline" id="bulk-destination" placeholder="e.g. Shankara Kalyana Mantapa, Hubli Road, Sirsi" type="text"/>
 </div>
@@ -716,58 +1277,7 @@
 </div>
 <!-- Client-side Interactive Script -->
 <script>
-    // Category Tabs Switching Logic
-    const categoryButtons = document.querySelectorAll('.cat-pill');
-    categoryButtons.forEach(btn => {
-      btn.addEventListener('click', () => {
-        categoryButtons.forEach(b => {
-          b.classList.remove('bg-primary-container', 'text-on-primary', 'active');
-          b.classList.add('bg-surface-container-lowest/90', 'text-on-surface');
-        });
-        btn.classList.add('bg-primary-container', 'text-on-primary', 'active');
-        btn.classList.remove('bg-surface-container-lowest/90', 'text-on-surface');
-        
-        // Quick visual feedback on grid
-        const grid = document.getElementById('product-grid');
-        if (grid) {
-          grid.style.opacity = '0.4';
-          setTimeout(() => {
-            grid.style.opacity = '1';
-          }, 150);
-        }
-      });
-    });
-
-    // Search input filter feedback
-    const searchInput = document.getElementById('product-search-input');
-    if (searchInput) {
-      searchInput.addEventListener('input', (e) => {
-        const query = e.target.value.toLowerCase().trim();
-        const cards = document.querySelectorAll('#product-grid > div');
-        cards.forEach(card => {
-          const text = card.innerText.toLowerCase();
-          if (text.includes(query)) {
-            card.style.display = 'flex';
-          } else {
-            card.style.display = 'none';
-          }
-        });
-      });
-    }
-
-    // View All button scroll/reset
-    const viewAllBtn = document.getElementById('view-all-btn');
-    if (viewAllBtn) {
-      viewAllBtn.addEventListener('click', () => {
-        if (searchInput) {
-          searchInput.value = '';
-          const cards = document.querySelectorAll('#product-grid > div');
-          cards.forEach(c => c.style.display = 'flex');
-          searchInput.focus();
-        }
-      });
-    }
-
+    // Category filtering, live product search & suggestions are handled by kadamba-app.js
     // Cart Toast Notification
     function triggerCartToast(itemName) {
       const toast = document.getElementById('cart-toast');
@@ -807,7 +1317,94 @@
       });
     });
   </script>
-</div></div></main><footer class="w-full bg-surface-container-low mt-space-xl"><div class="max-w-[1360px] mx-auto px-margin-desktop pt-space-xl pb-space-lg"><div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-space-xl pb-space-xl"><div class="lg:col-span-2 flex flex-col gap-space-md"><div class="flex items-center gap-space-sm"><div class="w-10 h-10 rounded-lg bg-primary-container flex items-center justify-center text-on-primary"><span class="material-symbols-outlined text-[24px]">storefront</span></div><span class="font-headline-md text-headline-md text-primary tracking-tight">KADAMBA GROUP</span></div><p class="font-body-sm text-body-sm text-on-surface-variant max-w-sm">Pioneering agricultural cooperative retail, pure Malenadu spices, cold-pressed oils, and comprehensive community financial services rooted in Sirsi, Uttara Kannada since inception.</p><div class="flex flex-col gap-space-xs font-body-sm text-body-sm text-on-surface"><div class="flex items-start gap-space-xs"><span class="material-symbols-outlined text-primary text-[18px] mt-0.5">location_on</span><span>Flagship Complex, College Road, Kasturba Nagar, Sirsi – 581401, Karnataka</span></div><div class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-primary text-[18px]">call</span><span>Retail Helpline: 08384 - 222333 / 222334</span></div><div class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-primary text-[18px]">mail</span><span>customercare@kadambagroup.coop</span></div></div></div><div class="flex flex-col gap-space-sm"><span class="font-label-lg text-label-lg text-on-surface font-bold">Enterprise Verticals</span><ul class="flex flex-col gap-space-xs font-body-sm text-body-sm"><li class="flex items-center gap-space-xs text-on-surface-variant hover:text-primary"><a data-path="supermart" href="supermart.html">Supermart Catalog</a></li><li class="flex items-center gap-space-xs text-on-surface-variant hover:text-primary"><a data-path="financial-services" href="financial-services.html">Co-operative Credit Bank</a></li><li class="flex items-center gap-space-xs text-on-surface-variant hover:text-primary"><a data-path="financial-services" href="financial-services.html">Farmer Dividend Schemes</a></li><li class="flex items-center gap-space-xs text-on-surface-variant hover:text-primary"><a data-path="suppliers" href="suppliers.html">FMCG Brand Partners</a></li><li class="flex items-center gap-space-xs text-on-surface-variant hover:text-primary"><a data-path="stores" href="stores.html">Sirsi Flagship &amp; Hubs</a></li></ul></div><div class="flex flex-col gap-space-sm"><span class="font-label-lg text-label-lg text-on-surface font-bold">Quick Links</span><ul class="flex flex-col gap-space-xs font-body-sm text-body-sm"><li class="flex items-center gap-space-xs text-on-surface-variant hover:text-primary"><a data-path="home" href="index.html">Home Overview</a></li><li class="flex items-center gap-space-xs text-on-surface-variant hover:text-primary"><a data-path="about-us" href="about-us.html">Heritage &amp; Board</a></li><li class="flex items-center gap-space-xs text-on-surface-variant hover:text-primary"><a data-path="stores" href="stores.html">Store Locations</a></li><li class="flex items-center gap-space-xs text-on-surface-variant hover:text-primary"><a data-path="privacy-policy" href="privacy-policy.html">Privacy Policy</a></li><li class="flex items-center gap-space-xs text-on-surface-variant hover:text-primary"><a data-path="suppliers" href="suppliers.html">Suppliers Portal</a></li></ul></div><div class="flex flex-col gap-space-md"><span class="font-label-lg text-label-lg text-on-surface font-bold">Weekly Santhe Bulletin</span><p class="font-body-sm text-body-sm text-on-surface-variant">Get seasonal Malnad harvests, spice arrivals, and special member dividend announcements directly.</p><form class="flex flex-col gap-space-xs"><input class="px-space-md py-2.5 rounded-lg bg-surface-container-lowest text-on-surface font-body-sm text-body-sm shadow-[0_2px_8px_-2px_rgba(73,56,44,0.08)] focus:outline-none focus:ring-2 focus:ring-primary-container placeholder:text-on-surface-variant/70" placeholder="Enter your email address" type="email"/><button class="px-space-md py-2.5 rounded-lg bg-primary-container text-on-primary font-label-md text-label-md hover:bg-primary transition-colors flex items-center justify-center gap-space-xs shadow-sm" type="submit"><span class="material-symbols-outlined text-[16px]">send</span><span>Subscribe</span></button></form></div></div><div class="pt-space-lg flex flex-col md:flex-row items-center justify-between gap-space-md font-label-sm text-label-sm text-on-surface-variant"><div class="flex flex-col sm:flex-row items-center gap-space-xs text-center sm:text-left"><span>Co-operative Reg No: KBL/RCS/044/1998</span><span class="hidden sm:inline">•</span><span>APMC Market Yard Lic: SIR-784</span><span class="hidden sm:inline">•</span><span>FSSAI Lic: 11221334000412</span></div><div class="text-center md:text-right">© 2025 Kadamba Group Retail Enterprise. All Rights Reserved.</div></div></div></footer>
+</div></div></main><footer class="w-full bg-[#1C3B2D] text-[#F7F5ED] mt-space-xl border-t-2 border-[#C5A66A]">
+  <div class="max-w-[1360px] mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop pt-space-xl pb-space-lg">
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-space-xl pb-space-xl border-b border-[#F7F5ED]/15">
+      <div class="lg:col-span-2 flex flex-col gap-space-md">
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-md bg-[#244C3A] border border-[#C5A66A]/50 flex items-center justify-center text-[#C5A66A]">
+            <span class="material-symbols-outlined text-[22px]">storefront</span>
+          </div>
+          <span class="font-headline-lg text-[20px] font-semibold text-white tracking-tight">KADAMBA GROUP</span>
+        </div>
+        <p class="text-[13px] leading-relaxed text-[#D8D5C7] max-w-sm">
+          Pioneering agricultural cooperative retail, pure Malenadu spices, cold-pressed oils, and comprehensive community financial services rooted in Sirsi, Uttara Kannada since inception.
+        </p>
+        <div class="flex flex-col gap-2 text-[13px] text-[#E6E3D5]">
+          <div class="flex items-start gap-2">
+            <span class="material-symbols-outlined text-[#C5A66A] text-[18px] mt-0.5 shrink-0">location_on</span>
+            <span>Flagship Complex, College Road, Kasturba Nagar, Sirsi – 581401, Karnataka</span>
+          </div>
+          <div class="flex items-center gap-2">
+            <span class="material-symbols-outlined text-[#C5A66A] text-[18px] shrink-0">call</span>
+            <span>Retail Helpline: <a class="hover:text-[#C5A66A] transition-colors" href="tel:+918384222333">08384 - 222333</a> / <a class="hover:text-[#C5A66A] transition-colors" href="tel:+918384222334">222334</a></span>
+          </div>
+          <div class="flex items-center gap-2">
+            <span class="material-symbols-outlined text-[#C5A66A] text-[18px] shrink-0">mail</span>
+            <a class="hover:text-[#C5A66A] transition-colors" href="mailto:customercare@kadambagroup.coop">customercare@kadambagroup.coop</a>
+          </div>
+          <div class="flex items-center gap-2">
+            <span class="material-symbols-outlined text-[#C5A66A] text-[18px] shrink-0">chat</span>
+            <a class="hover:text-[#C5A66A] transition-colors" href="https://wa.me/918384222333" target="_blank" rel="noopener noreferrer">Official WhatsApp Santhe Desk</a>
+          </div>
+        </div>
+      </div>
+      <div class="flex flex-col gap-3">
+        <span class="text-[12px] uppercase tracking-wider text-[#C5A66A] font-semibold">Enterprise Verticals</span>
+        <ul class="flex flex-col gap-2 text-[13px] text-[#D8D5C7]">
+          <li><a class="hover:text-white transition-colors" data-path="supermart" href="supermart.html">Supermart Catalog</a></li>
+          <li><a class="hover:text-white transition-colors" data-path="financial-services" href="financial-services.html">Co-operative Credit Bank</a></li>
+          <li><a class="hover:text-white transition-colors" data-path="financial-services" href="financial-services.html">Farmer Dividend Schemes</a></li>
+          <li><a class="hover:text-white transition-colors" data-path="suppliers" href="suppliers.html">FMCG Brand Partners</a></li>
+          <li><a class="hover:text-white transition-colors" data-path="stores" href="stores.html">Sirsi Flagship &amp; Hubs</a></li>
+        </ul>
+      </div>
+      <div class="flex flex-col gap-3">
+        <span class="text-[12px] uppercase tracking-wider text-[#C5A66A] font-semibold">Quick Links</span>
+        <ul class="flex flex-col gap-2 text-[13px] text-[#D8D5C7]">
+          <li><a class="hover:text-white transition-colors" data-path="home" href="index.html">Home Overview</a></li>
+          <li><a class="hover:text-white transition-colors" data-path="about-us" href="about-us.html">Heritage &amp; Board</a></li>
+          <li><a class="hover:text-white transition-colors" data-path="stores" href="stores.html">Store Locations</a></li>
+          <li><a class="hover:text-white transition-colors" data-path="privacy-policy" href="privacy-policy.html">Privacy Policy</a></li>
+          <li><a class="hover:text-white transition-colors" data-path="suppliers" href="suppliers.html">Suppliers Portal</a></li>
+        </ul>
+      </div>
+      <div class="flex flex-col gap-3">
+        <span class="text-[12px] uppercase tracking-wider text-[#C5A66A] font-semibold">Weekly Santhe Bulletin</span>
+        <p class="text-[13px] text-[#D8D5C7]">Get seasonal Malnad harvests, spice arrivals, and special member dividend announcements directly.</p>
+        <form class="kadamba-newsletter-form flex flex-col gap-2" novalidate>
+          <label class="sr-only" for="footer-newsletter-email">Email address for Weekly Santhe Bulletin</label>
+          <input id="footer-newsletter-email" name="email" autocomplete="email" class="px-3.5 py-2.5 rounded-md bg-white text-[#303B35] text-[13px] border border-[#C5A66A]/30 focus:outline-none focus:border-[#C5A66A] placeholder:text-[#55625B]" placeholder="Enter your email address" type="email" required/>
+          <button class="px-4 py-2.5 rounded-md bg-[#C5A66A] text-[#1C3B2D] font-semibold text-[13px] hover:bg-[#D5B982] disabled:opacity-60 transition-colors flex items-center justify-center gap-1.5" type="submit">
+            <span class="material-symbols-outlined text-[16px]">send</span>
+            <span>Subscribe</span>
+          </button>
+          <div class="newsletter-error hidden p-2.5 rounded-md bg-red-950/60 border border-red-400/50 text-red-100 text-[12px] items-start gap-1.5" role="alert">
+            <span class="material-symbols-outlined text-[15px] mt-0.5 shrink-0 text-red-300">error</span>
+            <span class="newsletter-error-text">Please enter a valid email address.</span>
+          </div>
+          <div class="newsletter-success hidden p-2.5 rounded-md bg-[#244C3A] border border-[#C5A66A]/60 text-[#F7F5ED] text-[12px] items-start gap-1.5" role="status">
+            <span class="material-symbols-outlined text-[15px] mt-0.5 shrink-0 text-[#C5A66A]">check_circle</span>
+            <span class="newsletter-success-text">Subscribed to Weekly Santhe Bulletin!</span>
+          </div>
+        </form>
+      </div>
+    </div>
+    <div class="pt-space-lg flex flex-col md:flex-row items-center justify-between gap-space-md text-[12px] text-[#C9C6B8]">
+      <div class="flex flex-col sm:flex-row items-center gap-2 text-center sm:text-left">
+        <span>Co-operative Reg No: KBL/RCS/044/1998</span>
+        <span class="hidden sm:inline text-[#C5A66A]">•</span>
+        <span>APMC Market Yard Lic: SIR-784</span>
+        <span class="hidden sm:inline text-[#C5A66A]">•</span>
+        <span>FSSAI Lic: 11221334000412</span>
+      </div>
+      <div class="text-center md:text-right">© <span class="kadamba-copyright-year">2026</span> Kadamba Group Retail Enterprise. All Rights Reserved.</div>
+    </div>
+  </div>
+</footer>
+
+
+
 <!-- Kadamba Universal Routing Script -->
 <script>
   (function() {
@@ -824,6 +1421,8 @@
     document.addEventListener('click', function(e) {
       const link = e.target.closest('[data-path]');
       if (!link) return;
+      const href = link.getAttribute('href') || '';
+      if (href.includes('?')) return;
       const pathAttr = link.getAttribute('data-path');
       if (pathAttr && routeMap[pathAttr]) {
         e.preventDefault();

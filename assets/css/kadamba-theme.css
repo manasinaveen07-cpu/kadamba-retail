@@ -1,0 +1,204 @@
+/* ============================================================
+   Kadamba Group — Corporate Botanical Retail Design System
+   Primary: Deep Botanical Green (#244C3A)
+   Canvas:  Warm Ivory (#F7F5ED)
+   Accent:  Muted Champagne Gold (#C5A66A)
+   Ink:     Charcoal Green (#303B35)
+   Surface: Crisp White (#FFFFFF)
+   ============================================================ */
+
+:root {
+  --k-green: #244C3A;
+  --k-green-dark: #1B3A2C;
+  --k-green-soft: #EAF0EC;
+  --k-ivory: #F7F5ED;
+  --k-linen: #EFECE1;
+  --k-stone: #E7E3D4;
+  --k-gold: #C5A66A;
+  --k-gold-soft: #F5EFE0;
+  --k-ink: #303B35;
+  --k-muted: #55625B;
+  --k-border: rgba(36, 76, 58, 0.14);
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--k-ivory);
+  color: var(--k-ink);
+}
+
+body {
+  background-color: var(--k-ivory);
+  color: var(--k-ink);
+}
+
+/* Editorial Corporate Typography Hierarchy */
+.font-display-lg,
+.font-display-md,
+.font-headline-lg,
+h1, h2 {
+  font-family: 'Lora', Georgia, serif;
+}
+
+.font-price-hero,
+.tabular-nums {
+  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Hide scrollbars cleanly where horizontal pill rows scroll */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Responsive main top offset synced with fixed header */
+.kadamba-main {
+  padding-top: var(--kadamba-header-h, 162px);
+}
+
+@media (max-width: 767px) {
+  .kadamba-main {
+    padding-top: var(--kadamba-header-h, 126px);
+  }
+}
+
+/* Subtle Corporate Card Styling */
+.kadamba-card {
+  background-color: #FFFFFF;
+  border: 1px solid var(--k-border);
+  box-shadow: 0 2px 10px rgba(36, 76, 58, 0.04);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.kadamba-card:hover {
+  border-color: rgba(36, 76, 58, 0.28);
+  box-shadow: 0 6px 20px rgba(36, 76, 58, 0.08);
+}
+
+/* Champagne Gold Hairline Accent Divider */
+.gold-rule {
+  height: 2px;
+  width: 48px;
+  background-color: var(--k-gold);
+}
+
+/* Basket Drawer & Modal transitions */
+#kadamba-basket-drawer.open {
+  pointer-events: auto;
+}
+#kadamba-basket-drawer.open #kadamba-basket-backdrop {
+  opacity: 1;
+}
+#kadamba-basket-drawer.open #kadamba-basket-panel {
+  transform: translateX(0);
+}
+
+#kadamba-lightbox-modal.open {
+  opacity: 1;
+  pointer-events: auto;
+}
+#kadamba-lightbox-modal.open #kadamba-lightbox-dialog {
+  transform: scale(1) translateY(0);
+}
+
+/* Mobile Nav Drawer */
+#kadamba-mobile-drawer.open {
+  max-height: 80vh;
+  opacity: 1;
+}
+
+/* Wishlist heart active fill */
+.wishlist-active .material-symbols-outlined {
+  font-variation-settings: 'FILL' 1;
+  color: #244C3A;
+}
+
+/* FAQ Accordion Chevron */
+.faq-card .faq-chevron {
+  transition: transform 0.2s ease;
+}
+.faq-card[data-open="true"] .faq-chevron {
+  transform: rotate(180deg);
+}
+.faq-card[data-open="false"] .faq-answer {
+  display: none;
+}
+
+/* Financial Services Tenure Button Contrast */
+.tenure-btn {
+  border: 1px solid rgba(36, 76, 58, 0.16);
+}
+.tenure-btn .tenure-rate {
+  color: #55625B;
+}
+.tenure-btn.active {
+  background-color: #244C3A !important;
+  color: #FFFFFF !important;
+  border-color: #244C3A !important;
+}
+.tenure-btn.active .tenure-rate {
+  color: #F5EFE0 !important;
+}
+
+/* Subtle FMCG Partner Horizontal Scroll */
+@keyframes kadambaMarquee {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.partner-marquee-viewport {
+  position: relative;
+  overflow: hidden;
+  mask-image: linear-gradient(to right, transparent 0%, black 4%, black 96%, transparent 100%);
+  -webkit-mask-image: linear-gradient(to right, transparent 0%, black 4%, black 96%, transparent 100%);
+}
+
+.partner-marquee-track {
+  display: flex;
+  width: max-content;
+  gap: 1rem;
+  animation: kadambaMarquee 38s linear infinite;
+}
+
+.partner-marquee-viewport:hover .partner-marquee-track,
+.partner-marquee-viewport:focus-within .partner-marquee-track {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .partner-marquee-viewport {
+    overflow-x: auto;
+    mask-image: none;
+    -webkit-mask-image: none;
+  }
+  .partner-marquee-track {
+    animation: none;
+  }
+  .partner-marquee-clone {
+    display: none;
+  }
+}
+
+/* Accessible Focus Ring */
+:focus-visible {
+  outline: 2px solid #C5A66A;
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

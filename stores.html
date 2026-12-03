@@ -1,538 +1,921 @@
 <!DOCTYPE html>
 
-<html lang="en"><head><title>Store Locations & Santhe Hubs | Kadamba Group</title><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"primary-fixed":"#ffdbcf","surface-container-highest":"#f8ddcc","on-tertiary-fixed":"#241a00","tertiary-fixed-dim":"#eec13e","on-primary-fixed-variant":"#812900","on-surface":"#26190e","background":"#fff8f5","surface-container-high":"#fee3d2","tertiary-container":"#cfa621","outline":"#8c7168","secondary-container":"#adf28a","on-secondary-container":"#337018","on-error-container":"#93000a","surface-container":"#ffeadd","inverse-surface":"#3d2d22","on-tertiary-container":"#4f3d00","surface-container-low":"#fff1e9","on-background":"#26190e","primary":"#a93800","error-container":"#ffdad6","on-primary-fixed":"#380d00","on-tertiary":"#ffffff","primary-container":"#f36b35","surface-bright":"#fff8f5","on-primary":"#ffffff","surface-variant":"#f8ddcc","secondary-fixed-dim":"#95d874","secondary":"#2f6b13","tertiary-fixed":"#ffdf90","surface-container-lowest":"#ffffff","on-secondary-fixed-variant":"#1a5200","outline-variant":"#e0c0b5","surface-tint":"#a93800","inverse-primary":"#ffb59b","on-tertiary-fixed-variant":"#584400","secondary-fixed":"#b0f58d","inverse-on-surface":"#ffede3","on-primary-container":"#561800","primary-fixed-dim":"#ffb59b","error":"#ba1a1a","on-surface-variant":"#58413a","on-secondary-fixed":"#062100","tertiary":"#755b00","on-error":"#ffffff","surface":"#fff8f5","surface-dim":"#f0d5c4","on-secondary":"#ffffff"},borderRadius:{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},spacing:{"space-md":"1rem","space-lg":"1.5rem","space-sm":"0.5rem","margin":"1rem","space-xl":"2.5rem","gutter-desktop":"1.5rem","margin-desktop":"3rem","margin-tablet":"2rem","gutter":"1rem","space-xs":"0.25rem"},fontFamily:{"label-sm":["Plus Jakarta Sans"],"headline-md":["Outfit"],"headline-lg":["Outfit"],"price-hero":["Outfit"],"display-lg-mobile":["Outfit"],"body-md":["Plus Jakarta Sans"],"label-lg":["Plus Jakarta Sans"],"body-sm":["Plus Jakarta Sans"],"body-lg":["Plus Jakarta Sans"],"headline-sm":["Outfit"],"display-lg":["Outfit"],"label-md":["Plus Jakarta Sans"],"display-md-mobile":["Outfit"],"display-md":["Outfit"],"price-strikethrough":["Plus Jakarta Sans"]},fontSize:{"label-sm":["10px",{"lineHeight":"12px","letterSpacing":"0.04em","fontWeight":"800"}],"headline-md":["22px",{"lineHeight":"28px","fontWeight":"600"}],"headline-lg":["28px",{"lineHeight":"36px","fontWeight":"700"}],"price-hero":["24px",{"lineHeight":"28px","fontWeight":"800"}],"display-lg-mobile":["32px",{"lineHeight":"40px","letterSpacing":"-0.01em","fontWeight":"800"}],"body-md":["15px",{"lineHeight":"22px","fontWeight":"400"}],"label-lg":["14px",{"lineHeight":"20px","letterSpacing":"0.01em","fontWeight":"700"}],"body-sm":["13px",{"lineHeight":"18px","fontWeight":"400"}],"body-lg":["18px",{"lineHeight":"28px","fontWeight":"400"}],"headline-sm":["18px",{"lineHeight":"24px","fontWeight":"600"}],"display-lg":["48px",{"lineHeight":"56px","letterSpacing":"-0.02em","fontWeight":"800"}],"label-md":["12px",{"lineHeight":"16px","letterSpacing":"0.02em","fontWeight":"700"}],"display-md-mobile":["26px",{"lineHeight":"32px","letterSpacing":"0em","fontWeight":"700"}],"display-md":["36px",{"lineHeight":"44px","letterSpacing":"-0.01em","fontWeight":"700"}],"price-strikethrough":["14px",{"lineHeight":"18px","fontWeight":"500"}]}}}}</script>
-  <!-- Three.js & Kadamba 3D Interactive Engine -->
-  <link rel="stylesheet" href="assets/css/kadamba-3d.css">
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
-  <script src="assets/js/kadamba-3d.js" defer></script>
+<html lang="en"><head><title>Store Locations & Santhe Hubs | Kadamba Group</title><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,300..600,0..1,-50..200" rel="stylesheet"/>
+<style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style>
+<script src="https://cdn.tailwindcss.com"></script>
+<script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"primary-fixed":"#EAF0EC","surface-container-highest":"#E3DEC9","on-tertiary-fixed":"#3D3115","tertiary-fixed-dim":"#D7BE88","on-primary-fixed-variant":"#1B3A2C","on-surface":"#303B35","background":"#F7F5ED","surface-container-high":"#E7E3D4","tertiary-container":"#C5A66A","outline":"#7A857E","secondary-container":"#E6EDE9","on-secondary-container":"#244C3A","on-error-container":"#7A231D","surface-container":"#EAE6D7","inverse-surface":"#1C3B2D","on-tertiary-container":"#2D2410","surface-container-low":"#EFECE1","on-background":"#303B35","primary":"#244C3A","error-container":"#F9E4E2","on-primary-fixed":"#152E23","on-tertiary":"#FFFFFF","primary-container":"#244C3A","surface-bright":"#F7F5ED","on-primary":"#FFFFFF","surface-variant":"#E7E3D4","secondary-fixed-dim":"#B7CBBF","secondary":"#2E5A44","tertiary-fixed":"#F5EFE0","surface-container-lowest":"#FFFFFF","on-secondary-fixed-variant":"#1B3A2C","outline-variant":"#D7D3C4","surface-tint":"#244C3A","inverse-primary":"#C5A66A","on-tertiary-fixed-variant":"#5C4A24","secondary-fixed":"#DDE7E1","inverse-on-surface":"#F7F5ED","on-primary-container":"#FFFFFF","primary-fixed-dim":"#C7D6CE","error":"#9E332B","on-surface-variant":"#55625B","on-secondary-fixed":"#12261C","tertiary":"#8E7138","on-error":"#FFFFFF","surface":"#F7F5ED","surface-dim":"#DFDAC9","on-secondary":"#FFFFFF"},borderRadius:{"DEFAULT":"0.375rem","md":"0.375rem","lg":"0.5rem","xl":"0.5rem","2xl":"0.5rem","3xl":"0.5rem","full":"9999px"},spacing:{"space-md":"1rem","space-lg":"1.5rem","space-sm":"0.5rem","margin":"1rem","space-xl":"2.5rem","gutter-desktop":"1.5rem","margin-desktop":"3rem","margin-tablet":"2rem","gutter":"1rem","space-xs":"0.25rem"},fontFamily:{"label-sm":["Plus Jakarta Sans","sans-serif"],"headline-md":["Plus Jakarta Sans","sans-serif"],"headline-lg":["Lora","Georgia","serif"],"price-hero":["Plus Jakarta Sans","sans-serif"],"display-lg-mobile":["Lora","Georgia","serif"],"body-md":["Plus Jakarta Sans","sans-serif"],"label-lg":["Plus Jakarta Sans","sans-serif"],"body-sm":["Plus Jakarta Sans","sans-serif"],"body-lg":["Plus Jakarta Sans","sans-serif"],"headline-sm":["Plus Jakarta Sans","sans-serif"],"display-lg":["Lora","Georgia","serif"],"label-md":["Plus Jakarta Sans","sans-serif"],"display-md-mobile":["Lora","Georgia","serif"],"display-md":["Lora","Georgia","serif"],"price-strikethrough":["Plus Jakarta Sans","sans-serif"]},fontSize:{"label-sm":["11px",{"lineHeight":"14px","letterSpacing":"0.04em","fontWeight":"600"}],"headline-md":["22px",{"lineHeight":"28px","fontWeight":"600"}],"headline-lg":["28px",{"lineHeight":"36px","fontWeight":"600"}],"price-hero":["22px",{"lineHeight":"26px","fontWeight":"700"}],"display-lg-mobile":["30px",{"lineHeight":"38px","letterSpacing":"-0.01em","fontWeight":"600"}],"body-md":["15px",{"lineHeight":"24px","fontWeight":"400"}],"label-lg":["14px",{"lineHeight":"20px","letterSpacing":"0.01em","fontWeight":"600"}],"body-sm":["13px",{"lineHeight":"20px","fontWeight":"400"}],"body-lg":["17px",{"lineHeight":"27px","fontWeight":"400"}],"headline-sm":["17px",{"lineHeight":"24px","fontWeight":"600"}],"display-lg":["44px",{"lineHeight":"52px","letterSpacing":"-0.015em","fontWeight":"600"}],"label-md":["12px",{"lineHeight":"16px","letterSpacing":"0.02em","fontWeight":"600"}],"display-md-mobile":["24px",{"lineHeight":"32px","letterSpacing":"0em","fontWeight":"600"}],"display-md":["34px",{"lineHeight":"42px","letterSpacing":"-0.01em","fontWeight":"600"}],"price-strikethrough":["13px",{"lineHeight":"18px","fontWeight":"500"}]}}}}</script>
+  <!-- Kadamba Corporate Theme & App Engine -->
+  <link rel="stylesheet" href="assets/css/kadamba-theme.css">
+  <link rel="stylesheet" href="assets/css/stores.css">
+  <script src="assets/js/kadamba-app.js" defer></script>
 
-</head><body class="bg-surface font-body-md text-on-surface antialiased"><header class="fixed top-0 left-0 w-full z-50 bg-surface/95 backdrop-blur-xl shadow-[0_1px_8px_rgba(73,56,44,0.06)]"><div class="bg-surface-container-high"><div class="max-w-[1360px] mx-auto px-margin-desktop h-10 flex items-center justify-between font-label-md text-label-md text-on-surface-variant"><div class="flex items-center gap-space-lg"><span class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-secondary text-[16px]">location_on</span><span>Sirsi, Karnataka • Santhe Hub Delivery</span></span><span class="hidden lg:inline text-outline-variant">|</span><span class="hidden lg:flex items-center gap-space-xs"><span class="material-symbols-outlined text-[16px]">schedule</span><span>Daily 8:00 AM – 9:30 PM</span></span><span class="hidden xl:inline text-outline-variant">|</span><span class="hidden xl:flex items-center gap-space-xs"><span class="material-symbols-outlined text-[16px]">call</span><span>Helpline: 08384 - 222333</span></span></div><div class="flex items-center gap-space-md"><a class="flex items-center gap-space-xs text-primary hover:text-on-primary-container transition-colors" data-path="financial-services" href="financial-services.html"><span class="material-symbols-outlined text-[15px]">verified_user</span><span>Member Co-op Portal</span></a><span class="text-outline-variant">|</span><div class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-secondary text-[15px]">eco</span><span class="text-secondary font-label-sm text-label-sm uppercase tracking-wider">Malnad Certified</span></div></div></div></div><div class="max-w-[1360px] mx-auto px-margin-desktop h-20 flex items-center justify-between gap-space-lg"><a class="flex items-center gap-space-sm shrink-0" data-path="home" href="index.html"><div class="w-11 h-11 rounded-lg bg-primary-container flex items-center justify-center text-on-primary shadow-sm"><span class="material-symbols-outlined text-[26px]">storefront</span></div><div class="flex flex-col"><div class="flex items-center gap-space-xs"><span class="font-headline-lg text-headline-lg text-primary tracking-tight leading-none">KADAMBA</span><span class="px-space-xs py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm">Estd. Sirsi</span></div><span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-widest">Retail Enterprise</span></div></a><div class="hidden md:flex flex-1 max-w-xl items-center relative"><span class="material-symbols-outlined absolute left-space-md text-on-surface-variant text-[20px]">search</span><input class="w-full pl-11 pr-space-lg py-2.5 rounded-full bg-surface-container-lowest text-on-surface font-body-sm text-body-sm shadow-[0_2px_8px_-2px_rgba(73,56,44,0.08)] focus:outline-none focus:ring-2 focus:ring-primary-container placeholder:text-on-surface-variant/70" placeholder="Search 11,000+ groceries, Malenadu spices, daily essentials..." type="text"/></div><div class="flex items-center gap-space-md"><a class="hidden xl:flex items-center gap-space-xs px-space-md py-2 rounded-full bg-surface-container-low hover:bg-surface-container-high text-on-surface transition-colors font-label-md text-label-md" data-path="stores" href="stores.html"><span class="material-symbols-outlined text-primary text-[18px]">store</span><span>Store Locator</span></a><a class="hidden sm:flex items-center gap-space-xs px-space-md py-2 rounded-full bg-secondary text-on-secondary hover:bg-on-secondary-container transition-all shadow-[0_2px_8px_-2px_rgba(73,56,44,0.08)] font-label-md text-label-md" href="https://wa.me/918384222333" target="_blank"><span class="material-symbols-outlined text-[18px]">chat</span><span>Santhe Quick Order</span></a><a class="flex items-center gap-space-xs px-space-md py-2 rounded-full bg-surface-container-high hover:bg-surface-container-highest transition-colors relative text-on-surface" data-path="supermart" href="supermart.html"><span class="material-symbols-outlined text-[20px] text-primary">shopping_basket</span><span class="font-label-lg text-label-lg hidden sm:inline">Basket</span><span class="w-5 h-5 rounded-full bg-primary-container text-on-primary font-label-sm text-label-sm flex items-center justify-center">3</span></a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div><div class="bg-surface-container-lowest shadow-[0_1px_4px_rgba(73,56,44,0.04)]"><div class="max-w-[1360px] mx-auto px-margin-desktop h-12 flex items-center"><nav class="flex items-center gap-space-sm overflow-x-auto py-1" data-active-classes="bg-surface-container-high text-primary font-bold rounded-lg"><a class="px-space-md py-1.5 text-on-surface-variant hover:text-on-surface transition-colors font-label-md text-label-md shrink-0" data-path="home" href="index.html">Home</a><a class="px-space-md py-1.5 text-on-surface-variant hover:text-on-surface transition-colors font-label-md text-label-md shrink-0 flex items-center gap-space-xs" data-path="supermart" href="supermart.html"><span>Supermart</span><span class="px-1.5 py-0.5 rounded-full bg-primary-fixed text-on-primary-fixed-variant font-label-sm text-label-sm leading-none">11k+ Items</span></a><a class="px-space-md py-1.5 text-on-surface-variant hover:text-on-surface transition-colors font-label-md text-label-md shrink-0" data-path="financial-services" href="financial-services.html">Financial Services</a><a class="px-space-md py-1.5 text-on-surface-variant hover:text-on-surface transition-colors font-label-md text-label-md shrink-0" data-path="suppliers" href="suppliers.html">Suppliers</a><a aria-current="page" class="px-space-md py-1.5 transition-colors shrink-0 bg-surface-container-high text-primary font-bold rounded-lg" data-path="stores" href="stores.html">Stores</a><a class="px-space-md py-1.5 text-on-surface-variant hover:text-on-surface transition-colors font-label-md text-label-md shrink-0" data-path="about-us" href="about-us.html">About Us</a><a class="px-space-md py-1.5 text-on-surface-variant hover:text-on-surface transition-colors font-label-md text-label-md shrink-0" data-path="privacy-policy" href="privacy-policy.html">Privacy Policy</a></nav></div></div></header><main class="w-full pt-44 bg-surface"><div class="max-w-[1360px] mx-auto px-margin-desktop py-space-xl"><div class="flex flex-col w-full">
-<!-- Visual Hero Banner with Overlap -->
-<section class="relative w-full rounded-2xl overflow-hidden bg-surface-container-low shadow-sm">
-<div class="relative w-full h-[380px] lg:h-[440px]">
-<div class="w-full h-full bg-cover bg-center" data-alt="Modern Indian cooperative supermarket exterior and bustling warm entrance in Sirsi Karnataka with lush western ghats greenery in background. Warm golden evening sunlight illuminating smiling Kannada staff in clean aprons helping courteous customers with bamboo baskets filled with fresh Malenadu produce, coconuts, and arecanut clusters. Vibrant, inviting architectural photography with warm natural lighting and earthy terracotta tones." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAvTrKkMCDfB3MwL0MKySoIW-avbIUZVw-mVLMyjuKoqIYoq2V2aEIUj3E7tYy6hC4D8cREXd8A6m_RGyIcUOX8pgj8hQEdUhBXOEZrDp2rEYZ8HY7jGjFiA4lfTQxiVc8CZYGEIFQOQgxnohzy5XJR4sHWI4L7GzADETvkEr-sf4EQKLoMeGhyJuXWghoSbNJ3loNB0rvCxrt0S-LCZOLMil0mFjbYwI5EfS3yrtj-')">
-</div>
-<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/90 via-inverse-surface/40 to-transparent"></div>
-<div class="absolute bottom-0 left-0 w-full p-space-lg lg:p-space-xl text-surface">
-<div class="flex flex-wrap items-center gap-space-sm mb-space-xs">
-<span class="px-space-sm py-1 rounded-full bg-secondary text-on-secondary font-label-sm text-label-sm uppercase tracking-wider flex items-center gap-1">
-<span class="material-symbols-outlined text-[14px]">storefront</span> 4 Locations Across Sirsi
+</head><body class="bg-surface font-body-md text-on-surface antialiased"><header class="fixed top-0 left-0 w-full z-50 bg-white shadow-sm border-b border-[#244C3A]/10">
+  <div class="bg-[#244C3A] text-[#F7F5ED] border-b border-[#C5A66A]/30">
+    <div class="max-w-[1360px] mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop h-9 flex items-center justify-between text-[12px] font-medium">
+      <div class="flex items-center gap-4">
+        <span class="flex items-center gap-1.5">
+          <span class="material-symbols-outlined text-[#C5A66A] text-[15px]">location_on</span>
+          <span>Sirsi, Karnataka • Santhe Hub Delivery</span>
+        </span>
+        <span class="hidden lg:inline text-[#C5A66A]/40">|</span>
+        <span class="hidden lg:flex items-center gap-1.5 text-[#E8E4D6]">
+          <span class="material-symbols-outlined text-[15px] text-[#C5A66A]">schedule</span>
+          <span>Daily 8:00 AM – 9:30 PM</span>
+        </span>
+        <span class="hidden xl:inline text-[#C5A66A]/40">|</span>
+        <span class="hidden xl:flex items-center gap-1.5 text-[#E8E4D6]">
+          <span class="material-symbols-outlined text-[15px] text-[#C5A66A]">call</span>
+          <span>Helpline: 08384 - 222333</span>
+        </span>
+      </div>
+      <div class="hidden sm:flex items-center gap-4">
+        <a class="flex items-center gap-1.5 text-[#F7F5ED] hover:text-[#C5A66A] transition-colors" data-path="financial-services" href="financial-services.html">
+          <span class="material-symbols-outlined text-[15px] text-[#C5A66A]">verified_user</span>
+          <span>Member Co-op Portal</span>
+        </a>
+        <span class="text-[#C5A66A]/40">|</span>
+        <span class="flex items-center gap-1 text-[#C5A66A] text-[11px] uppercase tracking-wider font-semibold">
+          <span class="material-symbols-outlined text-[14px]">eco</span>
+          <span>Malnad Certified</span>
+        </span>
+      </div>
+    </div>
+  </div>
+  <div class="bg-white">
+    <div class="max-w-[1360px] mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop py-2.5 sm:py-3 flex items-center justify-between gap-2 sm:gap-4">
+      <a class="flex items-center gap-2 sm:gap-3 shrink-0 min-w-0" data-path="home" href="index.html">
+        <div class="w-9 h-9 sm:w-10 sm:h-10 rounded-md bg-[#244C3A] border border-[#C5A66A]/40 flex items-center justify-center text-[#F7F5ED] shrink-0">
+          <span class="material-symbols-outlined text-[20px] sm:text-[22px] text-[#C5A66A]">storefront</span>
+        </div>
+        <div class="flex flex-col min-w-0">
+          <div class="flex items-center gap-1.5 sm:gap-2">
+            <span class="font-headline-lg text-[18px] sm:text-[22px] font-semibold text-[#244C3A] tracking-tight leading-none">KADAMBA</span>
+            <span class="hidden sm:inline-block px-2 py-0.5 rounded bg-[#F5EFE0] text-[#5C4A24] border border-[#C5A66A]/40 text-[10px] font-semibold tracking-wide">Estd. Sirsi</span>
+          </div>
+          <span class="text-[9px] sm:text-[10px] text-[#55625B] uppercase tracking-[0.14em] sm:tracking-[0.16em] font-semibold mt-0.5 truncate">Retail Enterprise</span>
+        </div>
+      </a>
+      <div class="hidden md:flex flex-1 max-w-lg items-center relative">
+        <span class="material-symbols-outlined absolute left-3.5 text-[#55625B] text-[19px]">search</span>
+        <input data-global-search class="w-full pl-10 pr-4 py-2 rounded-md bg-[#F7F5ED] border border-[#244C3A]/15 text-[#303B35] text-[13px] focus:outline-none focus:border-[#244C3A] placeholder:text-[#55625B]/75" placeholder="Search 11,000+ groceries, Malenadu spices, daily essentials..." type="text"/>
+      </div>
+      <div class="flex items-center gap-1.5 sm:gap-2.5 shrink-0">
+        <a class="hidden xl:flex items-center gap-1.5 px-3.5 py-2 rounded-md border border-[#244C3A]/20 text-[#244C3A] hover:bg-[#F7F5ED] transition-colors text-[12px] font-semibold" data-path="stores" href="stores.html">
+          <span class="material-symbols-outlined text-[17px]">store</span>
+          <span>Store Locator</span>
+        </a>
+        <a class="hidden sm:flex items-center gap-1.5 px-3.5 py-2 rounded-md bg-[#244C3A] text-white hover:bg-[#1B3A2C] transition-colors text-[12px] font-semibold" href="https://wa.me/918384222333" target="_blank" rel="noopener">
+          <span class="material-symbols-outlined text-[17px] text-[#C5A66A]">chat</span>
+          <span>Santhe Quick Order</span>
+        </a>
+        <button type="button" data-basket-trigger aria-label="Open Santhe Basket" class="flex items-center gap-1.5 px-2.5 py-1.5 sm:px-3 sm:py-2 rounded-md bg-[#F7F5ED] border border-[#244C3A]/18 hover:border-[#244C3A]/40 transition-colors text-[#303B35] shrink-0">
+          <span class="material-symbols-outlined text-[18px] sm:text-[19px] text-[#244C3A]">shopping_basket</span>
+          <span class="text-[13px] font-semibold hidden sm:inline">Basket</span>
+          <span data-basket-count class="min-w-[18px] sm:min-w-[20px] h-5 px-1 rounded bg-[#244C3A] text-white text-[11px] font-semibold flex items-center justify-center">0</span>
+        </button>
+        <a href="financial-services.html" data-path="financial-services" title="Member Co-op Portal" aria-label="Member Co-op Portal" class="hidden sm:flex w-9 h-9 rounded-md border border-[#244C3A]/20 text-[#244C3A] hover:bg-[#244C3A] hover:text-white transition-colors items-center justify-center shrink-0">
+          <span class="material-symbols-outlined text-[19px]">person</span>
+        </a>
+        <button id="kadamba-mobile-search-btn" type="button" aria-label="Toggle search" class="md:hidden w-8 h-8 sm:w-9 sm:h-9 rounded-md bg-[#F7F5ED] border border-[#244C3A]/15 text-[#303B35] flex items-center justify-center shrink-0">
+          <span class="material-symbols-outlined text-[19px]">search</span>
+        </button>
+        <button id="kadamba-mobile-menu-btn" type="button" aria-label="Toggle navigation menu" aria-expanded="false" class="md:hidden w-8 h-8 sm:w-9 sm:h-9 rounded-md bg-[#244C3A] text-white flex items-center justify-center shrink-0">
+          <span class="material-symbols-outlined text-[19px]">menu</span>
+        </button>
+      </div>
+    </div>
+  </div>
+  <div class="hidden md:block bg-[#F7F5ED] border-t border-[#244C3A]/10">
+    <div class="max-w-[1360px] mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop h-11 flex items-center">
+      <nav class="flex items-center gap-1.5 overflow-x-auto no-scrollbar py-1" aria-label="Main navigation">
+        <a class="px-3.5 py-1.5 rounded-md text-[#303B35] hover:bg-[#EAE6D7] hover:text-[#244C3A] font-medium text-label-md shrink-0 flex items-center gap-1.5 transition-colors" data-path="home" href="index.html"><span>Home</span></a><a class="px-3.5 py-1.5 rounded-md text-[#303B35] hover:bg-[#EAE6D7] hover:text-[#244C3A] font-medium text-label-md shrink-0 flex items-center gap-1.5 transition-colors" data-path="supermart" href="supermart.html"><span>Supermart</span><span class="px-1.5 py-0.5 rounded text-[10px] font-semibold leading-none bg-[#EFECE1] text-[#244C3A] border border-[#244C3A]/15">11k+ Items</span></a><a class="px-3.5 py-1.5 rounded-md text-[#303B35] hover:bg-[#EAE6D7] hover:text-[#244C3A] font-medium text-label-md shrink-0 flex items-center gap-1.5 transition-colors" data-path="financial-services" href="financial-services.html"><span>Financial Services</span></a><a class="px-3.5 py-1.5 rounded-md text-[#303B35] hover:bg-[#EAE6D7] hover:text-[#244C3A] font-medium text-label-md shrink-0 flex items-center gap-1.5 transition-colors" data-path="suppliers" href="suppliers.html"><span>Suppliers</span></a><a aria-current="page" class="px-3.5 py-1.5 rounded-md bg-[#244C3A] text-white font-semibold text-label-md shrink-0 flex items-center gap-1.5 transition-colors" data-path="stores" href="stores.html"><span>Stores</span></a><a class="px-3.5 py-1.5 rounded-md text-[#303B35] hover:bg-[#EAE6D7] hover:text-[#244C3A] font-medium text-label-md shrink-0 flex items-center gap-1.5 transition-colors" data-path="about-us" href="about-us.html"><span>About Us</span></a><a class="px-3.5 py-1.5 rounded-md text-[#303B35] hover:bg-[#EAE6D7] hover:text-[#244C3A] font-medium text-label-md shrink-0 flex items-center gap-1.5 transition-colors" data-path="privacy-policy" href="privacy-policy.html"><span>Privacy Policy</span></a>
+      </nav>
+    </div>
+  </div>
+  <div id="kadamba-mobile-search-wrap" class="hidden md:hidden bg-[#EFECE1] px-margin py-2.5 border-t border-[#244C3A]/10">
+    <div class="relative flex items-center">
+      <span class="material-symbols-outlined absolute left-3 text-[#55625B] text-[19px]">search</span>
+      <input data-global-search type="text" placeholder="Search 11,000+ groceries, spices..." class="w-full pl-10 pr-4 py-2 rounded-md bg-white border border-[#244C3A]/20 text-[#303B35] text-[13px] focus:outline-none focus:border-[#244C3A]" />
+    </div>
+  </div>
+  <div id="kadamba-mobile-drawer" class="hidden md:hidden bg-white border-t border-[#244C3A]/15 px-margin py-3 shadow-lg max-h-0 opacity-0 overflow-y-auto transition-all duration-300">
+    <div class="grid grid-cols-1 gap-1"><a href="index.html" data-path="home" class="flex items-center justify-between px-3 py-2.5 rounded-md text-[#303B35] hover:bg-[#F7F5ED] font-medium text-label-md"><span class="flex items-center gap-2"><span class="material-symbols-outlined text-[18px]">home</span><span>Home</span></span></a><a href="supermart.html" data-path="supermart" class="flex items-center justify-between px-3 py-2.5 rounded-md text-[#303B35] hover:bg-[#F7F5ED] font-medium text-label-md"><span class="flex items-center gap-2"><span class="material-symbols-outlined text-[18px]">shopping_cart</span><span>Supermart</span></span><span class="text-[11px] px-2 py-0.5 rounded bg-[#C5A66A]/25 text-current">11k+ Items</span></a><a href="financial-services.html" data-path="financial-services" class="flex items-center justify-between px-3 py-2.5 rounded-md text-[#303B35] hover:bg-[#F7F5ED] font-medium text-label-md"><span class="flex items-center gap-2"><span class="material-symbols-outlined text-[18px]">account_balance</span><span>Financial Services</span></span></a><a href="suppliers.html" data-path="suppliers" class="flex items-center justify-between px-3 py-2.5 rounded-md text-[#303B35] hover:bg-[#F7F5ED] font-medium text-label-md"><span class="flex items-center gap-2"><span class="material-symbols-outlined text-[18px]">local_shipping</span><span>Suppliers</span></span></a><a href="stores.html" data-path="stores" class="flex items-center justify-between px-3 py-2.5 rounded-md bg-[#244C3A] text-white font-semibold text-label-md"><span class="flex items-center gap-2"><span class="material-symbols-outlined text-[18px]">store</span><span>Stores</span></span></a><a href="about-us.html" data-path="about-us" class="flex items-center justify-between px-3 py-2.5 rounded-md text-[#303B35] hover:bg-[#F7F5ED] font-medium text-label-md"><span class="flex items-center gap-2"><span class="material-symbols-outlined text-[18px]">groups</span><span>About Us</span></span></a><a href="privacy-policy.html" data-path="privacy-policy" class="flex items-center justify-between px-3 py-2.5 rounded-md text-[#303B35] hover:bg-[#F7F5ED] font-medium text-label-md"><span class="flex items-center gap-2"><span class="material-symbols-outlined text-[18px]">verified_user</span><span>Privacy Policy</span></span></a></div>
+    <div class="mt-3 pt-3 border-t border-[#244C3A]/10 flex items-center justify-between gap-2">
+      <a href="https://wa.me/918384222333" target="_blank" rel="noopener" class="flex-1 py-2 px-3 rounded-md bg-[#244C3A] text-white text-[12px] font-semibold flex items-center justify-center gap-1.5">
+        <span class="material-symbols-outlined text-[16px] text-[#C5A66A]">chat</span>
+        <span>Santhe Quick Order</span>
+      </a>
+      <a href="stores.html" data-path="stores" class="py-2 px-3 rounded-md bg-[#F7F5ED] border border-[#244C3A]/20 text-[#244C3A] text-[12px] font-semibold flex items-center gap-1">
+        <span class="material-symbols-outlined text-[16px]">store</span>
+        <span>Stores</span>
+      </a>
+    </div>
+  </div>
+</header><main class="w-full kadamba-main bg-surface"><div class="max-w-[1360px] mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop py-space-xl"><div class="str-page-root flex flex-col w-full gap-10 lg:gap-12">
+<!-- SECTION 1: STORE LOCATOR HERO -->
+<section id="stores-hero" class="relative w-full rounded-lg overflow-hidden bg-[#193C30] border border-[#204C3B]/20 border-t-[3px] border-t-[#B89A5E] shadow-md">
+  <div class="grid grid-cols-1 lg:grid-cols-12 min-h-[420px]">
+    <!-- Editorial Copy & Find a Store CTA -->
+    <div class="lg:col-span-7 p-6 sm:p-8 lg:p-12 flex flex-col justify-between gap-6 bg-[#193C30] text-[#F7F5ED] relative z-10">
+      <div class="flex flex-col gap-4">
+        <div class="flex flex-wrap items-center gap-2.5">
+          <span class="px-3 py-1 rounded bg-[#204C3B] border border-[#B89A5E]/60 text-[#E3CFA1] text-[11px] font-semibold uppercase tracking-[0.08em] inline-flex items-center gap-1.5">
+            <span class="material-symbols-outlined text-[15px]">storefront</span> 4 Locations Across Sirsi
           </span>
-<span class="px-space-sm py-1 rounded-full bg-primary-container text-on-primary font-label-sm text-label-sm uppercase tracking-wider">
+          <span class="px-3 py-1 rounded bg-white/10 border border-white/20 text-[#F7F5ED] text-[11px] font-medium tracking-wide">
             Malnad Cooperative Network
           </span>
-</div>
-<h1 class="font-display-lg text-display-lg text-inverse-on-surface max-w-3xl leading-tight">
+        </div>
+
+        <h1 class="str-serif text-[28px] sm:text-[36px] lg:text-[42px] font-semibold text-white leading-[1.18] tracking-tight">
           Visit Our Neighborhood Stores Across Malenadu
         </h1>
-<p class="font-body-lg text-body-lg text-surface-container-high max-w-2xl mt-space-xs">
+
+        <p class="text-[16px] leading-[1.65] text-[#DCE4DF] max-w-2xl">
           Experience fresh farm produce, spacious air-conditioned aisles, dedicated spice counters, and warm local hospitality rooted in Sirsi.
         </p>
-</div>
-</div>
+
+        <div class="flex flex-wrap items-center gap-3 pt-1">
+          <a href="#store-locator" class="px-5 py-2.5 rounded-md bg-[#B89A5E] hover:bg-[#CAAE74] text-[#193C30] text-[13px] font-semibold transition-colors inline-flex items-center gap-2 shadow-sm">
+            <span class="material-symbols-outlined text-[18px]">location_searching</span>
+            <span>Find a Store</span>
+          </a>
+          <a href="#flagship" class="px-5 py-2.5 rounded-md bg-[#204C3B] hover:bg-[#2A624C] text-white border border-white/20 text-[13px] font-semibold transition-colors inline-flex items-center gap-1.5">
+            <span>Sirsi Flagship Hub</span>
+            <span class="material-symbols-outlined text-[16px]">arrow_downward</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Status Bar -->
+      <div class="pt-4 border-t border-white/15 flex flex-wrap items-center justify-between gap-3 text-[13px]">
+        <div class="flex items-center gap-2">
+          <span class="w-2.5 h-2.5 rounded-full bg-[#B89A5E] shrink-0"></span>
+          <span class="font-semibold text-white">All 4 Uttara Kannada Depots Open Today</span>
+        </div>
+        <span class="text-[#DCE4DF] text-[12px]">College Road closing at 9:30 PM • Morning Santhes active</span>
+      </div>
+    </div>
+
+    <!-- Realistic Retail Supermarket Photography -->
+    <div class="lg:col-span-5 relative min-h-[260px] lg:min-h-full bg-[#204C3B] border-t lg:border-t-0 lg:border-l border-[#B89A5E]/30">
+      <img class="w-full h-full object-cover object-center" src="https://images.unsplash.com/photo-1604719312566-8912e9227c6a?auto=format&fit=crop&w=1400&q=85" alt="Kadamba Group neighborhood retail store aisles and stocked grocery shelves in Sirsi"/>
+      <div class="absolute inset-0 bg-gradient-to-t from-[#193C30]/80 via-[#193C30]/15 to-transparent"></div>
+      <div class="absolute bottom-5 left-5 right-5 p-3.5 rounded-md bg-white/95 backdrop-blur-sm border border-[#B89A5E]/60 shadow-md flex items-center justify-between gap-3 text-[#303D35]">
+        <div>
+          <span class="text-[10px] font-semibold uppercase tracking-wider text-[#204C3B] block">Retail Network</span>
+          <span class="text-[14px] font-bold text-[#193C30]">College Rd • Bus Stand • APMC • Yellapur Rd</span>
+        </div>
+        <a href="#delivery-zone" class="px-3 py-1.5 rounded bg-[#193C30] text-[#E3CFA1] text-[11px] font-semibold whitespace-nowrap">90-Min Drop</a>
+      </div>
+    </div>
+  </div>
 </section>
-<!-- Live Status & Quick Selector Bar -->
-<section class="w-full -mt-6 z-10 px-4 lg:px-8">
-<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-md flex flex-wrap items-center justify-between gap-space-md">
-<div class="flex items-center gap-space-md">
-<div class="w-3 h-3 rounded-full bg-secondary animate-pulse"></div>
-<div>
-<span class="font-label-lg text-label-lg text-on-surface block">All 4 Uttara Kannada Depots Open Today</span>
-<span class="font-body-sm text-body-sm text-on-surface-variant">Flagship College Road closing at 9:30 PM • Rural Santhes operating fresh morning inventory</span>
-</div>
-</div>
-<div class="flex items-center gap-space-sm">
-<a class="px-space-md py-2 rounded-full bg-surface-container-high hover:bg-surface-container-highest text-on-surface font-label-md text-label-md transition-colors flex items-center gap-1" href="#flagship">
-<span class="material-symbols-outlined text-[16px] text-primary">stars</span> Flagship
-        </a>
-<a class="px-space-md py-2 rounded-full bg-surface-container-high hover:bg-surface-container-highest text-on-surface font-label-md text-label-md transition-colors flex items-center gap-1" href="#regional-depots">
-<span class="material-symbols-outlined text-[16px] text-primary">store</span> Express Depots
-        </a>
-<a class="px-space-md py-2 rounded-full bg-primary text-on-primary hover:bg-on-primary-container font-label-md text-label-md transition-colors flex items-center gap-1 shadow-sm" href="#delivery-zone">
-<span class="material-symbols-outlined text-[16px]">electric_moped</span> 90-Min Delivery
-        </a>
-</div>
-</div>
-</section>
-<!-- Section 2: Flagship Supermarket Highlight -->
-<section class="w-full mt-space-xl" id="flagship">
-<div class="flex flex-col gap-space-xs mb-space-lg">
-<div class="flex items-center gap-space-xs font-label-sm text-label-sm uppercase tracking-widest text-primary">
-<span class="material-symbols-outlined text-[16px]">location_on</span>
-<span>Town Center Flagship</span>
-</div>
-<div class="flex flex-wrap items-baseline justify-between gap-space-sm">
-<h2 class="font-display-md text-display-md text-on-surface">Sirsi Central Supermarket &amp; Co-op Complex</h2>
-<span class="px-space-md py-1 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm font-bold flex items-center gap-1">
-<span class="material-symbols-outlined text-[16px]">verified</span> ISO 9001:2015 Malenadu Hub
-        </span>
-</div>
-</div>
-<!-- Flagship Bento Showcase -->
-<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg">
-<!-- Visual Column & Store Image -->
-<div class="lg:col-span-7 flex flex-col gap-space-md">
-<div class="relative rounded-2xl overflow-hidden shadow-sm bg-surface-container h-[360px] lg:h-[420px]">
-<div class="w-full h-full bg-cover bg-center" data-alt="Wide angle architectural view of Kadamba Supermarket on College Road in Sirsi Karnataka. Modern cooperative glass front facade with traditional Western Ghats carved wooden eaves, organized clean grocery display racks inside with bright warm LED lights, shoppers walking through wide clean tiled aisles with metal trollies, fresh vegetable baskets, and welcoming signboard." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDkw5YMPeeGL5scjBwrSbyOZYUcc1Qy53Zk8KpnUktb0rYBuU4TTMytHunbb4L0RThgbS8bKfIjMX4vzZT_mF-cQ2iYzrazDMiwuP_M5HlGvqENAKYNi7e3WwRWZ5Lb-QXAsC1z4xncsfNrZUenzQ22rg0LytuyqBtiYSFqA9oHcppSaWmnhlMDJU-yjvSo9LSUGLP1W9rLspRsdRlvCXVF-9olpVy8vZaOCGWtaOCW')">
-</div>
-<div class="absolute top-4 left-4 flex gap-2">
-<span class="px-3 py-1 rounded-full bg-surface-container-lowest/90 backdrop-blur-md text-on-surface font-label-sm text-label-sm shadow-sm flex items-center gap-1">
-<span class="material-symbols-outlined text-secondary text-[16px]">ac_unit</span> 8,000 Sq.Ft Central A/C
-            </span>
-<span class="px-3 py-1 rounded-full bg-surface-container-lowest/90 backdrop-blur-md text-on-surface font-label-sm text-label-sm shadow-sm flex items-center gap-1">
-<span class="material-symbols-outlined text-primary text-[16px]">local_parking</span> 40+ Vehicles
-            </span>
-</div>
-<div class="absolute bottom-4 right-4 bg-inverse-surface/90 backdrop-blur-md text-surface px-4 py-2 rounded-xl text-right">
-<span class="font-label-sm text-label-sm block opacity-75">Customer Footfall</span>
-<span class="font-headline-sm text-headline-sm font-bold text-tertiary-fixed">2,400+ Daily Visitors</span>
-</div>
-</div>
-<!-- Amenities Grid -->
-<div class="grid grid-cols-2 sm:grid-cols-3 gap-space-sm">
-<div class="p-space-md rounded-xl bg-surface-container-low flex flex-col gap-1 shadow-sm">
-<div class="w-8 h-8 rounded-lg bg-surface-container-highest flex items-center justify-center text-primary">
-<span class="material-symbols-outlined text-[20px]">accessible</span>
-</div>
-<span class="font-label-lg text-label-lg text-on-surface mt-1">Barrier-Free</span>
-<span class="font-body-sm text-body-sm text-on-surface-variant">Step-free ramp entry and wide elevator aisles</span>
-</div>
-<div class="p-space-md rounded-xl bg-surface-container-low flex flex-col gap-1 shadow-sm">
-<div class="w-8 h-8 rounded-lg bg-secondary-container flex items-center justify-center text-secondary">
-<span class="material-symbols-outlined text-[20px]">nutrition</span>
-</div>
-<span class="font-label-lg text-label-lg text-on-surface mt-1">Live Santhe Stalls</span>
-<span class="font-body-sm text-body-sm text-on-surface-variant">Direct grower farm arrivals unpacked by 8:30 AM</span>
-</div>
-<div class="p-space-md rounded-xl bg-surface-container-low flex flex-col gap-1 shadow-sm">
-<div class="w-8 h-8 rounded-lg bg-primary-fixed flex items-center justify-center text-on-primary-fixed-variant">
-<span class="material-symbols-outlined text-[20px]">account_balance</span>
-</div>
-<span class="font-label-lg text-label-lg text-on-surface mt-1">Co-op Desk</span>
-<span class="font-body-sm text-body-sm text-on-surface-variant">Member dividend ledger and spot passbook updates</span>
-</div>
-</div>
-</div>
-<!-- Detail & Location Interactive Column -->
-<div class="lg:col-span-5 flex flex-col justify-between gap-space-md bg-surface-container-lowest p-space-lg rounded-2xl shadow-sm">
-<!-- Address & Operating Timings -->
-<div class="flex flex-col gap-space-md">
-<div class="flex items-start justify-between pb-space-sm border-b-0">
-<div>
-<span class="font-label-sm text-label-sm text-primary uppercase font-extrabold tracking-wider">Flagship Address</span>
-<h3 class="font-headline-md text-headline-md text-on-surface mt-0.5">College Road Hub</h3>
-<p class="font-body-md text-body-md text-on-surface-variant mt-1">
-                College Road, Kasturba Nagar, Sirsi, Karnataka 581401
-              </p>
-<span class="font-body-sm text-body-sm text-outline mt-0.5 block">Landmark: Opposite Government Arts &amp; Science College</span>
-</div>
-<div class="w-12 h-12 rounded-xl bg-surface-container-high flex items-center justify-center text-primary shrink-0">
-<span class="material-symbols-outlined text-[28px]">directions_walk</span>
-</div>
-</div>
-<!-- Operating Hours & Status -->
-<div class="p-space-md rounded-xl bg-surface-container-low flex items-center justify-between">
-<div class="flex items-center gap-space-sm">
-<span class="material-symbols-outlined text-secondary text-[24px]">schedule</span>
-<div>
-<span class="font-label-md text-label-md text-on-surface block">Monday – Sunday (All 7 Days)</span>
-<span class="font-headline-sm text-headline-sm text-secondary font-bold">8:00 AM – 9:30 PM</span>
-</div>
-</div>
-<span class="px-2.5 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm font-extrabold">
-              Open Now
-            </span>
-</div>
-<!-- Map View Hook -->
-<div class="relative rounded-xl overflow-hidden h-44 shadow-inner">
-<div class="w-full h-full bg-cover bg-center" data-location="Kadamba Supermarket College Road Sirsi Karnataka" style=""></div>
-<div class="absolute bottom-2 left-2 bg-surface-container-lowest/95 backdrop-blur px-3 py-1 rounded-lg text-on-surface font-label-sm text-label-sm flex items-center gap-1 shadow-sm">
-<span class="material-symbols-outlined text-[16px] text-primary">pin_drop</span> GPS: 14.6195° N, 74.8354° E
-            </div>
-</div>
-<!-- Store Manager Profile -->
-<div class="p-space-md rounded-xl bg-surface-container flex items-center justify-between">
-<div class="flex items-center gap-space-sm">
-<div class="w-10 h-10 rounded-full bg-surface-container-highest text-primary flex items-center justify-center font-bold font-headline-sm">
-                RB
-              </div>
-<div>
-<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider block">Store Superintendent</span>
-<span class="font-label-lg text-label-lg text-on-surface font-bold">Sri R. G. Bhat</span>
-</div>
-</div>
-<div class="text-right">
-<span class="font-label-sm text-label-sm text-on-surface-variant block">Direct Assistance</span>
-<a class="font-label-md text-label-md text-primary font-bold hover:underline" href="tel:+919481234567">+91 94812 34567</a>
-</div>
-</div>
-</div>
-<!-- Action Buttons -->
-<div class="grid grid-cols-2 gap-space-sm pt-space-sm">
-<a class="py-3 px-space-md rounded-xl bg-primary text-on-primary hover:bg-on-primary-container font-label-md text-label-md font-bold transition-all text-center flex items-center justify-center gap-space-xs shadow-sm" href="https://maps.google.com/?q=College+Road+Kasturba+Nagar+Sirsi+Karnataka+581401" target="_blank">
-<span class="material-symbols-outlined text-[18px]">turn_right</span>
-<span>Get Directions</span>
-</a>
-<a class="py-3 px-space-md rounded-xl bg-surface-container-high hover:bg-surface-container-highest text-on-surface font-label-md text-label-md font-bold transition-all text-center flex items-center justify-center gap-space-xs" href="tel:08384222333">
-<span class="material-symbols-outlined text-[18px] text-primary">call</span>
-<span>Call Store Desk</span>
-</a>
-</div>
-</div>
-</div>
-</section>
-<!-- Section 3: Regional Outlets & Rural Santhe Depots -->
-<section class="w-full mt-space-xl" id="regional-depots">
-<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-sm mb-space-lg">
-<div>
-<div class="flex items-center gap-space-xs font-label-sm text-label-sm uppercase tracking-widest text-primary mb-1">
-<span class="material-symbols-outlined text-[16px]">hub</span>
-<span>Decentralized Network</span>
-</div>
-<h2 class="font-display-md text-display-md text-on-surface">Regional Outlets &amp; Rural Santhe Depots</h2>
-</div>
-<p class="font-body-sm text-body-sm text-on-surface-variant max-w-md">
-        Beyond our main complex, discover specialized counters catering to quick daily top-ups, farm fertilizer inputs, and dawn produce collection.
+
+<!-- SECTION 2: INTERACTIVE STORE LOCATOR & ALL 4 STORE LOCATION CARDS -->
+<section id="store-locator" class="w-full flex flex-col gap-6 scroll-mt-36">
+  <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-4">
+    <div class="flex flex-col gap-1.5">
+      <div class="flex items-center gap-2 text-[#204C3B] text-[11px] font-semibold uppercase tracking-[0.14em]">
+        <span class="w-5 h-[2px] bg-[#B89A5E]"></span>
+        <span>Official Store Locator</span>
+      </div>
+      <h2 class="str-serif text-[26px] sm:text-[32px] font-semibold text-[#193C30] tracking-tight">
+        Our 4 Sirsi Stores &amp; Co-op Depots
+      </h2>
+      <p class="text-[14px] text-[#45524A]">
+        Search by street, landmark, store facility, or browse by retail vs. agricultural wholesale format.
       </p>
-</div>
-<!-- 3 Location Cards Grid -->
-<div class="grid grid-cols-1 md:grid-cols-3 gap-space-lg">
-<!-- Outlet 1: Kasturba Nagar Express -->
-<div class="bg-surface-container-lowest rounded-2xl overflow-hidden shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow">
-<div>
-<div class="relative h-48 w-full bg-surface-container">
-<div class="w-full h-full bg-cover bg-center" data-alt="Compact neighborhood express grocery store in Sirsi town center Karnataka with brightly lit organized dairy racks, fresh milk crates, local bakery items, and people shopping in friendly community setting." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuC713q34uKZB_D4AudPVkqSnZ3vQwDN78aOMLf8UA1puWbyarx923dRr6TUTpo7zqaphtiplvaY-r1tZS1S0VfRnW-0QerZaE6gnhvH_63btZTE2ddC5WBoYAWoh1RzIeVaK9GkE2KWItTQfu0kF8slyV_rK1IDMuff3aLKqqInXfGxi0HhsbZHHRdoyxG0g2DNfZvkoNWRi5dj_4sMOeRCkqxYYICzaiQtv-QAFJhf')">
-</div>
-<div class="absolute top-3 left-3">
-<span class="px-2.5 py-1 rounded-full bg-surface-container-lowest/90 backdrop-blur-sm text-on-surface font-label-sm text-label-sm font-bold shadow-sm">
-                Quick Run • Express
-              </span>
-</div>
-<div class="absolute bottom-3 right-3">
-<span class="px-2 py-0.5 rounded bg-primary text-on-primary font-label-sm text-label-sm">
-                Open till 10 PM
-              </span>
-</div>
-</div>
-<div class="p-space-lg flex flex-col gap-space-sm">
-<div>
-<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Sirsi Town Core</span>
-<h3 class="font-headline-md text-headline-md text-on-surface">Kasturba Nagar Express Mart</h3>
-</div>
-<p class="font-body-sm text-body-sm text-on-surface-variant">
-              Tailored for express purchases: fresh A2 pouch milk, artisanal bakery snacks, instant spice packs, and evening santhe greens.
-            </p>
-<div class="pt-space-xs flex flex-col gap-2 font-body-sm text-body-sm text-on-surface">
-<div class="flex items-center gap-2">
-<span class="material-symbols-outlined text-primary text-[18px]">pin_drop</span>
-<span>Near City Bus Stand, Kasturba Road</span>
-</div>
-<div class="flex items-center gap-2">
-<span class="material-symbols-outlined text-secondary text-[18px]">alarm</span>
-<span class="font-bold">7:30 AM – 10:00 PM (Daily)</span>
-</div>
-<div class="flex items-center gap-2">
-<span class="material-symbols-outlined text-outline text-[18px]">support_agent</span>
-<span>In-charge: Smt. Pushpa Hegde • Ext. 201</span>
-</div>
-</div>
-</div>
-</div>
-<div class="p-space-lg pt-0">
-<div class="p-space-sm rounded-xl bg-surface-container-low flex items-center justify-between">
-<span class="font-label-sm text-label-sm text-on-surface-variant font-bold">Two-Wheeler Drop Bay</span>
-<a class="font-label-sm text-label-sm text-primary hover:underline font-bold flex items-center gap-1" href="https://maps.google.com/?q=City+Bus+Stand+Sirsi+Karnataka" target="_blank">
-              Route Map <span class="material-symbols-outlined text-[14px]">chevron_right</span>
-</a>
-</div>
-</div>
-</div>
-<!-- Outlet 2: Hubballi Road Bypass Hub -->
-<div class="bg-surface-container-lowest rounded-2xl overflow-hidden shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow">
-<div>
-<div class="relative h-48 w-full bg-surface-container">
-<div class="w-full h-full bg-cover bg-center" data-alt="Spacious agricultural co-operative warehouse counter on Sirsi Hubli bypass road with neatly stacked organic arecanut fertilizer bags, bio pesticides, bulk grain sacks, and pickup trucks parked outside." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCcbVKTq8wvXoUC1ywxV4OUZ09yChQcEOboB38eKDHgB5t5MMtjvy-dI0bg28R4584Fh7sq6WYYA0rCUPzjUu-VI-kVt8IshQc0SrFmCh1k1lwtR6uo7z718M_KLCP-14AjBWjoUvYeXHkOVKLwbyW903Q_aOhjifefcnpUC98kfr6c4kc0wyxvHNQ52UHS_Fku1SvdR-iajoQ9CbisPnBmLi2I4rbFYWucqKAhfndH')">
-</div>
-<div class="absolute top-3 left-3">
-<span class="px-2.5 py-1 rounded-full bg-surface-container-lowest/90 backdrop-blur-sm text-on-surface font-label-sm text-label-sm font-bold shadow-sm">
-                Wholesale &amp; Agro-Inputs
-              </span>
-</div>
-<div class="absolute bottom-3 right-3">
-<span class="px-2 py-0.5 rounded bg-secondary text-on-secondary font-label-sm text-label-sm">
-                Bulk Yard
-              </span>
-</div>
-</div>
-<div class="p-space-lg flex flex-col gap-space-sm">
-<div>
-<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Sirsi Bypass Node</span>
-<h3 class="font-headline-md text-headline-md text-on-surface">Hubballi Road Co-op Hub</h3>
-</div>
-<p class="font-body-sm text-body-sm text-on-surface-variant">
-              Large-bag provision distribution, farmer bio-fertilizers, arecanut harvesting supplies, and bulk wedding grocery bookings.
-            </p>
-<div class="pt-space-xs flex flex-col gap-2 font-body-sm text-body-sm text-on-surface">
-<div class="flex items-center gap-2">
-<span class="material-symbols-outlined text-primary text-[18px]">pin_drop</span>
-<span>APMC Market Gate 3, NH-52 Bypass, Sirsi</span>
-</div>
-<div class="flex items-center gap-2">
-<span class="material-symbols-outlined text-secondary text-[18px]">alarm</span>
-<span class="font-bold">8:30 AM – 7:30 PM (Sun Half-Day)</span>
-</div>
-<div class="flex items-center gap-2">
-<span class="material-symbols-outlined text-outline text-[18px]">support_agent</span>
-<span>Agro Officer: Sri M. N. Shastri • Ext. 304</span>
-</div>
-</div>
-</div>
-</div>
-<div class="p-space-lg pt-0">
-<div class="p-space-sm rounded-xl bg-surface-container-low flex items-center justify-between">
-<span class="font-label-sm text-label-sm text-on-surface-variant font-bold">Truck Loading Bay</span>
-<a class="font-label-sm text-label-sm text-primary hover:underline font-bold flex items-center gap-1" href="https://maps.google.com/?q=APMC+Market+Sirsi+Karnataka" target="_blank">
-              Route Map <span class="material-symbols-outlined text-[14px]">chevron_right</span>
-</a>
-</div>
-</div>
-</div>
-<!-- Outlet 3: Yellapur Road Farmer Point -->
-<div class="bg-surface-container-lowest rounded-2xl overflow-hidden shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow">
-<div>
-<div class="relative h-48 w-full bg-surface-container">
-<div class="w-full h-full bg-cover bg-center" data-alt="Rustic modern farmer intake and fresh morning santhe depot in Yellapur road Sirsi with village farmers unloading fresh raw turmeric, wild honey containers, pepper vines, and mountain cardamom into wooden crates under a timber roof pavilion." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCp9ZJrD9WiNrPWMKrxL7d0Uy81S81CR4Kgwzlx8meRiivMeAV1fy93qcaQenTvUOw_2XUZxEF5rTS1Sb7-rKugbwc_NS9bKFdaulP3v-W0mOseqpb-CM1LIMNZlgPogeKJ-VsHT0zo42B9-nCjpzviAiNFMLoyxiG6pXBj8oovcqEHce5Hk8m-1EDgm0Q-xkdPGA4-K-3nGth4D6sl-npGNbMuIPI4QM1eBKmUYP2t')">
-</div>
-<div class="absolute top-3 left-3">
-<span class="px-2.5 py-1 rounded-full bg-surface-container-lowest/90 backdrop-blur-sm text-on-surface font-label-sm text-label-sm font-bold shadow-sm">
-                Farmer Intake &amp; Fresh Depot
-              </span>
-</div>
-<div class="absolute bottom-3 right-3">
-<span class="px-2 py-0.5 rounded bg-tertiary-container text-on-tertiary-container font-label-sm text-label-sm">
-                Early 7:00 AM Open
-              </span>
-</div>
-</div>
-<div class="p-space-lg flex flex-col gap-space-sm">
-<div>
-<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">North Valley Corridor</span>
-<h3 class="font-headline-md text-headline-md text-on-surface">Yellapur Road Farmer Santhe Point</h3>
-</div>
-<p class="font-body-sm text-body-sm text-on-surface-variant">
-              The heartbeat of our supply chain. Local growers deliver fresh daily harvests, wild forest honey, raw turmeric, and fresh ginger directly.
-            </p>
-<div class="pt-space-xs flex flex-col gap-2 font-body-sm text-body-sm text-on-surface">
-<div class="flex items-center gap-2">
-<span class="material-symbols-outlined text-primary text-[18px]">pin_drop</span>
-<span>Kalkunji Cross, Yellapur Highway, Sirsi</span>
-</div>
-<div class="flex items-center gap-2">
-<span class="material-symbols-outlined text-secondary text-[18px]">alarm</span>
-<span class="font-bold">7:00 AM – 6:30 PM (Daily)</span>
-</div>
-<div class="flex items-center gap-2">
-<span class="material-symbols-outlined text-outline text-[18px]">support_agent</span>
-<span>Harvest Desk: Sri K. V. Joshi • Ext. 402</span>
-</div>
-</div>
-</div>
-</div>
-<div class="p-space-lg pt-0">
-<div class="p-space-sm rounded-xl bg-surface-container-low flex items-center justify-between">
-<span class="font-label-sm text-label-sm text-on-surface-variant font-bold">Direct Weighbridge On-site</span>
-<a class="font-label-sm text-label-sm text-primary hover:underline font-bold flex items-center gap-1" href="https://maps.google.com/?q=Kalkunji+Sirsi+Karnataka" target="_blank">
-              Route Map <span class="material-symbols-outlined text-[14px]">chevron_right</span>
-</a>
-</div>
-</div>
-</div>
-</div>
+    </div>
+    <span id="store-count-label" class="text-[13px] font-semibold text-[#204C3B]">Showing 4 of 4 locations</span>
+  </div>
+
+  <!-- Search & Quick Filter Bar -->
+  <div class="bg-white border border-[#204C3B]/15 rounded-lg p-3.5 sm:p-4 shadow-sm flex flex-col lg:flex-row lg:items-center justify-between gap-3.5">
+    <div class="flex-1 flex items-center bg-[#F7F5ED] border border-[#204C3B]/15 rounded-md px-3 focus-within:border-[#193C30] transition-colors">
+      <span class="material-symbols-outlined text-[#204C3B] text-[20px] mr-2 shrink-0">search</span>
+      <input id="store-search-input" type="text" autocomplete="off" aria-label="Search store locations by street, area, or facility" placeholder="Search by area, road, landmark, or facility (e.g. College Road, APMC, parking, weighbridge)..." class="w-full py-2 bg-transparent text-[13px] text-[#303D35] focus:outline-none placeholder:text-[#55625B]/75"/>
+      <button id="store-search-clear" type="button" aria-label="Clear location search" class="hidden w-7 h-7 rounded text-[#55625B] hover:text-[#193C30] flex items-center justify-center shrink-0">
+        <span class="material-symbols-outlined text-[17px]">close</span>
+      </button>
+    </div>
+    <div class="flex flex-wrap items-center gap-2 shrink-0" role="tablist" aria-label="Store Type Filter">
+      <button type="button" class="store-filter-btn active px-3.5 py-2 rounded-md border text-[12px] font-semibold transition-all" data-store-filter="all">
+        All Locations (4)
+      </button>
+      <button type="button" class="store-filter-btn px-3.5 py-2 rounded-md border text-[12px] font-semibold transition-all" data-store-filter="retail">
+        Retail &amp; Express (2)
+      </button>
+      <button type="button" class="store-filter-btn px-3.5 py-2 rounded-md border text-[12px] font-semibold transition-all" data-store-filter="wholesale">
+        Wholesale &amp; Agro Depots (2)
+      </button>
+    </div>
+  </div>
+
+  <!-- Uniform 2x2 Store Location Cards Grid -->
+  <div id="stores-locator-grid" class="grid grid-cols-1 md:grid-cols-2 gap-6 items-stretch">
+    
+    <article class="store-loc-card str-card-hover h-full rounded-lg bg-white border border-[#204C3B]/15 shadow-sm overflow-hidden flex flex-col justify-between" data-store-types="flagship retail">
+      <div>
+        <div class="relative w-full aspect-[4/3] bg-[#F7F5ED] overflow-hidden border-b border-[#204C3B]/10">
+          <img class="w-full h-full object-cover object-center" src="https://images.unsplash.com/photo-1578916171728-46686eac8d58?auto=format&fit=crop&w=1400&q=85" alt="Sirsi Central Supermarket College Road flagship store interior aisles"/>
+          <span class="absolute top-3 left-3 px-2.5 py-0.5 rounded bg-[#F7F5ED]/95 text-[#193C30] border border-[#B89A5E]/60 text-[11px] font-semibold shadow-sm">Town Center Flagship</span>
+          <span class="absolute bottom-3 right-3 px-2.5 py-0.5 rounded bg-[#193C30] text-[#E3CFA1] border border-[#B89A5E]/50 text-[11px] font-semibold shadow-sm">Open Now</span>
+        </div>
+        <div class="p-5 flex flex-col gap-3">
+          <div>
+            <span class="text-[11px] font-semibold uppercase tracking-[0.1em] text-[#204C3B]">College Road • Flagship Complex</span>
+            <h3 class="str-serif text-[20px] font-semibold text-[#193C30] leading-snug mt-0.5">Sirsi Central Supermarket & Co-op Complex</h3>
+            <p class="text-[13px] text-[#45524A] leading-relaxed mt-1.5 min-h-[2.45rem]">ISO 9001:2015 Malenadu Hub housing 11,000+ groceries across an 8,000 sq.ft central air-conditioned complex.</p>
+          </div>
+          <div class="p-3.5 rounded-md bg-[#F7F5ED] border border-[#204C3B]/10 flex flex-col gap-2 text-[13px]">
+            <div class="flex items-start gap-2">
+              <span class="material-symbols-outlined text-[#B89A5E] text-[18px] mt-0.5 shrink-0">location_on</span>
+              <span class="text-[#303D35] leading-snug">College Road, Kasturba Nagar, Sirsi, Karnataka 581401 (Opposite Govt. Arts & Science College)</span>
+            </div>
+            <div class="flex items-center gap-2 pt-1.5 border-t border-[#EEEBDD]">
+              <span class="material-symbols-outlined text-[#204C3B] text-[18px] shrink-0">schedule</span>
+              <span class="font-semibold text-[#193C30]">8:00 AM – 9:30 PM (Monday – Sunday)</span>
+            </div>
+            <div class="flex items-start gap-2 pt-1.5 border-t border-[#EEEBDD]">
+              <span class="material-symbols-outlined text-[#B89A5E] text-[18px] mt-0.5 shrink-0">call</span>
+              <a href="tel:+919481234567" class="font-medium text-[#193C30] hover:underline leading-snug">08384 - 222333 / +91 94812 34567 (Sri R. G. Bhat)</a>
+            </div>
+          </div>
+          <div class="flex flex-wrap gap-1.5 pt-0.5">
+            <span class="px-2 py-0.5 rounded bg-white border border-[#204C3B]/15 text-[#204C3B] text-[11px] font-medium">8,000 Sq.Ft Central A/C</span><span class="px-2 py-0.5 rounded bg-white border border-[#204C3B]/15 text-[#204C3B] text-[11px] font-medium">40+ Vehicles Parking</span><span class="px-2 py-0.5 rounded bg-white border border-[#204C3B]/15 text-[#204C3B] text-[11px] font-medium">Barrier-Free Access</span><span class="px-2 py-0.5 rounded bg-white border border-[#204C3B]/15 text-[#204C3B] text-[11px] font-medium">Live Santhe & Co-op Desk</span>
+          </div>
+        </div>
+      </div>
+      <div class="px-5 pb-5 pt-1 grid grid-cols-2 gap-2.5">
+        <a href="https://maps.google.com/?q=College+Road+Kasturba+Nagar+Sirsi+Karnataka+581401" target="_blank" rel="noopener noreferrer" class="py-2.5 px-3 rounded-md bg-[#193C30] hover:bg-[#204C3B] text-white text-[12px] font-semibold transition-colors flex items-center justify-center gap-1.5 shadow-sm">
+          <span class="material-symbols-outlined text-[16px] text-[#B89A5E]">turn_right</span>
+          <span>Get Directions</span>
+        </a>
+        <a href="tel:+919481234567" class="py-2.5 px-3 rounded-md bg-[#EEEBDD] hover:bg-[#E2DEC9] text-[#193C30] border border-[#204C3B]/15 text-[12px] font-semibold transition-colors flex items-center justify-center gap-1.5">
+          <span class="material-symbols-outlined text-[16px] text-[#204C3B]">call</span>
+          <span>Call Store</span>
+        </a>
+      </div>
+    </article>
+    <article class="store-loc-card str-card-hover h-full rounded-lg bg-white border border-[#204C3B]/15 shadow-sm overflow-hidden flex flex-col justify-between" data-store-types="retail">
+      <div>
+        <div class="relative w-full aspect-[4/3] bg-[#F7F5ED] overflow-hidden border-b border-[#204C3B]/10">
+          <img class="w-full h-full object-cover object-center" src="https://images.unsplash.com/photo-1550583724-b2692b85b150?auto=format&fit=crop&w=1000&q=85" alt="Kasturba Nagar Express Mart dairy and quick essentials counter in Sirsi"/>
+          <span class="absolute top-3 left-3 px-2.5 py-0.5 rounded bg-[#F7F5ED]/95 text-[#193C30] border border-[#B89A5E]/60 text-[11px] font-semibold shadow-sm">Quick Run • Express</span>
+          <span class="absolute bottom-3 right-3 px-2.5 py-0.5 rounded bg-[#193C30] text-[#E3CFA1] border border-[#B89A5E]/50 text-[11px] font-semibold shadow-sm">Open till 10 PM</span>
+        </div>
+        <div class="p-5 flex flex-col gap-3">
+          <div>
+            <span class="text-[11px] font-semibold uppercase tracking-[0.1em] text-[#204C3B]">Sirsi Town Core</span>
+            <h3 class="str-serif text-[20px] font-semibold text-[#193C30] leading-snug mt-0.5">Kasturba Nagar Express Mart</h3>
+            <p class="text-[13px] text-[#45524A] leading-relaxed mt-1.5 min-h-[2.45rem]">Tailored for express purchases: fresh A2 pouch milk, artisanal bakery snacks, instant spice packs, and evening santhe greens.</p>
+          </div>
+          <div class="p-3.5 rounded-md bg-[#F7F5ED] border border-[#204C3B]/10 flex flex-col gap-2 text-[13px]">
+            <div class="flex items-start gap-2">
+              <span class="material-symbols-outlined text-[#B89A5E] text-[18px] mt-0.5 shrink-0">location_on</span>
+              <span class="text-[#303D35] leading-snug">Near City Bus Stand, Kasturba Road, Sirsi, Karnataka</span>
+            </div>
+            <div class="flex items-center gap-2 pt-1.5 border-t border-[#EEEBDD]">
+              <span class="material-symbols-outlined text-[#204C3B] text-[18px] shrink-0">schedule</span>
+              <span class="font-semibold text-[#193C30]">7:30 AM – 10:00 PM (Daily)</span>
+            </div>
+            <div class="flex items-start gap-2 pt-1.5 border-t border-[#EEEBDD]">
+              <span class="material-symbols-outlined text-[#B89A5E] text-[18px] mt-0.5 shrink-0">call</span>
+              <a href="tel:08384222333" class="font-medium text-[#193C30] hover:underline leading-snug">08384 - 222333 • Ext. 201 (Smt. Pushpa Hegde)</a>
+            </div>
+          </div>
+          <div class="flex flex-wrap gap-1.5 pt-0.5">
+            <span class="px-2 py-0.5 rounded bg-white border border-[#204C3B]/15 text-[#204C3B] text-[11px] font-medium">Two-Wheeler Drop Bay</span><span class="px-2 py-0.5 rounded bg-white border border-[#204C3B]/15 text-[#204C3B] text-[11px] font-medium">Fresh A2 Milk & Bakery</span><span class="px-2 py-0.5 rounded bg-white border border-[#204C3B]/15 text-[#204C3B] text-[11px] font-medium">Evening Greens Counter</span><span class="px-2 py-0.5 rounded bg-white border border-[#204C3B]/15 text-[#204C3B] text-[11px] font-medium">Express Billing</span>
+          </div>
+        </div>
+      </div>
+      <div class="px-5 pb-5 pt-1 grid grid-cols-2 gap-2.5">
+        <a href="https://maps.google.com/?q=City+Bus+Stand+Sirsi+Karnataka" target="_blank" rel="noopener noreferrer" class="py-2.5 px-3 rounded-md bg-[#193C30] hover:bg-[#204C3B] text-white text-[12px] font-semibold transition-colors flex items-center justify-center gap-1.5 shadow-sm">
+          <span class="material-symbols-outlined text-[16px] text-[#B89A5E]">turn_right</span>
+          <span>Get Directions</span>
+        </a>
+        <a href="tel:08384222333" class="py-2.5 px-3 rounded-md bg-[#EEEBDD] hover:bg-[#E2DEC9] text-[#193C30] border border-[#204C3B]/15 text-[12px] font-semibold transition-colors flex items-center justify-center gap-1.5">
+          <span class="material-symbols-outlined text-[16px] text-[#204C3B]">call</span>
+          <span>Call Store</span>
+        </a>
+      </div>
+    </article>
+    <article class="store-loc-card str-card-hover h-full rounded-lg bg-white border border-[#204C3B]/15 shadow-sm overflow-hidden flex flex-col justify-between" data-store-types="wholesale">
+      <div>
+        <div class="relative w-full aspect-[4/3] bg-[#F7F5ED] overflow-hidden border-b border-[#204C3B]/10">
+          <img class="w-full h-full object-cover object-center" src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=1200&q=85" alt="Hubballi Road Co-op Hub wholesale grain yard and logistics bay in Sirsi"/>
+          <span class="absolute top-3 left-3 px-2.5 py-0.5 rounded bg-[#F7F5ED]/95 text-[#193C30] border border-[#B89A5E]/60 text-[11px] font-semibold shadow-sm">Wholesale & Agro-Inputs</span>
+          <span class="absolute bottom-3 right-3 px-2.5 py-0.5 rounded bg-[#193C30] text-[#E3CFA1] border border-[#B89A5E]/50 text-[11px] font-semibold shadow-sm">Bulk Yard</span>
+        </div>
+        <div class="p-5 flex flex-col gap-3">
+          <div>
+            <span class="text-[11px] font-semibold uppercase tracking-[0.1em] text-[#204C3B]">Sirsi Bypass Node</span>
+            <h3 class="str-serif text-[20px] font-semibold text-[#193C30] leading-snug mt-0.5">Hubballi Road Co-op Hub</h3>
+            <p class="text-[13px] text-[#45524A] leading-relaxed mt-1.5 min-h-[2.45rem]">Large-bag provision distribution, farmer bio-fertilizers, arecanut harvesting supplies, and bulk wedding grocery bookings.</p>
+          </div>
+          <div class="p-3.5 rounded-md bg-[#F7F5ED] border border-[#204C3B]/10 flex flex-col gap-2 text-[13px]">
+            <div class="flex items-start gap-2">
+              <span class="material-symbols-outlined text-[#B89A5E] text-[18px] mt-0.5 shrink-0">location_on</span>
+              <span class="text-[#303D35] leading-snug">APMC Market Gate 3, NH-52 Bypass, Sirsi, Karnataka</span>
+            </div>
+            <div class="flex items-center gap-2 pt-1.5 border-t border-[#EEEBDD]">
+              <span class="material-symbols-outlined text-[#204C3B] text-[18px] shrink-0">schedule</span>
+              <span class="font-semibold text-[#193C30]">8:30 AM – 7:30 PM (Sun Half-Day)</span>
+            </div>
+            <div class="flex items-start gap-2 pt-1.5 border-t border-[#EEEBDD]">
+              <span class="material-symbols-outlined text-[#B89A5E] text-[18px] mt-0.5 shrink-0">call</span>
+              <a href="tel:08384222333" class="font-medium text-[#193C30] hover:underline leading-snug">08384 - 222333 • Ext. 304 (Sri M. N. Shastri)</a>
+            </div>
+          </div>
+          <div class="flex flex-wrap gap-1.5 pt-0.5">
+            <span class="px-2 py-0.5 rounded bg-white border border-[#204C3B]/15 text-[#204C3B] text-[11px] font-medium">Truck Loading Bay</span><span class="px-2 py-0.5 rounded bg-white border border-[#204C3B]/15 text-[#204C3B] text-[11px] font-medium">Wholesale Provisions</span><span class="px-2 py-0.5 rounded bg-white border border-[#204C3B]/15 text-[#204C3B] text-[11px] font-medium">Bio-Fertilizers & Agro-Inputs</span><span class="px-2 py-0.5 rounded bg-white border border-[#204C3B]/15 text-[#204C3B] text-[11px] font-medium">Bulk Wedding Dispatch</span>
+          </div>
+        </div>
+      </div>
+      <div class="px-5 pb-5 pt-1 grid grid-cols-2 gap-2.5">
+        <a href="https://maps.google.com/?q=APMC+Market+Sirsi+Karnataka" target="_blank" rel="noopener noreferrer" class="py-2.5 px-3 rounded-md bg-[#193C30] hover:bg-[#204C3B] text-white text-[12px] font-semibold transition-colors flex items-center justify-center gap-1.5 shadow-sm">
+          <span class="material-symbols-outlined text-[16px] text-[#B89A5E]">turn_right</span>
+          <span>Get Directions</span>
+        </a>
+        <a href="tel:08384222333" class="py-2.5 px-3 rounded-md bg-[#EEEBDD] hover:bg-[#E2DEC9] text-[#193C30] border border-[#204C3B]/15 text-[12px] font-semibold transition-colors flex items-center justify-center gap-1.5">
+          <span class="material-symbols-outlined text-[16px] text-[#204C3B]">call</span>
+          <span>Call Store</span>
+        </a>
+      </div>
+    </article>
+    <article class="store-loc-card str-card-hover h-full rounded-lg bg-white border border-[#204C3B]/15 shadow-sm overflow-hidden flex flex-col justify-between" data-store-types="wholesale">
+      <div>
+        <div class="relative w-full aspect-[4/3] bg-[#F7F5ED] overflow-hidden border-b border-[#204C3B]/10">
+          <img class="w-full h-full object-cover object-center" src="https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1200&q=85" alt="Yellapur Road Farmer Santhe Point fresh morning harvest intake depot"/>
+          <span class="absolute top-3 left-3 px-2.5 py-0.5 rounded bg-[#F7F5ED]/95 text-[#193C30] border border-[#B89A5E]/60 text-[11px] font-semibold shadow-sm">Farmer Intake & Fresh Depot</span>
+          <span class="absolute bottom-3 right-3 px-2.5 py-0.5 rounded bg-[#193C30] text-[#E3CFA1] border border-[#B89A5E]/50 text-[11px] font-semibold shadow-sm">Early 7:00 AM Open</span>
+        </div>
+        <div class="p-5 flex flex-col gap-3">
+          <div>
+            <span class="text-[11px] font-semibold uppercase tracking-[0.1em] text-[#204C3B]">North Valley Corridor</span>
+            <h3 class="str-serif text-[20px] font-semibold text-[#193C30] leading-snug mt-0.5">Yellapur Road Farmer Santhe Point</h3>
+            <p class="text-[13px] text-[#45524A] leading-relaxed mt-1.5 min-h-[2.45rem]">The heartbeat of our supply chain. Local growers deliver fresh daily harvests, wild forest honey, raw turmeric, and fresh ginger directly.</p>
+          </div>
+          <div class="p-3.5 rounded-md bg-[#F7F5ED] border border-[#204C3B]/10 flex flex-col gap-2 text-[13px]">
+            <div class="flex items-start gap-2">
+              <span class="material-symbols-outlined text-[#B89A5E] text-[18px] mt-0.5 shrink-0">location_on</span>
+              <span class="text-[#303D35] leading-snug">Kalkunji Cross, Yellapur Highway, Sirsi, Karnataka</span>
+            </div>
+            <div class="flex items-center gap-2 pt-1.5 border-t border-[#EEEBDD]">
+              <span class="material-symbols-outlined text-[#204C3B] text-[18px] shrink-0">schedule</span>
+              <span class="font-semibold text-[#193C30]">7:00 AM – 6:30 PM (Daily)</span>
+            </div>
+            <div class="flex items-start gap-2 pt-1.5 border-t border-[#EEEBDD]">
+              <span class="material-symbols-outlined text-[#B89A5E] text-[18px] mt-0.5 shrink-0">call</span>
+              <a href="tel:08384222333" class="font-medium text-[#193C30] hover:underline leading-snug">08384 - 222333 • Ext. 402 (Sri K. V. Joshi)</a>
+            </div>
+          </div>
+          <div class="flex flex-wrap gap-1.5 pt-0.5">
+            <span class="px-2 py-0.5 rounded bg-white border border-[#204C3B]/15 text-[#204C3B] text-[11px] font-medium">Direct Weighbridge On-site</span><span class="px-2 py-0.5 rounded bg-white border border-[#204C3B]/15 text-[#204C3B] text-[11px] font-medium">Dawn Harvest Intake</span><span class="px-2 py-0.5 rounded bg-white border border-[#204C3B]/15 text-[#204C3B] text-[11px] font-medium">Wild Honey & Raw Spices</span><span class="px-2 py-0.5 rounded bg-white border border-[#204C3B]/15 text-[#204C3B] text-[11px] font-medium">Farmer Spot Settlement</span>
+          </div>
+        </div>
+      </div>
+      <div class="px-5 pb-5 pt-1 grid grid-cols-2 gap-2.5">
+        <a href="https://maps.google.com/?q=Kalkunji+Sirsi+Karnataka" target="_blank" rel="noopener noreferrer" class="py-2.5 px-3 rounded-md bg-[#193C30] hover:bg-[#204C3B] text-white text-[12px] font-semibold transition-colors flex items-center justify-center gap-1.5 shadow-sm">
+          <span class="material-symbols-outlined text-[16px] text-[#B89A5E]">turn_right</span>
+          <span>Get Directions</span>
+        </a>
+        <a href="tel:08384222333" class="py-2.5 px-3 rounded-md bg-[#EEEBDD] hover:bg-[#E2DEC9] text-[#193C30] border border-[#204C3B]/15 text-[12px] font-semibold transition-colors flex items-center justify-center gap-1.5">
+          <span class="material-symbols-outlined text-[16px] text-[#204C3B]">call</span>
+          <span>Call Store</span>
+        </a>
+      </div>
+    </article>
+    <div id="store-empty-state" class="hidden col-span-full p-8 rounded-lg bg-[#F7F5ED] border border-[#204C3B]/15 text-center flex flex-col items-center gap-3">
+      <span class="material-symbols-outlined text-[34px] text-[#193C30]">location_off</span>
+      <h3 class="str-serif text-[19px] font-semibold text-[#193C30]">No matching store location found</h3>
+      <p class="text-[13px] text-[#45524A]">Try searching for Sirsi, Kasturba Road, Hubballi Road, Yellapur Highway, or view all 4 locations.</p>
+      <button type="button" id="store-reset-btn" class="px-4 py-2 rounded-md bg-[#193C30] text-white text-[13px] font-semibold hover:bg-[#204C3B] transition-colors">
+        Show All 4 Locations
+      </button>
+    </div>
+  </div>
 </section>
-<!-- Section 4: WhatsApp Instant Delivery Radius Banner -->
-<section class="w-full mt-space-xl" id="delivery-zone">
-<div class="relative rounded-2xl bg-surface-container-highest p-space-lg lg:p-space-xl overflow-hidden shadow-sm">
-<!-- Decorative Backdrop Graphic -->
-<div class="absolute -right-16 -top-16 w-80 h-80 rounded-full bg-secondary-container/50 pointer-events-none blur-3xl"></div>
-<div class="absolute right-1/3 -bottom-20 w-64 h-64 rounded-full bg-primary-fixed/40 pointer-events-none blur-2xl"></div>
-<div class="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-space-xl items-center">
-<div class="lg:col-span-7 flex flex-col gap-space-md">
-<div class="flex items-center gap-space-xs">
-<span class="w-2.5 h-2.5 rounded-full bg-secondary"></span>
-<span class="font-label-sm text-label-sm uppercase tracking-widest text-secondary font-bold">
-              Santhe Express Dispatch
-            </span>
-</div>
-<h2 class="font-display-md text-display-md text-on-surface">
-            Can't Visit in Person? <br/>
-<span class="text-primary">90-Minute Doorstep Delivery</span> in Sirsi.
-          </h2>
-<p class="font-body-lg text-body-lg text-on-surface-variant">
-            We deliver straight from our air-conditioned aisles across the entire <strong>8 km Sirsi municipal radius</strong>. Send a photo of your handwritten grocery list or message item names directly on WhatsApp.
-          </p>
-<!-- Delivery Perks -->
-<div class="grid grid-cols-1 sm:grid-cols-3 gap-space-sm pt-space-xs">
-<div class="p-space-md rounded-xl bg-surface-container-lowest shadow-sm flex items-start gap-space-xs card-3d" data-tilt-3d>
-<span class="material-symbols-outlined text-secondary text-[22px]">timer</span>
-<div>
-<span class="font-label-md text-label-md text-on-surface block font-bold">90 Mins</span>
-<span class="font-body-sm text-body-sm text-on-surface-variant">Avg doorstep drop</span>
-</div>
-</div>
-<div class="p-space-md rounded-xl bg-surface-container-lowest shadow-sm flex items-start gap-space-xs card-3d" data-tilt-3d>
-<span class="material-symbols-outlined text-primary text-[22px]">local_shipping</span>
-<div>
-<span class="font-label-md text-label-md text-on-surface block font-bold">Free Drop</span>
-<span class="font-body-sm text-body-sm text-on-surface-variant">On orders over ₹500</span>
-</div>
-</div>
-<div class="p-space-md rounded-xl bg-surface-container-lowest shadow-sm flex items-start gap-space-xs card-3d" data-tilt-3d>
-<span class="material-symbols-outlined text-tertiary text-[22px]">verified</span>
-<div>
-<span class="font-label-md text-label-md text-on-surface block font-bold">Santhe Quality</span>
-<span class="font-body-sm text-body-sm text-on-surface-variant">Handpicked fresh greens</span>
-</div>
-</div>
-</div>
-</div>
-<!-- Order Action Card -->
-<div class="lg:col-span-5 bg-surface-container-lowest p-space-lg rounded-2xl shadow-md flex flex-col gap-space-md">
-<div class="flex items-center gap-space-sm">
-<div class="w-12 h-12 rounded-full bg-secondary-container text-on-secondary-container flex items-center justify-center shrink-0">
-<span class="material-symbols-outlined text-[28px]">chat</span>
-</div>
-<div>
-<span class="font-headline-sm text-headline-sm text-on-surface block font-bold">Sirsi Santhe WhatsApp Desk</span>
-<span class="font-body-sm text-body-sm text-secondary font-semibold">Active Now • Replies within 2 mins</span>
-</div>
-</div>
-<div class="p-space-md rounded-xl bg-surface-container-low text-on-surface font-body-sm text-body-sm flex flex-col gap-1.5">
-<div class="flex items-center justify-between">
-<span class="text-on-surface-variant">Coverage Radius:</span>
-<span class="font-bold">Kasturba Nagar to Marikamba Circle &amp; Rayarpete</span>
-</div>
-<div class="flex items-center justify-between">
-<span class="text-on-surface-variant">Payment Modes:</span>
-<span class="font-bold">GPay, PhonePe, Co-op Card, Cash on Delivery</span>
-</div>
-</div>
-<a class="w-full py-3.5 px-space-md rounded-xl bg-secondary text-on-secondary hover:bg-on-secondary-container transition-all font-label-lg text-label-lg font-bold flex items-center justify-center gap-2 shadow-sm text-center" href="https://wa.me/918384222333?text=Namaskara%20Kadamba,%20I%20would%20like%20to%20place%20a%20home%20delivery%20order." target="_blank">
-<span class="material-symbols-outlined text-[20px]">send</span>
-<span>Send Grocery List (+91 8384 222333)</span>
-</a>
-<span class="font-label-sm text-label-sm text-on-surface-variant text-center block">
-            Service available between 8:30 AM – 8:00 PM everyday
+
+<!-- SECTION 3: FLAGSHIP SUPERMARKET SPOTLIGHT & LIVE MAP -->
+<section id="flagship" class="w-full rounded-lg bg-[#EEEBDD] border border-[#204C3B]/15 p-6 sm:p-8 lg:p-10 shadow-sm flex flex-col gap-6 scroll-mt-36">
+  <div class="flex flex-col md:flex-row md:items-end justify-between gap-3">
+    <div>
+      <div class="flex items-center gap-2 text-[#204C3B] text-[11px] font-semibold uppercase tracking-[0.14em]">
+        <span class="w-5 h-[2px] bg-[#B89A5E]"></span>
+        <span>Town Center Flagship</span>
+      </div>
+      <h2 class="str-serif text-[26px] sm:text-[32px] font-semibold text-[#193C30] tracking-tight mt-1">
+        Sirsi Central Supermarket &amp; Co-op Complex
+      </h2>
+    </div>
+    <span class="inline-flex items-center gap-1.5 self-start md:self-auto px-3 py-1 rounded bg-white border border-[#B89A5E]/60 text-[#193C30] text-[12px] font-semibold">
+      <span class="material-symbols-outlined text-[16px] text-[#B89A5E]">verified</span> ISO 9001:2015 Malenadu Hub
+    </span>
+  </div>
+
+  <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
+    <!-- Map & Facilities Left Column (7 cols) -->
+    <div class="lg:col-span-7 flex flex-col gap-4">
+      <div class="rounded-lg overflow-hidden border border-[#204C3B]/15 bg-white shadow-sm flex flex-col">
+        <div class="h-64 sm:h-72 lg:h-[300px] w-full">
+          <iframe title="Kadamba Supermart Sirsi Location Map" loading="lazy" class="w-full h-full border-0" src="https://www.openstreetmap.org/export/embed.html?bbox=74.8254%2C14.6115%2C74.8454%2C14.6275&amp;layer=mapnik&amp;marker=14.6195%2C74.8354"></iframe>
+        </div>
+        <div class="px-4 py-2.5 bg-white border-t border-[#204C3B]/12 flex flex-wrap items-center justify-between gap-2 text-[12px]">
+          <span class="font-semibold text-[#193C30] flex items-center gap-1.5">
+            <span class="material-symbols-outlined text-[16px] text-[#B89A5E]">pin_drop</span> GPS: 14.6195° N, 74.8354° E
           </span>
-</div>
-</div>
-</div>
+          <span class="px-2.5 py-0.5 rounded bg-[#193C30] text-[#F7F5ED] font-medium flex items-center gap-1.5">
+            <span>Footfall:</span>
+            <strong class="text-[#E3CFA1]">2,400+ Daily Visitors</strong>
+          </span>
+        </div>
+      </div>
+
+      <!-- Flagship Amenities Row -->
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-3.5 items-stretch">
+        <div class="p-4 rounded-lg bg-white border border-[#204C3B]/12 flex flex-col gap-1.5 shadow-sm">
+          <div class="w-9 h-9 rounded-md bg-[#193C30] text-[#B89A5E] flex items-center justify-center">
+            <span class="material-symbols-outlined text-[20px]">accessible</span>
+          </div>
+          <span class="text-[14px] font-semibold text-[#193C30] mt-1">Barrier-Free</span>
+          <span class="text-[12px] text-[#45524A] leading-relaxed">Step-free ramp entry and wide elevator aisles</span>
+        </div>
+        <div class="p-4 rounded-lg bg-white border border-[#204C3B]/12 flex flex-col gap-1.5 shadow-sm">
+          <div class="w-9 h-9 rounded-md bg-[#193C30] text-[#B89A5E] flex items-center justify-center">
+            <span class="material-symbols-outlined text-[20px]">nutrition</span>
+          </div>
+          <span class="text-[14px] font-semibold text-[#193C30] mt-1">Live Santhe Stalls</span>
+          <span class="text-[12px] text-[#45524A] leading-relaxed">Direct grower farm arrivals unpacked by 8:30 AM</span>
+        </div>
+        <div class="p-4 rounded-lg bg-white border border-[#204C3B]/12 flex flex-col gap-1.5 shadow-sm">
+          <div class="w-9 h-9 rounded-md bg-[#193C30] text-[#B89A5E] flex items-center justify-center">
+            <span class="material-symbols-outlined text-[20px]">account_balance</span>
+          </div>
+          <span class="text-[14px] font-semibold text-[#193C30] mt-1">Co-op Desk</span>
+          <span class="text-[12px] text-[#45524A] leading-relaxed">Member dividend ledger and spot passbook updates</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Flagship Superintendent & Details Card (5 cols) -->
+    <div class="lg:col-span-5 bg-white border border-[#204C3B]/15 rounded-lg p-6 shadow-sm flex flex-col justify-between gap-5">
+      <div class="flex flex-col gap-4">
+        <div class="flex items-start justify-between gap-3 pb-3 border-b border-[#EEEBDD]">
+          <div>
+            <span class="text-[11px] font-semibold uppercase tracking-wider text-[#204C3B]">Flagship Address</span>
+            <h3 class="str-serif text-[22px] font-semibold text-[#193C30] mt-0.5">College Road Hub</h3>
+            <p class="text-[14px] text-[#303D35] mt-1">College Road, Kasturba Nagar, Sirsi, Karnataka 581401</p>
+            <span class="text-[12px] text-[#55625B] mt-0.5 block">Landmark: Opposite Government Arts &amp; Science College</span>
+          </div>
+          <div class="w-11 h-11 rounded-md bg-[#F7F5ED] border border-[#B89A5E]/50 flex items-center justify-center text-[#193C30] shrink-0">
+            <span class="material-symbols-outlined text-[22px]">directions_walk</span>
+          </div>
+        </div>
+
+        <div class="p-3.5 rounded-md bg-[#F7F5ED] border border-[#204C3B]/12 flex items-center justify-between gap-3">
+          <div class="flex items-center gap-3">
+            <span class="material-symbols-outlined text-[#204C3B] text-[22px]">schedule</span>
+            <div>
+              <span class="text-[12px] font-semibold text-[#303D35] block">Monday – Sunday (All 7 Days)</span>
+              <span class="text-[15px] font-bold text-[#193C30] tabular-nums">8:00 AM – 9:30 PM</span>
+            </div>
+          </div>
+          <span class="px-2.5 py-1 rounded bg-[#193C30] text-[#E3CFA1] text-[11px] font-semibold shrink-0">Open Now</span>
+        </div>
+
+        <div class="p-3.5 rounded-md bg-[#193C30] text-[#F7F5ED] flex items-center justify-between gap-3">
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-md bg-[#204C3B] border border-[#B89A5E]/60 text-[#E3CFA1] flex items-center justify-center font-semibold text-[14px] shrink-0">
+              RB
+            </div>
+            <div>
+              <span class="text-[10px] uppercase tracking-wider text-[#E3CFA1] block">Store Superintendent</span>
+              <span class="text-[14px] font-semibold text-white">Sri R. G. Bhat</span>
+            </div>
+          </div>
+          <div class="text-right">
+            <span class="text-[10px] text-[#DCE4DF] block">Direct Assistance</span>
+            <a class="text-[13px] font-semibold text-[#E3CFA1] hover:underline whitespace-nowrap" href="tel:+919481234567">+91 94812 34567</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-2 gap-3 pt-1">
+        <a class="py-2.5 px-3 rounded-md bg-[#193C30] hover:bg-[#204C3B] text-white text-[13px] font-semibold transition-colors flex items-center justify-center gap-1.5 shadow-sm" href="https://maps.google.com/?q=College+Road+Kasturba+Nagar+Sirsi+Karnataka+581401" target="_blank" rel="noopener noreferrer">
+          <span class="material-symbols-outlined text-[17px] text-[#B89A5E]">turn_right</span>
+          <span>Get Directions</span>
+        </a>
+        <a class="py-2.5 px-3 rounded-md bg-[#F7F5ED] hover:bg-[#EEEBDD] text-[#193C30] border border-[#204C3B]/20 text-[13px] font-semibold transition-colors flex items-center justify-center gap-1.5" href="tel:08384222333">
+          <span class="material-symbols-outlined text-[17px] text-[#204C3B]">call</span>
+          <span>Call Store Desk</span>
+        </a>
+      </div>
+    </div>
+  </div>
 </section>
-<!-- Section 5: Store Visit FAQ & Customer Assistance Desk -->
-<section class="w-full mt-space-xl pb-space-lg">
-<div class="flex flex-col gap-space-xs mb-space-lg">
-<div class="flex items-center gap-space-xs font-label-sm text-label-sm uppercase tracking-widest text-primary">
-<span class="material-symbols-outlined text-[16px]">help_center</span>
-<span>Visitor Guidelines</span>
-</div>
-<h2 class="font-display-md text-display-md text-on-surface">Store Visit FAQ &amp; Accessibility</h2>
-</div>
-<div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg">
-<!-- FAQ Accordion/Cards -->
-<div class="lg:col-span-8 flex flex-col gap-space-sm">
-<!-- Item 1: Parking -->
-<div class="p-space-lg rounded-2xl bg-surface-container-lowest shadow-sm flex flex-col gap-space-xs card-3d" data-tilt-3d>
-<div class="flex items-center gap-space-sm">
-<span class="material-symbols-outlined text-primary text-[24px]">local_parking</span>
-<h3 class="font-headline-sm text-headline-sm text-on-surface">Is parking available at the College Road Flagship?</h3>
-</div>
-<p class="font-body-md text-body-md text-on-surface-variant pl-9">
-            Yes. We offer a dedicated, covered basement and surface parking lot accommodating over 40 cars and 120 two-wheelers. Security marshals are stationed to assist senior citizens and family vehicles during weekend rush hours.
-          </p>
-</div>
-<!-- Item 2: Payments Accepted -->
-<div class="p-space-lg rounded-2xl bg-surface-container-lowest shadow-sm flex flex-col gap-space-xs card-3d" data-tilt-3d>
-<div class="flex items-center gap-space-sm">
-<span class="material-symbols-outlined text-secondary text-[24px]">payments</span>
-<h3 class="font-headline-sm text-headline-sm text-on-surface">What payment modes are accepted at the checkout counters?</h3>
-</div>
-<p class="font-body-md text-body-md text-on-surface-variant pl-9">
-            All billing counters accept UPI (Google Pay, PhonePe, Paytm), RuPay debit cards, Visa/Mastercard credit cards, Kadamba Co-operative Member Cards (with instant dividend loyalty redemptions), and cash.
-          </p>
-</div>
-<!-- Item 3: Senior Citizen & Accessibility -->
-<div class="p-space-lg rounded-2xl bg-surface-container-lowest shadow-sm flex flex-col gap-space-xs card-3d" data-tilt-3d>
-<div class="flex items-center gap-space-sm">
-<span class="material-symbols-outlined text-tertiary text-[24px]">assist_walker</span>
-<h3 class="font-headline-sm text-headline-sm text-on-surface">Do you provide senior citizen and mobility assistance?</h3>
-</div>
-<p class="font-body-md text-body-md text-on-surface-variant pl-9">
-            Absolutely. Dedicated attendants are stationed right at the entrance to escort elders, hold shopping baskets, or provide sanitized wheelchairs. Priority check-out Counter #1 is permanently reserved for senior shoppers and expectant mothers.
-          </p>
-</div>
-<!-- Item 4: Spice Grinding -->
-<div class="p-space-lg rounded-2xl bg-surface-container-lowest shadow-sm flex flex-col gap-space-xs card-3d" data-tilt-3d>
-<div class="flex items-center gap-space-sm">
-<span class="material-symbols-outlined text-primary-container text-[24px]">blender</span>
-<h3 class="font-headline-sm text-headline-sm text-on-surface">Can I get whole Malenadu spices custom ground on-site?</h3>
-</div>
-<p class="font-body-md text-body-md text-on-surface-variant pl-9">
-            Yes! Our Flagship store houses a traditional stone-pulverizer and cold-mill counter where you can pick whole black pepper, coriander seeds, or dry Byadagi chillies and have them fresh-ground while you finish grocery shopping.
-          </p>
-</div>
-</div>
-<!-- Customer Assistance Desk Card -->
-<div class="lg:col-span-4 flex flex-col gap-space-md">
-<div class="p-space-lg rounded-2xl bg-surface-container-high shadow-sm flex flex-col gap-space-md">
-<div class="w-12 h-12 rounded-xl bg-primary text-on-primary flex items-center justify-center">
-<span class="material-symbols-outlined text-[28px]">contact_support</span>
-</div>
-<div>
-<h3 class="font-headline-md text-headline-md text-on-surface">Dedicated Support &amp; Feedback Desk</h3>
-<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">
-              Have inquiries about bulk festive orders, cooperative membership shares, or store accessibility? Reach our community desk.
-            </p>
-</div>
-<div class="flex flex-col gap-space-sm font-body-sm text-body-sm">
-<div class="p-space-sm rounded-xl bg-surface-container-lowest flex items-center gap-space-sm card-3d" data-tilt-3d>
-<span class="material-symbols-outlined text-primary text-[20px]">call</span>
-<div>
-<span class="font-label-sm text-label-sm text-on-surface-variant block">Direct Retail Line</span>
-<span class="font-bold text-on-surface">08384 – 222333 / 222334</span>
-</div>
-</div>
-<div class="p-space-sm rounded-xl bg-surface-container-lowest flex items-center gap-space-sm card-3d" data-tilt-3d>
-<span class="material-symbols-outlined text-secondary text-[20px]">mail</span>
-<div>
-<span class="font-label-sm text-label-sm text-on-surface-variant block">Email Relations</span>
-<span class="font-bold text-on-surface">stores@kadambagroup.coop</span>
-</div>
-</div>
-<div class="p-space-sm rounded-xl bg-surface-container-lowest flex items-center gap-space-sm card-3d" data-tilt-3d>
-<span class="material-symbols-outlined text-tertiary text-[20px]">badge</span>
-<div>
-<span class="font-label-sm text-label-sm text-on-surface-variant block">Cooperative Grievance Officer</span>
-<span class="font-bold text-on-surface">K. S. Narayana Hegde, Board Sec.</span>
-</div>
-</div>
-</div>
-<div class="pt-space-xs">
-<a class="w-full py-2.5 px-space-md rounded-xl bg-surface-container-lowest hover:bg-surface-container text-on-surface font-label-md text-label-md font-bold text-center block transition-colors" href="https://maps.google.com/?q=Kadamba+Supermarket+Sirsi" target="_blank">
-              Download Store Route PDF
-            </a>
-</div>
-</div>
-<!-- Co-op Guarantee Badge -->
-<div class="p-space-md rounded-2xl bg-secondary-container text-on-secondary-container flex items-center gap-space-sm">
-<span class="material-symbols-outlined text-[32px] shrink-0">spa</span>
-<p class="font-body-sm text-body-sm">
-<strong>The Kadamba Malenadu Guarantee:</strong> Every vegetable, spice, and cold-pressed oil bottle purchased across our 4 stores is sourced directly from licensed Uttara Kannada family farms.
-          </p>
-</div>
-</div>
-</div>
+
+<!-- SECTION 4: STORE PHOTOGRAPHY GALLERY -->
+<section id="store-gallery" class="w-full flex flex-col gap-5 scroll-mt-36">
+  <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2">
+    <div>
+      <div class="flex items-center gap-2 text-[#204C3B] text-[11px] font-semibold uppercase tracking-[0.14em]">
+        <span class="w-5 h-[2px] bg-[#B89A5E]"></span>
+        <span>Store Environment</span>
+      </div>
+      <h2 class="str-serif text-[26px] sm:text-[30px] font-semibold text-[#193C30] mt-1">
+        Inside Our Sirsi Retail Floors
+      </h2>
+    </div>
+    <p class="text-[13px] text-[#55625B]">Clean, accessible aisles engineered for family grocery shopping.</p>
+  </div>
+  <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 items-stretch">
+    
+    <figure class="str-gallery-card h-full rounded-lg bg-white border border-[#204C3B]/15 overflow-hidden shadow-sm flex flex-col">
+      <div class="relative w-full aspect-[4/3] bg-[#F7F5ED] overflow-hidden border-b border-[#204C3B]/10 shrink-0">
+        <img class="w-full h-full object-cover object-center" src="https://images.unsplash.com/photo-1578916171728-46686eac8d58?auto=format&fit=crop&w=1400&q=85" alt="Wide organized grocery aisles inside Kadamba Flagship Supermart"/>
+      </div>
+      <figcaption class="p-4 flex flex-col gap-1 flex-1">
+        <span class="text-[10px] font-semibold uppercase tracking-[0.1em] text-[#B89A5E]">College Road Flagship Complex</span>
+        <h3 class="str-serif text-[17px] font-semibold text-[#193C30] leading-snug">Spacious A/C Grocery Aisles</h3>
+        <p class="text-[12px] text-[#45524A] leading-relaxed mt-0.5">Wide tiled corridors with organized food, staples, and household shelves.</p>
+      </figcaption>
+    </figure>
+    <figure class="str-gallery-card h-full rounded-lg bg-white border border-[#204C3B]/15 overflow-hidden shadow-sm flex flex-col">
+      <div class="relative w-full aspect-[4/3] bg-[#F7F5ED] overflow-hidden border-b border-[#204C3B]/10 shrink-0">
+        <img class="w-full h-full object-cover object-center" src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=1200&q=85" alt="Organized Kadamba Supermart billing and express checkout desk"/>
+      </div>
+      <figcaption class="p-4 flex flex-col gap-1 flex-1">
+        <span class="text-[10px] font-semibold uppercase tracking-[0.1em] text-[#B89A5E]">Multi-Bank UPI & Co-op Billing</span>
+        <h3 class="str-serif text-[17px] font-semibold text-[#193C30] leading-snug">Express Checkout Counters</h3>
+        <p class="text-[12px] text-[#45524A] leading-relaxed mt-0.5">Swift laser scanning and dedicated senior citizen priority counter.</p>
+      </figcaption>
+    </figure>
+    <figure class="str-gallery-card h-full rounded-lg bg-white border border-[#204C3B]/15 overflow-hidden shadow-sm flex flex-col">
+      <div class="relative w-full aspect-[4/3] bg-[#F7F5ED] overflow-hidden border-b border-[#204C3B]/10 shrink-0">
+        <img class="w-full h-full object-cover object-center" src="https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&w=1000&q=85" alt="Whole Malenadu spices and dry masala counter display"/>
+      </div>
+      <figcaption class="p-4 flex flex-col gap-1 flex-1">
+        <span class="text-[10px] font-semibold uppercase tracking-[0.1em] text-[#B89A5E]">Fresh Stone-Pulverized Spices</span>
+        <h3 class="str-serif text-[17px] font-semibold text-[#193C30] leading-snug">Malenadu Spices Counter</h3>
+        <p class="text-[12px] text-[#45524A] leading-relaxed mt-0.5">Whole black pepper, Byadagi chillies, cardamom, and spice grinding.</p>
+      </figcaption>
+    </figure>
+    <figure class="str-gallery-card h-full rounded-lg bg-white border border-[#204C3B]/15 overflow-hidden shadow-sm flex flex-col">
+      <div class="relative w-full aspect-[4/3] bg-[#F7F5ED] overflow-hidden border-b border-[#204C3B]/10 shrink-0">
+        <img class="w-full h-full object-cover object-center" src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=1000&q=85" alt="Bakery biscuits and daily snacks display counter"/>
+      </div>
+      <figcaption class="p-4 flex flex-col gap-1 flex-1">
+        <span class="text-[10px] font-semibold uppercase tracking-[0.1em] text-[#B89A5E]">Kasturba Nagar & Town Hubs</span>
+        <h3 class="str-serif text-[17px] font-semibold text-[#193C30] leading-snug">Fresh Bakery & Express Dairy</h3>
+        <p class="text-[12px] text-[#45524A] leading-relaxed mt-0.5">Daily oven-baked snacks alongside chilled dairy and pantry staples.</p>
+      </figcaption>
+    </figure>
+  </div>
 </section>
-</div></div></main><footer class="w-full bg-surface-container-low mt-space-xl"><div class="max-w-[1360px] mx-auto px-margin-desktop pt-space-xl pb-space-lg"><div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-space-xl pb-space-xl"><div class="lg:col-span-2 flex flex-col gap-space-md"><div class="flex items-center gap-space-sm"><div class="w-10 h-10 rounded-lg bg-primary-container flex items-center justify-center text-on-primary"><span class="material-symbols-outlined text-[24px]">storefront</span></div><span class="font-headline-md text-headline-md text-primary tracking-tight">KADAMBA GROUP</span></div><p class="font-body-sm text-body-sm text-on-surface-variant max-w-sm">Pioneering agricultural cooperative retail, pure Malenadu spices, cold-pressed oils, and comprehensive community financial services rooted in Sirsi, Uttara Kannada since inception.</p><div class="flex flex-col gap-space-xs font-body-sm text-body-sm text-on-surface"><div class="flex items-start gap-space-xs"><span class="material-symbols-outlined text-primary text-[18px] mt-0.5">location_on</span><span>Flagship Complex, College Road, Kasturba Nagar, Sirsi – 581401, Karnataka</span></div><div class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-primary text-[18px]">call</span><span>Retail Helpline: 08384 - 222333 / 222334</span></div><div class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-primary text-[18px]">mail</span><span>customercare@kadambagroup.coop</span></div></div></div><div class="flex flex-col gap-space-sm"><span class="font-label-lg text-label-lg text-on-surface font-bold">Enterprise Verticals</span><ul class="flex flex-col gap-space-xs font-body-sm text-body-sm"><li class="flex items-center gap-space-xs text-on-surface-variant hover:text-primary"><a data-path="supermart" href="supermart.html">Supermart Catalog</a></li><li class="flex items-center gap-space-xs text-on-surface-variant hover:text-primary"><a data-path="financial-services" href="financial-services.html">Co-operative Credit Bank</a></li><li class="flex items-center gap-space-xs text-on-surface-variant hover:text-primary"><a data-path="financial-services" href="financial-services.html">Farmer Dividend Schemes</a></li><li class="flex items-center gap-space-xs text-on-surface-variant hover:text-primary"><a data-path="suppliers" href="suppliers.html">FMCG Brand Partners</a></li><li class="flex items-center gap-space-xs text-on-surface-variant hover:text-primary"><a data-path="stores" href="stores.html">Sirsi Flagship &amp; Hubs</a></li></ul></div><div class="flex flex-col gap-space-sm"><span class="font-label-lg text-label-lg text-on-surface font-bold">Quick Links</span><ul class="flex flex-col gap-space-xs font-body-sm text-body-sm"><li class="flex items-center gap-space-xs text-on-surface-variant hover:text-primary"><a data-path="home" href="index.html">Home Overview</a></li><li class="flex items-center gap-space-xs text-on-surface-variant hover:text-primary"><a data-path="about-us" href="about-us.html">Heritage &amp; Board</a></li><li class="flex items-center gap-space-xs text-on-surface-variant hover:text-primary"><a data-path="stores" href="stores.html">Store Locations</a></li><li class="flex items-center gap-space-xs text-on-surface-variant hover:text-primary"><a data-path="privacy-policy" href="privacy-policy.html">Privacy Policy</a></li><li class="flex items-center gap-space-xs text-on-surface-variant hover:text-primary"><a data-path="suppliers" href="suppliers.html">Suppliers Portal</a></li></ul></div><div class="flex flex-col gap-space-md"><span class="font-label-lg text-label-lg text-on-surface font-bold">Weekly Santhe Bulletin</span><p class="font-body-sm text-body-sm text-on-surface-variant">Get seasonal Malnad harvests, spice arrivals, and special member dividend announcements directly.</p><form class="flex flex-col gap-space-xs"><input class="px-space-md py-2.5 rounded-lg bg-surface-container-lowest text-on-surface font-body-sm text-body-sm shadow-[0_2px_8px_-2px_rgba(73,56,44,0.08)] focus:outline-none focus:ring-2 focus:ring-primary-container placeholder:text-on-surface-variant/70" placeholder="Enter your email address" type="email"/><button class="px-space-md py-2.5 rounded-lg bg-primary-container text-on-primary font-label-md text-label-md hover:bg-primary transition-colors flex items-center justify-center gap-space-xs shadow-sm" type="submit"><span class="material-symbols-outlined text-[16px]">send</span><span>Subscribe</span></button></form></div></div><div class="pt-space-lg flex flex-col md:flex-row items-center justify-between gap-space-md font-label-sm text-label-sm text-on-surface-variant"><div class="flex flex-col sm:flex-row items-center gap-space-xs text-center sm:text-left"><span>Co-operative Reg No: KBL/RCS/044/1998</span><span class="hidden sm:inline">•</span><span>APMC Market Yard Lic: SIR-784</span><span class="hidden sm:inline">•</span><span>FSSAI Lic: 11221334000412</span></div><div class="text-center md:text-right">© 2025 Kadamba Group Retail Enterprise. All Rights Reserved.</div></div></div></footer>
+
+<!-- SECTION 5: WHATSAPP INSTANT DELIVERY RADIUS BANNER -->
+<section id="delivery-zone" class="w-full rounded-lg bg-[#193C30] text-[#F7F5ED] border border-[#204C3B] p-6 sm:p-8 lg:p-10 shadow-sm scroll-mt-36">
+  <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+    <div class="lg:col-span-7 flex flex-col gap-4">
+      <div class="flex items-center gap-2 text-[#E3CFA1] text-[11px] font-semibold uppercase tracking-[0.14em]">
+        <span class="w-5 h-[2px] bg-[#B89A5E]"></span>
+        <span>Santhe Express Dispatch</span>
+      </div>
+      <h2 class="str-serif text-[26px] sm:text-[32px] font-semibold text-white leading-snug">
+        Can't Visit in Person? <span class="text-[#E3CFA1]">90-Minute Doorstep Delivery</span> in Sirsi.
+      </h2>
+      <p class="text-[15px] text-[#DCE4DF] leading-relaxed max-w-2xl">
+        We deliver straight from our air-conditioned aisles across the entire <strong class="text-white">8 km Sirsi municipal radius</strong>. Send a photo of your handwritten grocery list or message item names directly on WhatsApp.
+      </p>
+
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-1">
+        <div class="p-3.5 rounded-md bg-[#204C3B] border border-[#B89A5E]/35 flex items-start gap-2.5">
+          <span class="material-symbols-outlined text-[#B89A5E] text-[20px] shrink-0">timer</span>
+          <div>
+            <span class="text-[14px] font-bold text-white block">90 Mins</span>
+            <span class="text-[12px] text-[#DCE4DF]">Avg doorstep drop</span>
+          </div>
+        </div>
+        <div class="p-3.5 rounded-md bg-[#204C3B] border border-[#B89A5E]/35 flex items-start gap-2.5">
+          <span class="material-symbols-outlined text-[#B89A5E] text-[20px] shrink-0">local_shipping</span>
+          <div>
+            <span class="text-[14px] font-bold text-white block">Free Drop</span>
+            <span class="text-[12px] text-[#DCE4DF]">On orders over ₹500</span>
+          </div>
+        </div>
+        <div class="p-3.5 rounded-md bg-[#204C3B] border border-[#B89A5E]/35 flex items-start gap-2.5">
+          <span class="material-symbols-outlined text-[#B89A5E] text-[20px] shrink-0">verified</span>
+          <div>
+            <span class="text-[14px] font-bold text-white block">Santhe Quality</span>
+            <span class="text-[12px] text-[#DCE4DF]">Handpicked fresh greens</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="lg:col-span-5 bg-white text-[#303D35] p-6 rounded-lg border border-[#B89A5E]/60 shadow-md flex flex-col gap-4">
+      <div class="flex items-center gap-3">
+        <div class="w-11 h-11 rounded-md bg-[#193C30] text-[#B89A5E] flex items-center justify-center shrink-0">
+          <span class="material-symbols-outlined text-[24px]">chat</span>
+        </div>
+        <div>
+          <span class="str-serif text-[18px] font-semibold text-[#193C30] block">Sirsi Santhe WhatsApp Desk</span>
+          <span class="text-[12px] font-semibold text-[#204C3B]">Active Now • Replies within 2 mins</span>
+        </div>
+      </div>
+      <div class="p-3.5 rounded-md bg-[#F7F5ED] border border-[#204C3B]/10 text-[12px] flex flex-col gap-1.5">
+        <div class="flex items-start justify-between gap-2">
+          <span class="text-[#55625B] shrink-0">Coverage Radius:</span>
+          <span class="font-semibold text-[#193C30] text-right">Kasturba Nagar to Marikamba Circle &amp; Rayarpete</span>
+        </div>
+        <div class="flex items-start justify-between gap-2 pt-1 border-t border-[#EEEBDD]">
+          <span class="text-[#55625B] shrink-0">Payment Modes:</span>
+          <span class="font-semibold text-[#193C30] text-right">GPay, PhonePe, Co-op Card, Cash on Delivery</span>
+        </div>
+      </div>
+      <a class="w-full py-3 px-4 rounded-md bg-[#193C30] hover:bg-[#204C3B] text-white text-[13px] font-semibold transition-colors flex items-center justify-center gap-2 shadow-sm" href="https://wa.me/918384222333?text=Namaskara%20Kadamba,%20I%20would%20like%20to%20place%20a%20home%20delivery%20order." target="_blank" rel="noopener noreferrer">
+        <span class="material-symbols-outlined text-[18px] text-[#B89A5E]">send</span>
+        <span>Send Grocery List (+91 8384 222333)</span>
+      </a>
+      <span class="text-[11px] text-[#55625B] text-center block">
+        Service available between 8:30 AM – 8:00 PM everyday
+      </span>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION 6: STORE VISIT FAQ & CUSTOMER ASSISTANCE DESK -->
+<section id="visitor-faq" class="w-full flex flex-col gap-6 scroll-mt-36">
+  <div class="flex flex-col gap-1.5">
+    <div class="flex items-center gap-2 text-[#204C3B] text-[11px] font-semibold uppercase tracking-[0.14em]">
+      <span class="w-5 h-[2px] bg-[#B89A5E]"></span>
+      <span>Visitor Guidelines</span>
+    </div>
+    <h2 class="str-serif text-[26px] sm:text-[32px] font-semibold text-[#193C30]">
+      Store Visit FAQ &amp; Accessibility
+    </h2>
+  </div>
+
+  <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+    <!-- FAQ Accordion Cards (preserved .faq-card/.faq-toggle hooks) -->
+    <div class="lg:col-span-8 flex flex-col gap-3">
+      <div class="faq-card p-5 rounded-lg bg-white border border-[#204C3B]/15 shadow-sm flex flex-col gap-2">
+        <button type="button" class="faq-toggle w-full text-left flex items-center justify-between gap-3">
+          <span class="flex items-center gap-2.5">
+            <span class="material-symbols-outlined text-[#204C3B] text-[22px]">local_parking</span>
+            <h3 class="text-[15px] font-semibold text-[#193C30]">Is parking available at the College Road Flagship?</h3>
+          </span>
+          <span class="material-symbols-outlined faq-chevron text-[#55625B] text-[22px] shrink-0">expand_more</span>
+        </button>
+        <p class="faq-answer text-[14px] text-[#45524A] leading-relaxed pl-8">
+          Yes. We offer a dedicated, covered basement and surface parking lot accommodating over 40 cars and 120 two-wheelers. Security marshals are stationed to assist senior citizens and family vehicles during weekend rush hours.
+        </p>
+      </div>
+
+      <div class="faq-card p-5 rounded-lg bg-white border border-[#204C3B]/15 shadow-sm flex flex-col gap-2">
+        <button type="button" class="faq-toggle w-full text-left flex items-center justify-between gap-3">
+          <span class="flex items-center gap-2.5">
+            <span class="material-symbols-outlined text-[#204C3B] text-[22px]">payments</span>
+            <h3 class="text-[15px] font-semibold text-[#193C30]">What payment modes are accepted at the checkout counters?</h3>
+          </span>
+          <span class="material-symbols-outlined faq-chevron text-[#55625B] text-[22px] shrink-0">expand_more</span>
+        </button>
+        <p class="faq-answer text-[14px] text-[#45524A] leading-relaxed pl-8">
+          All billing counters accept UPI (Google Pay, PhonePe, Paytm), RuPay debit cards, Visa/Mastercard credit cards, Kadamba Co-operative Member Cards (with instant dividend loyalty redemptions), and cash.
+        </p>
+      </div>
+
+      <div class="faq-card p-5 rounded-lg bg-white border border-[#204C3B]/15 shadow-sm flex flex-col gap-2">
+        <button type="button" class="faq-toggle w-full text-left flex items-center justify-between gap-3">
+          <span class="flex items-center gap-2.5">
+            <span class="material-symbols-outlined text-[#204C3B] text-[22px]">assist_walker</span>
+            <h3 class="text-[15px] font-semibold text-[#193C30]">Do you provide senior citizen and mobility assistance?</h3>
+          </span>
+          <span class="material-symbols-outlined faq-chevron text-[#55625B] text-[22px] shrink-0">expand_more</span>
+        </button>
+        <p class="faq-answer text-[14px] text-[#45524A] leading-relaxed pl-8">
+          Absolutely. Dedicated attendants are stationed right at the entrance to escort elders, hold shopping baskets, or provide sanitized wheelchairs. Priority check-out Counter #1 is permanently reserved for senior shoppers and expectant mothers.
+        </p>
+      </div>
+
+      <div class="faq-card p-5 rounded-lg bg-white border border-[#204C3B]/15 shadow-sm flex flex-col gap-2">
+        <button type="button" class="faq-toggle w-full text-left flex items-center justify-between gap-3">
+          <span class="flex items-center gap-2.5">
+            <span class="material-symbols-outlined text-[#204C3B] text-[22px]">blender</span>
+            <h3 class="text-[15px] font-semibold text-[#193C30]">Can I get whole Malenadu spices custom ground on-site?</h3>
+          </span>
+          <span class="material-symbols-outlined faq-chevron text-[#55625B] text-[22px] shrink-0">expand_more</span>
+        </button>
+        <p class="faq-answer text-[14px] text-[#45524A] leading-relaxed pl-8">
+          Yes! Our Flagship store houses a traditional stone-pulverizer and cold-mill counter where you can pick whole black pepper, coriander seeds, or dry Byadagi chillies and have them fresh-ground while you finish grocery shopping.
+        </p>
+      </div>
+    </div>
+
+    <!-- Dedicated Support & Feedback Desk Card -->
+    <div class="lg:col-span-4 flex flex-col gap-4">
+      <div class="p-6 rounded-lg bg-[#EEEBDD] border border-[#204C3B]/15 shadow-sm flex flex-col gap-4">
+        <div class="flex items-center gap-3">
+          <div class="w-11 h-11 rounded-md bg-[#193C30] text-[#B89A5E] flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-[24px]">contact_support</span>
+          </div>
+          <h3 class="str-serif text-[20px] font-semibold text-[#193C30] leading-snug">Dedicated Support &amp; Feedback Desk</h3>
+        </div>
+        <p class="text-[13px] text-[#45524A] leading-relaxed">
+          Have inquiries about bulk festive orders, cooperative membership shares, or store accessibility? Reach our community desk.
+        </p>
+
+        <div class="flex flex-col gap-2.5 text-[13px]">
+          <div class="p-3 rounded-md bg-white border border-[#204C3B]/12 flex items-center gap-2.5">
+            <span class="material-symbols-outlined text-[#204C3B] text-[19px] shrink-0">call</span>
+            <div>
+              <span class="text-[10px] uppercase tracking-wider text-[#55625B] font-semibold block">Direct Retail Line</span>
+              <a href="tel:08384222333" class="font-bold text-[#193C30] hover:underline">08384 – 222333 / 222334</a>
+            </div>
+          </div>
+          <div class="p-3 rounded-md bg-white border border-[#204C3B]/12 flex items-center gap-2.5">
+            <span class="material-symbols-outlined text-[#204C3B] text-[19px] shrink-0">mail</span>
+            <div>
+              <span class="text-[10px] uppercase tracking-wider text-[#55625B] font-semibold block">Email Relations</span>
+              <a href="mailto:stores@kadambagroup.coop" class="font-bold text-[#193C30] hover:underline">stores@kadambagroup.coop</a>
+            </div>
+          </div>
+          <div class="p-3 rounded-md bg-white border border-[#204C3B]/12 flex items-center gap-2.5">
+            <span class="material-symbols-outlined text-[#B89A5E] text-[19px] shrink-0">badge</span>
+            <div>
+              <span class="text-[10px] uppercase tracking-wider text-[#55625B] font-semibold block">Cooperative Grievance Officer</span>
+              <span class="font-bold text-[#193C30]">K. S. Narayana Hegde, Board Sec.</span>
+            </div>
+          </div>
+        </div>
+
+        <a class="w-full py-2.5 px-4 rounded-md bg-[#193C30] hover:bg-[#204C3B] text-white text-[13px] font-semibold text-center transition-colors inline-flex items-center justify-center gap-1.5" href="https://maps.google.com/?q=Kadamba+Supermarket+Sirsi" target="_blank" rel="noopener noreferrer">
+          <span class="material-symbols-outlined text-[16px] text-[#B89A5E]">map</span>
+          <span>Open Store Route Map</span>
+        </a>
+      </div>
+
+      <div class="p-4 rounded-lg bg-[#193C30] text-[#F7F5ED] border border-[#B89A5E]/50 flex items-start gap-3">
+        <span class="material-symbols-outlined text-[24px] text-[#B89A5E] shrink-0 mt-0.5">spa</span>
+        <p class="text-[12px] leading-relaxed text-[#DCE4DF]">
+          <strong class="text-white">The Kadamba Malenadu Guarantee:</strong> Every vegetable, spice, and cold-pressed oil bottle purchased across our 4 stores is sourced directly from licensed Uttara Kannada family farms.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+</div>
+<script>
+  (function() {
+    const searchInput = document.getElementById('store-search-input');
+    const clearBtn = document.getElementById('store-search-clear');
+    const filterBtns = document.querySelectorAll('.store-filter-btn');
+    const storeCards = document.querySelectorAll('.store-loc-card');
+    const countLabel = document.getElementById('store-count-label');
+    const emptyState = document.getElementById('store-empty-state');
+    const resetBtn = document.getElementById('store-reset-btn');
+    let activeFilter = 'all';
+
+    function applyStoreFilters() {
+      const rawQuery = searchInput ? searchInput.value.trim() : '';
+      const query = rawQuery.toLowerCase();
+      if (clearBtn) clearBtn.classList.toggle('hidden', rawQuery.length === 0);
+
+      let visible = 0;
+      storeCards.forEach((card) => {
+        const types = (card.getAttribute('data-store-types') || '').split(' ');
+        const text = card.innerText.toLowerCase();
+        const matchesType = activeFilter === 'all' || types.includes(activeFilter);
+        const matchesQuery = !query || text.includes(query);
+        if (matchesType && matchesQuery) {
+          card.style.display = 'flex';
+          visible++;
+        } else {
+          card.style.display = 'none';
+        }
+      });
+
+      if (emptyState) emptyState.classList.toggle('hidden', visible > 0);
+      if (countLabel) countLabel.textContent = 'Showing ' + visible + ' of ' + storeCards.length + ' locations';
+    }
+
+    filterBtns.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        activeFilter = btn.getAttribute('data-store-filter') || 'all';
+        filterBtns.forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
+        applyStoreFilters();
+      });
+    });
+
+    if (searchInput) searchInput.addEventListener('input', applyStoreFilters);
+    if (clearBtn) {
+      clearBtn.addEventListener('click', () => {
+        searchInput.value = '';
+        searchInput.focus();
+        applyStoreFilters();
+      });
+    }
+    if (resetBtn) {
+      resetBtn.addEventListener('click', () => {
+        if (searchInput) searchInput.value = '';
+        activeFilter = 'all';
+        filterBtns.forEach((b) => b.classList.toggle('active', b.getAttribute('data-store-filter') === 'all'));
+        applyStoreFilters();
+      });
+    }
+  })();
+</script></div></main><footer class="w-full bg-[#1C3B2D] text-[#F7F5ED] mt-space-xl border-t-2 border-[#C5A66A]">
+  <div class="max-w-[1360px] mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop pt-space-xl pb-space-lg">
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-space-xl pb-space-xl border-b border-[#F7F5ED]/15">
+      <div class="lg:col-span-2 flex flex-col gap-space-md">
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-md bg-[#244C3A] border border-[#C5A66A]/50 flex items-center justify-center text-[#C5A66A]">
+            <span class="material-symbols-outlined text-[22px]">storefront</span>
+          </div>
+          <span class="font-headline-lg text-[20px] font-semibold text-white tracking-tight">KADAMBA GROUP</span>
+        </div>
+        <p class="text-[13px] leading-relaxed text-[#D8D5C7] max-w-sm">
+          Pioneering agricultural cooperative retail, pure Malenadu spices, cold-pressed oils, and comprehensive community financial services rooted in Sirsi, Uttara Kannada since inception.
+        </p>
+        <div class="flex flex-col gap-2 text-[13px] text-[#E6E3D5]">
+          <div class="flex items-start gap-2">
+            <span class="material-symbols-outlined text-[#C5A66A] text-[18px] mt-0.5 shrink-0">location_on</span>
+            <span>Flagship Complex, College Road, Kasturba Nagar, Sirsi – 581401, Karnataka</span>
+          </div>
+          <div class="flex items-center gap-2">
+            <span class="material-symbols-outlined text-[#C5A66A] text-[18px] shrink-0">call</span>
+            <span>Retail Helpline: <a class="hover:text-[#C5A66A] transition-colors" href="tel:+918384222333">08384 - 222333</a> / <a class="hover:text-[#C5A66A] transition-colors" href="tel:+918384222334">222334</a></span>
+          </div>
+          <div class="flex items-center gap-2">
+            <span class="material-symbols-outlined text-[#C5A66A] text-[18px] shrink-0">mail</span>
+            <a class="hover:text-[#C5A66A] transition-colors" href="mailto:customercare@kadambagroup.coop">customercare@kadambagroup.coop</a>
+          </div>
+          <div class="flex items-center gap-2">
+            <span class="material-symbols-outlined text-[#C5A66A] text-[18px] shrink-0">chat</span>
+            <a class="hover:text-[#C5A66A] transition-colors" href="https://wa.me/918384222333" target="_blank" rel="noopener noreferrer">Official WhatsApp Santhe Desk</a>
+          </div>
+        </div>
+      </div>
+      <div class="flex flex-col gap-3">
+        <span class="text-[12px] uppercase tracking-wider text-[#C5A66A] font-semibold">Enterprise Verticals</span>
+        <ul class="flex flex-col gap-2 text-[13px] text-[#D8D5C7]">
+          <li><a class="hover:text-white transition-colors" data-path="supermart" href="supermart.html">Supermart Catalog</a></li>
+          <li><a class="hover:text-white transition-colors" data-path="financial-services" href="financial-services.html">Co-operative Credit Bank</a></li>
+          <li><a class="hover:text-white transition-colors" data-path="financial-services" href="financial-services.html">Farmer Dividend Schemes</a></li>
+          <li><a class="hover:text-white transition-colors" data-path="suppliers" href="suppliers.html">FMCG Brand Partners</a></li>
+          <li><a class="hover:text-white transition-colors" data-path="stores" href="stores.html">Sirsi Flagship &amp; Hubs</a></li>
+        </ul>
+      </div>
+      <div class="flex flex-col gap-3">
+        <span class="text-[12px] uppercase tracking-wider text-[#C5A66A] font-semibold">Quick Links</span>
+        <ul class="flex flex-col gap-2 text-[13px] text-[#D8D5C7]">
+          <li><a class="hover:text-white transition-colors" data-path="home" href="index.html">Home Overview</a></li>
+          <li><a class="hover:text-white transition-colors" data-path="about-us" href="about-us.html">Heritage &amp; Board</a></li>
+          <li><a class="hover:text-white transition-colors" data-path="stores" href="stores.html">Store Locations</a></li>
+          <li><a class="hover:text-white transition-colors" data-path="privacy-policy" href="privacy-policy.html">Privacy Policy</a></li>
+          <li><a class="hover:text-white transition-colors" data-path="suppliers" href="suppliers.html">Suppliers Portal</a></li>
+        </ul>
+      </div>
+      <div class="flex flex-col gap-3">
+        <span class="text-[12px] uppercase tracking-wider text-[#C5A66A] font-semibold">Weekly Santhe Bulletin</span>
+        <p class="text-[13px] text-[#D8D5C7]">Get seasonal Malnad harvests, spice arrivals, and special member dividend announcements directly.</p>
+        <form class="kadamba-newsletter-form flex flex-col gap-2" novalidate>
+          <label class="sr-only" for="footer-newsletter-email">Email address for Weekly Santhe Bulletin</label>
+          <input id="footer-newsletter-email" name="email" autocomplete="email" class="px-3.5 py-2.5 rounded-md bg-white text-[#303B35] text-[13px] border border-[#C5A66A]/30 focus:outline-none focus:border-[#C5A66A] placeholder:text-[#55625B]" placeholder="Enter your email address" type="email" required/>
+          <button class="px-4 py-2.5 rounded-md bg-[#C5A66A] text-[#1C3B2D] font-semibold text-[13px] hover:bg-[#D5B982] disabled:opacity-60 transition-colors flex items-center justify-center gap-1.5" type="submit">
+            <span class="material-symbols-outlined text-[16px]">send</span>
+            <span>Subscribe</span>
+          </button>
+          <div class="newsletter-error hidden p-2.5 rounded-md bg-red-950/60 border border-red-400/50 text-red-100 text-[12px] items-start gap-1.5" role="alert">
+            <span class="material-symbols-outlined text-[15px] mt-0.5 shrink-0 text-red-300">error</span>
+            <span class="newsletter-error-text">Please enter a valid email address.</span>
+          </div>
+          <div class="newsletter-success hidden p-2.5 rounded-md bg-[#244C3A] border border-[#C5A66A]/60 text-[#F7F5ED] text-[12px] items-start gap-1.5" role="status">
+            <span class="material-symbols-outlined text-[15px] mt-0.5 shrink-0 text-[#C5A66A]">check_circle</span>
+            <span class="newsletter-success-text">Subscribed to Weekly Santhe Bulletin!</span>
+          </div>
+        </form>
+      </div>
+    </div>
+    <div class="pt-space-lg flex flex-col md:flex-row items-center justify-between gap-space-md text-[12px] text-[#C9C6B8]">
+      <div class="flex flex-col sm:flex-row items-center gap-2 text-center sm:text-left">
+        <span>Co-operative Reg No: KBL/RCS/044/1998</span>
+        <span class="hidden sm:inline text-[#C5A66A]">•</span>
+        <span>APMC Market Yard Lic: SIR-784</span>
+        <span class="hidden sm:inline text-[#C5A66A]">•</span>
+        <span>FSSAI Lic: 11221334000412</span>
+      </div>
+      <div class="text-center md:text-right">© <span class="kadamba-copyright-year">2026</span> Kadamba Group Retail Enterprise. All Rights Reserved.</div>
+    </div>
+  </div>
+</footer>
+
+
+
 <!-- Kadamba Universal Routing Script -->
 <script>
   (function() {
@@ -549,6 +932,8 @@
     document.addEventListener('click', function(e) {
       const link = e.target.closest('[data-path]');
       if (!link) return;
+      const href = link.getAttribute('href') || '';
+      if (href.includes('?')) return;
       const pathAttr = link.getAttribute('data-path');
       if (pathAttr && routeMap[pathAttr]) {
         e.preventDefault();

@@ -10,6 +10,7 @@
   // 1. 3D CARD TILT & SPECULAR GLARE ENGINE
   // ========================================================
   function init3DTilt() {
+    if (window.matchMedia && window.matchMedia('(hover: none)').matches) return;
     const cards = document.querySelectorAll('[data-tilt-3d], .card-3d');
     
     cards.forEach((card) => {
@@ -96,8 +97,8 @@
     let height = container.clientHeight || 450;
 
     const scene = new THREE.Scene();
-    const camera = new THREE.PerspectiveCamera(45, width / height, 0.1, 1000);
-    camera.position.set(0, 0, 7.5);
+    const camera = new THREE.PerspectiveCamera(40, width / height, 0.1, 1000);
+    camera.position.set(0, 0, 4.4);
 
     const renderer = new THREE.WebGLRenderer({
       canvas: canvas,
@@ -109,18 +110,18 @@
     renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
 
     // Lights
-    const ambientLight = new THREE.AmbientLight(0xfff1e9, 1.2);
+    const ambientLight = new THREE.AmbientLight(0xfff1e9, 1.3);
     scene.add(ambientLight);
 
-    const keyLight = new THREE.DirectionalLight(0xf36b35, 2.2);
-    keyLight.position.set(5, 8, 5);
+    const keyLight = new THREE.DirectionalLight(0xf36b35, 2.0);
+    keyLight.position.set(4, 6, 4);
     scene.add(keyLight);
 
-    const rimLight = new THREE.DirectionalLight(0xadf28a, 1.5);
-    rimLight.position.set(-6, -4, -3);
+    const rimLight = new THREE.DirectionalLight(0xadf28a, 1.4);
+    rimLight.position.set(-5, -3, -3);
     scene.add(rimLight);
 
-    const warmPoint = new THREE.PointLight(0xcfa621, 2.0, 10);
+    const warmPoint = new THREE.PointLight(0xcfa621, 1.6, 8);
     warmPoint.position.set(0, 0, 3);
     scene.add(warmPoint);
 
@@ -128,8 +129,8 @@
     const mainGroup = new THREE.Group();
     scene.add(mainGroup);
 
-    // 1. Central 3D Kadamba Emblem Coin
-    const coinGeo = new THREE.CylinderGeometry(1.6, 1.6, 0.22, 48);
+    // 1. Compact 3D Kadamba Emblem Coin
+    const coinGeo = new THREE.CylinderGeometry(0.65, 0.65, 0.12, 40);
     const goldMat = new THREE.MeshStandardMaterial({
       color: 0xdf9a34,
       metalness: 0.85,
@@ -139,11 +140,11 @@
     });
     const coin = new THREE.Mesh(coinGeo, goldMat);
     coin.rotation.x = Math.PI / 3;
-    coin.rotation.z = Math.PI / 6;
+    coin.rotation.z = Math.PI / 7;
     mainGroup.add(coin);
 
     // Coin Inner Rim / Ring
-    const torusGeo = new THREE.TorusGeometry(1.4, 0.08, 16, 64);
+    const torusGeo = new THREE.TorusGeometry(0.56, 0.04, 14, 48);
     const copperMat = new THREE.MeshStandardMaterial({
       color: 0xa93800,
       metalness: 0.9,
@@ -153,59 +154,57 @@
     rim.rotation.x = Math.PI / 2;
     coin.add(rim);
 
-    // 2. Orbiting Organic Spice Pods & Seeds
+    // 2. Minimal Orbiting Spice Pods (4 small accents)
     const podGroup = new THREE.Group();
     mainGroup.add(podGroup);
 
-    const podColors = [0x337018, 0xcfa621, 0xa93800, 0x58413a, 0xadf28a];
+    const podColors = [0x2f6b13, 0xcfa621, 0xa93800, 0x58413a];
     const pods = [];
 
-    for (let i = 0; i < 16; i++) {
-      const radius = 0.18 + Math.random() * 0.16;
-      // Ellipsoid spice pod (Cardamom / Areca nut shape)
+    for (let i = 0; i < 4; i++) {
+      const radius = 0.08 + (i % 2) * 0.025;
       const podGeo = new THREE.DodecahedronGeometry(radius, 1);
       const podMat = new THREE.MeshStandardMaterial({
         color: podColors[i % podColors.length],
-        metalness: 0.3,
-        roughness: 0.5,
-        wireframe: false
+        metalness: 0.25,
+        roughness: 0.5
       });
       const pod = new THREE.Mesh(podGeo, podMat);
 
-      const angle = (i / 16) * Math.PI * 2;
-      const dist = 2.4 + (i % 3) * 0.5;
-      const yOff = (Math.sin(i * 1.5) * 1.2);
+      const angle = (i / 4) * Math.PI * 2;
+      const dist = 1.05 + (i % 2) * 0.15;
+      const yOff = Math.sin(i * 1.5) * 0.22;
 
       pod.position.set(Math.cos(angle) * dist, yOff, Math.sin(angle) * dist);
-      pod.scale.set(1, 1.6, 1); // Elongated cardamom shape
+      pod.scale.set(1, 1.45, 1);
       podGroup.add(pod);
 
       pods.push({
         mesh: pod,
         angle: angle,
-        speed: 0.008 + (i % 4) * 0.003,
+        speed: 0.007 + i * 0.0015,
         dist: dist,
-        rotSpeed: (Math.random() - 0.5) * 0.04
+        rotSpeed: (i % 2 === 0 ? 1 : -1) * 0.02
       });
     }
 
-    // 3. Floating 3D Golden Dust Particles
-    const dustCount = 80;
+    // 3. Subtle Floating Golden Dust Particles
+    const dustCount = 16;
     const dustGeo = new THREE.BufferGeometry();
     const dustPos = new Float32Array(dustCount * 3);
 
     for (let i = 0; i < dustCount * 3; i += 3) {
-      dustPos[i] = (Math.random() - 0.5) * 9;
-      dustPos[i + 1] = (Math.random() - 0.5) * 7;
-      dustPos[i + 2] = (Math.random() - 0.5) * 5;
+      dustPos[i] = (Math.random() - 0.5) * 2.8;
+      dustPos[i + 1] = (Math.random() - 0.5) * 2.4;
+      dustPos[i + 2] = (Math.random() - 0.5) * 1.8;
     }
     dustGeo.setAttribute('position', new THREE.BufferAttribute(dustPos, 3));
 
     const dustMat = new THREE.PointsMaterial({
       color: 0xffdf90,
-      size: 0.08,
+      size: 0.045,
       transparent: true,
-      opacity: 0.7,
+      opacity: 0.45,
       blending: THREE.AdditiveBlending
     });
     const dustParticles = new THREE.Points(dustGeo, dustMat);
@@ -235,9 +234,9 @@
       currentX += (targetX - currentX) * 0.05;
       currentY += (targetY - currentY) * 0.05;
 
-      mainGroup.rotation.y += 0.006;
-      mainGroup.rotation.x = currentY * 0.25;
-      mainGroup.rotation.z = -currentX * 0.2;
+      mainGroup.rotation.y += 0.005;
+      mainGroup.rotation.x = currentY * 0.14;
+      mainGroup.rotation.z = -currentX * 0.12;
 
       coin.rotation.y += 0.012;
 
@@ -319,6 +318,7 @@
   };
 
   let modalScene, modalCamera, modalRenderer, activeProductMesh, modalAnimId;
+  let activeProductKey = 'cardamom';
   let isDragging = false;
   let previousMouseX = 0;
   let previousMouseY = 0;
@@ -433,12 +433,31 @@
     // Wire Add To Cart inside modal
     document.getElementById('modal-add-to-cart-btn').addEventListener('click', () => {
       const btn = document.getElementById('modal-add-to-cart-btn');
+      const data = PRODUCT_MODELS_DATA[activeProductKey] || PRODUCT_MODELS_DATA['cardamom'];
+      const parseNum = (t) => Number(String(t || '').replace(/[^0-9.]/g, '')) || 0;
+      if (window.KadambaApp && typeof window.KadambaApp.addItemToBasket === 'function') {
+        window.KadambaApp.addItemToBasket({
+          name: data.title,
+          price: parseNum(data.price),
+          mrp: parseNum(data.mrp),
+          meta: data.weight,
+          qty: 1
+        });
+        window.KadambaApp.showToast(`${data.title} added to basket`, 'Santhe Basket');
+      }
       btn.innerHTML = `<span class="material-symbols-outlined text-[20px]">check</span><span>Added to Basket!</span>`;
       btn.classList.replace('bg-primary', 'bg-secondary');
       setTimeout(() => {
         btn.innerHTML = `<span class="material-symbols-outlined text-[20px]">shopping_basket</span><span>Add 1 to Basket</span>`;
         btn.classList.replace('bg-secondary', 'bg-primary');
       }, 1800);
+    });
+
+    // Wire WhatsApp Express inside modal
+    document.getElementById('modal-whatsapp-btn').addEventListener('click', () => {
+      const data = PRODUCT_MODELS_DATA[activeProductKey] || PRODUCT_MODELS_DATA['cardamom'];
+      const msg = encodeURIComponent(`Namaskara Kadamba Supermart, I would like to order ${data.title} (${data.weight}, ${data.price}).`);
+      window.open(`https://wa.me/918384222333?text=${msg}`, '_blank', 'noopener');
     });
   }
 
@@ -637,8 +656,9 @@
   }
 
   function openProduct3DModal(key) {
+    activeProductKey = PRODUCT_MODELS_DATA[key] ? key : 'cardamom';
     ensureProductModalHtml();
-    const data = PRODUCT_MODELS_DATA[key] || PRODUCT_MODELS_DATA['cardamom'];
+    const data = PRODUCT_MODELS_DATA[activeProductKey];
 
     document.getElementById('modal-product-title').innerText = data.title;
     document.getElementById('modal-product-badge').innerText = data.badge;
