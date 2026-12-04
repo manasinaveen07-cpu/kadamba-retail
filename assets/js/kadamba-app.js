@@ -279,16 +279,25 @@
   // ========================================================
   function syncHeaderOffset() {
     const header = document.querySelector('header');
+    const main = document.querySelector('.kadamba-main');
     if (!header) return;
     const h = header.getBoundingClientRect().height;
     if (h > 0) {
-      document.documentElement.style.setProperty('--kadamba-header-h', Math.ceil(h + 8) + 'px');
+      document.documentElement.style.setProperty('--kadamba-header-h', Math.ceil(h + 12) + 'px');
+      if (main) {
+        const isFixed = window.getComputedStyle(header).position === 'fixed';
+        main.style.paddingTop = isFixed ? Math.ceil(h + 8) + 'px' : '0px';
+      }
     }
   }
 
   function initHeaderEnhancements() {
     syncHeaderOffset();
     window.addEventListener('resize', syncHeaderOffset);
+    window.addEventListener('load', syncHeaderOffset);
+    if (document.fonts && document.fonts.ready) {
+      document.fonts.ready.then(syncHeaderOffset).catch(() => {});
+    }
 
     // Basket triggers
     document.querySelectorAll('[data-basket-trigger]').forEach((el) => {

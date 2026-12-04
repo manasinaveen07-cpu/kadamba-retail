@@ -23,6 +23,7 @@
 
 html {
   scroll-behavior: smooth;
+  scroll-padding-top: var(--kadamba-header-h, 160px);
   background-color: var(--k-ivory);
   color: var(--k-ink);
 }
@@ -55,15 +56,9 @@ h1, h2 {
   scrollbar-width: none;
 }
 
-/* Responsive main top offset synced with fixed header */
+/* Sticky header lives in normal flow, so main requires zero extra top padding */
 .kadamba-main {
-  padding-top: var(--kadamba-header-h, 162px);
-}
-
-@media (max-width: 767px) {
-  .kadamba-main {
-    padding-top: var(--kadamba-header-h, 126px);
-  }
+  padding-top: 0;
 }
 
 /* Subtle Corporate Card Styling */

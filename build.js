@@ -163,10 +163,10 @@ function buildUnifiedHeader(currentPath) {
   const desktopNavHtml = navItems.map((item) => {
     const active = item.key === currentPath;
     const cls = active
-      ? 'px-3.5 py-1.5 rounded-md bg-[#244C3A] text-white font-semibold text-label-md shrink-0 flex items-center gap-1.5 transition-colors'
-      : 'px-3.5 py-1.5 rounded-md text-[#303B35] hover:bg-[#EAE6D7] hover:text-[#244C3A] font-medium text-label-md shrink-0 flex items-center gap-1.5 transition-colors';
+      ? 'px-2.5 lg:px-3.5 py-1.5 rounded-md bg-[#244C3A] text-white font-semibold text-[12px] lg:text-label-md shrink-0 flex items-center gap-1.5 transition-colors whitespace-nowrap'
+      : 'px-2.5 lg:px-3.5 py-1.5 rounded-md text-[#303B35] hover:bg-[#EAE6D7] hover:text-[#244C3A] font-medium text-[12px] lg:text-label-md shrink-0 flex items-center gap-1.5 transition-colors whitespace-nowrap';
     const badgeHtml = item.badge
-      ? `<span class="px-1.5 py-0.5 rounded text-[10px] font-semibold leading-none ${active ? 'bg-[#C5A66A] text-[#1C3B2D]' : 'bg-[#EFECE1] text-[#244C3A] border border-[#244C3A]/15'}">${item.badge}</span>`
+      ? `<span class="hidden lg:inline-block px-1.5 py-0.5 rounded text-[10px] font-semibold leading-none ${active ? 'bg-[#C5A66A] text-[#1C3B2D]' : 'bg-[#EFECE1] text-[#244C3A] border border-[#244C3A]/15'}">${item.badge}</span>`
       : '';
     return `<a${active ? ' aria-current="page"' : ''} class="${cls}" data-path="${item.key}" href="${item.href}"><span>${item.label}</span>${badgeHtml}</a>`;
   }).join('');
@@ -179,7 +179,7 @@ function buildUnifiedHeader(currentPath) {
     return `<a href="${item.href}" data-path="${item.key}" class="${cls}"><span class="flex items-center gap-2"><span class="material-symbols-outlined text-[18px]">${item.icon}</span><span>${item.label}</span></span>${item.badge ? `<span class="text-[11px] px-2 py-0.5 rounded bg-[#C5A66A]/25 text-current">${item.badge}</span>` : ''}</a>`;
   }).join('');
 
-  return `<header class="fixed top-0 left-0 w-full z-50 bg-white shadow-sm border-b border-[#244C3A]/10">
+  return `<header class="sticky top-0 left-0 w-full z-50 bg-white shadow-sm border-b border-[#244C3A]/10">
   <div class="bg-[#244C3A] text-[#F7F5ED] border-b border-[#C5A66A]/30">
     <div class="max-w-[1360px] mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop h-9 flex items-center justify-between text-[12px] font-medium">
       <div class="flex items-center gap-4">
@@ -257,7 +257,7 @@ function buildUnifiedHeader(currentPath) {
   </div>
   <div class="hidden md:block bg-[#F7F5ED] border-t border-[#244C3A]/10">
     <div class="max-w-[1360px] mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop h-11 flex items-center">
-      <nav class="flex items-center gap-1.5 overflow-x-auto no-scrollbar py-1" aria-label="Main navigation">
+      <nav class="flex items-center gap-1 lg:gap-1.5 overflow-x-auto no-scrollbar py-1 w-full" aria-label="Main navigation">
         ${desktopNavHtml}
       </nav>
     </div>
@@ -443,7 +443,7 @@ function enhanceHomePage(html) {
     '<div class="grid grid-cols-1 lg:grid-cols-12 lg:min-h-[520px] items-stretch">'
   );
   html = html.replace(
-    'class="text-primary underline decoration-tertiary-container">All in One Place.</span>',
+    /class="text-primary underline decoration-tertiary-container\s*">All in One Place\.<\/span>/,
     'class="text-[#244C3A]">All in One Place.</span>'
   );
   html = html.replace(
@@ -452,7 +452,7 @@ function enhanceHomePage(html) {
   );
   html = html.replace(
     '<a class="inline-flex items-center gap-space-xs px-space-lg py-3.5 rounded-full bg-primary-container text-on-primary font-label-lg text-label-lg hover:bg-primary shadow-md transition-all"',
-    '<a class="inline-flex items-center gap-2 px-6 py-3 rounded-md bg-[#244C3A] text-white font-semibold text-[14px] hover:bg-[#1B3A2C] transition-colors"'
+    '<a class="inline-flex items-center gap-2 px-6 py-3 rounded-md bg-[#244C3A] border border-transparent text-white font-semibold text-[14px] hover:bg-[#1B3A2C] transition-colors"'
   );
   html = html.replace(
     '<a class="inline-flex items-center gap-space-xs px-space-lg py-3.5 rounded-full bg-surface-container-lowest text-on-surface hover:bg-surface-container-highest font-label-lg text-label-lg shadow-sm transition-all"',
@@ -467,10 +467,14 @@ function enhanceHomePage(html) {
     /class="flex flex-col bg-surface-container-lowest\/80 backdrop-blur-sm p-3 rounded-xl shadow-sm"/g,
     'class="flex flex-col bg-[#F7F5ED] border border-[#244C3A]/12 p-3 rounded-md"'
   );
-  // Refine Hero right photo column
+  // Align right hero image column padding & container height cleanly with the left editorial column
+  html = html.replace(
+    '<div class="lg:col-span-5 relative flex items-center justify-center p-space-md lg:p-space-lg">',
+    '<div class="lg:col-span-5 relative flex items-stretch p-space-lg md:p-space-xl pt-0 lg:pt-space-xl lg:pl-0">'
+  );
   html = html.replace(
     '<div class="relative w-full h-[360px] lg:h-full max-h-[500px] rounded-xl overflow-hidden shadow-xl">',
-    '<div class="relative w-full h-[360px] sm:h-[420px] lg:h-full max-h-[500px] rounded-lg overflow-hidden border border-[#244C3A]/15 shadow-sm bg-[#EFECE1]">'
+    '<div class="relative w-full h-[340px] sm:h-[400px] lg:h-full rounded-lg overflow-hidden border border-[#244C3A]/15 shadow-sm bg-[#EFECE1]">'
   );
   html = html.replace(
     '<div class="absolute bottom-4 left-4 right-4 bg-surface-container-lowest/95 backdrop-blur-md p-space-md rounded-xl shadow-lg flex items-center justify-between">',
